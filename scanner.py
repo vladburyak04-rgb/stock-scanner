@@ -132,6 +132,8 @@ def chat_id(token):
         req = urllib.request.Request(f"https://api.telegram.org/bot{token}/getUpdates")
         with urllib.request.urlopen(req, timeout=20) as r:
             upd = json.loads(r.read()).get("result", [])
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getMe", timeout=20) as r:
+            print("telegram bot:", json.loads(r.read()).get("result", {}).get("username"), "updates:", len(upd))
         chats = [u["message"]["chat"]["id"] for u in upd if "message" in u]
         if chats:
             save("data/telegram.json", {"chat_id": chats[-1]})
