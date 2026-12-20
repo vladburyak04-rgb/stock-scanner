@@ -95,6 +95,24 @@ def quotes(symbols):
     return out
 
 
+def bars(ticker):
+    """Today's 5-minute candles from Yahoo Finance: [[unix, open, high, low, close], ...]."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?interval=5m&range=1d&includePrePost=true"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            res = json.loads(r.read())["chart"]["result"][0]
+        q = res["indicators"]["quote"][0]
+        out = []
+        for t, o, h, l, c in zip(res["timestamp"], q["open"], q["high"], q["low"], q["close"]):
+            if None not in (o, h, l, c):
+                out.append([t, round(o, 4), round(h, 4), round(l, 4), round(c, 4)])
+        return out[-120:]
+    except Exception as e:
+        print("bars error", ticker, type(e).__name__)
+        return []
+
+
 def tier(r, now):
     """Risk tags from the 5-minute-bar study (1,245 alerts, Oct-Dec 2026)."""
     tags, chg = [], r.get("change") or 0
@@ -160,6 +178,8 @@ def telegram(text):
 def run_once(cfg, now):
     crit, sess = cfg["criteria"], session(now)
     rows = screen(crit, sess or "reg")
+    for r in rows[:20]:
+        r["bars"] = bars(r["name"].replace(".", "-"))
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     save("data/latest.json", {"at": stamp, "source": "scheduled", "session": sess, "criteria": crit, "rows": rows})
 
