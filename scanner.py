@@ -1,0 +1,204 @@
+"""Stock scanner: finds US stocks jumping with unusual volume and sends Telegram alerts.
+
+Runs from GitHub Actions every 5 minutes. Reads config.json, writes data/latest.json and
+data/alerts.json. Data comes from TradingView's public screener endpoint.
+"""
+import json
+import os
+import time
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).parent
+NY = ZoneInfo("America/New_York")
+SCAN_URL = "https://scanner.tradingview.com/america/scan"
+COLS = ["name", "description", "close", "change", "volume", "relative_volume_10d_calc",
+        "exchange", "price_52_week_high", "Value.Traded", "high",
+        "premarket_change", "premarket_close", "premarket_volume", "average_volume_10d_calc", "open", "VWAP"]
+TRACK_DAYS = 30  # keep updating price after an alert for this many days
+
+
+def load(path, default):
+    try:
+        return json.loads((ROOT / path).read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def save(path, data):
+    (ROOT / path).write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def post(url, body):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())
+
+
+def session(now):
+    """Which US session is open now: 'pre', 'reg', 'post' or None."""
+    if now.weekday() >= 5:
+        return None
+    m = now.hour * 60 + now.minute
+    if 4 * 60 <= m < 9 * 60 + 30:
+        return "pre"
+    if 9 * 60 + 30 <= m < 16 * 60:
+        return "reg"
+    if 16 * 60 <= m < 20 * 60:
+        return "post"
+    return None
+
+
+def screen(crit, sess):
+    chg = "premarket_change" if sess == "pre" else "change"
+    flt = [
+        {"left": "type", "operation": "equal", "right": "stock"},
+        {"left": "exchange", "operation": "in_range", "right": ["NYSE", "NASDAQ", "AMEX"]},
+        {"left": chg, "operation": "egreater", "right": crit["minChange"]},
+    ]
+    if crit.get("minPrice"):
+        flt.append({"left": "close", "operation": "egreater", "right": crit["minPrice"]})
+    if crit.get("maxPrice"):
+        flt.append({"left": "close", "operation": "eless", "right": crit["maxPrice"]})
+    if sess != "pre":  # volume filters are meaningless before the open
+        if crit.get("minVolume"):
+            flt.append({"left": "volume", "operation": "egreater", "right": crit["minVolume"]})
+        if crit.get("minDollarVol"):
+            flt.append({"left": "Value.Traded", "operation": "egreater", "right": crit["minDollarVol"]})
+    body = {"filter": flt, "markets": ["america"], "options": {"lang": "en"}, "columns": COLS,
+            "sort": {"sortBy": chg, "sortOrder": "desc"}, "range": [0, int(crit.get("limit") or 50)]}
+    rows = []
+    for item in post(SCAN_URL, body).get("data", []):
+        r = dict(zip(COLS, item["d"]))
+        r["symbol"] = item["s"]
+        if sess == "pre":
+            r["change"], r["close"], r["volume"] = r["premarket_change"], r["premarket_close"] or r["close"], r["premarket_volume"]
+        avg = r.get("average_volume_10d_calc") or 0
+        r["volRatio"] = (r["volume"] or 0) / avg if avg else None
+        if sess != "pre" and crit.get("minRelVol") and (r["volRatio"] or 0) < crit["minRelVol"]:
+            continue
+        rows.append(r)
+    return rows
+
+
+def quotes(symbols):
+    if not symbols:
+        return {}
+    body = {"symbols": {"tickers": symbols}, "columns": ["close", "high", "premarket_close", "postmarket_close"]}
+    out = {}
+    for item in post(SCAN_URL, body).get("data", []):
+        close, high, pre, post_ = item["d"]
+        out[item["s"]] = {"close": close, "high": high, "last": post_ or pre or close}
+    return out
+
+
+def tier(r, now):
+    """Risk tags from the 5-minute-bar study (1,245 alerts, Oct-Dec 2026)."""
+    tags, chg = [], r.get("change") or 0
+    prev = r["close"] / (1 + chg / 100) if chg > -100 else None
+    gap = (r["open"] / prev - 1) * 100 if prev and r.get("open") else None
+    if gap is not None and gap >= 40:
+        tags.append("⚠️ פער פתיחה 40%+: רק 27% נסגרו בירוק, חציון ‎-13%")
+    if chg >= 30:
+        tags.append("⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק")
+    if (r.get("volRatio") or 0) >= 2:
+        tags.append("⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק")
+    m = now.hour * 60 + now.minute
+    if 9 * 60 + 30 <= m < 9 * 60 + 45:
+        tags.append("⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה")
+    if (r.get("change") or 0) >= 80 and gap is None:
+        tags.append("⚠️ זינוק 80%+: 73% נסגרו מתחת לפתיחה")
+    hi = r.get("price_52_week_high") or 0
+    if hi and r["close"] / hi >= 0.7:
+        tags.append("➖ קרוב לשיא השנתי: 49% בירוק, ירידה חציונית ‎-4%")
+    if hi and r["close"] / hi < 0.3:
+        tags.append("⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום")
+    if r.get("VWAP") and r["close"] > r["VWAP"]:
+        tags.append("➖ מעל VWAP")
+    return tags
+
+
+def telegram(text):
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat:
+        print("telegram: no token/chat id, skipping")
+        return
+    try:
+        post(f"https://api.telegram.org/bot{token}/sendMessage",
+             {"chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True})
+    except Exception as e:  # never fail the scan because of a message
+        print("telegram error:", type(e).__name__)
+
+
+def run_once(cfg, now):
+    crit, sess = cfg["criteria"], session(now)
+    rows = screen(crit, sess or "reg")
+    stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    save("data/latest.json", {"at": stamp, "source": "scheduled", "session": sess, "criteria": crit, "rows": rows})
+
+    alerts = load("data/alerts.json", [])
+    today = now.strftime("%Y%m%d")
+    have = {a["id"] for a in alerts}
+    for r in rows:
+        aid = f'{r["name"]}_{today}'
+        if aid in have:
+            continue
+        a = {"id": aid, "symbol": r["name"], "tv": r["symbol"], "name": r.get("description"), "at": stamp,
+             "session": sess, "change": r.get("change"), "alertPrice": r["close"],
+             "relVol": r.get("volRatio"), "tags": tier(r, now),
+             "peakPrice": r["close"], "peakAt": stamp, "lastPrice": r["close"], "lastAt": stamp}
+        alerts.append(a)
+        have.add(aid)
+        if crit.get("notify", True):
+            rv = f' · נפח פי {r["volRatio"]:.1f} מהממוצע' if r.get("volRatio") else ""
+            lines = [f'👀 <b>{r["name"]}</b> +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}',
+                     r.get("description") or "", "למעקב, לא המלצת קנייה. בממוצע רק 41% נסגרו בירוק.", *a["tags"],
+                     f'https://www.tradingview.com/symbols/{r["symbol"].replace(":", "-")}/']
+            telegram("\n".join(l for l in lines if l))
+
+    # follow prices after the alert
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=TRACK_DAYS)).isoformat()
+    live = [a for a in alerts if a["at"] >= cutoff]
+    q = quotes(sorted({a["tv"] for a in live}))
+    for a in live:
+        p = q.get(a["tv"])
+        if not p or not p["last"]:
+            continue
+        a["lastPrice"], a["lastAt"] = p["last"], stamp
+        if p["last"] > (a.get("peakPrice") or 0):
+            a["peakPrice"], a["peakAt"] = p["last"], stamp
+    save("data/alerts.json", alerts)
+    print(f"{stamp} session={sess} hits={len(rows)} alerts={len(alerts)}")
+
+
+def main():
+    cfg = load("config.json", {})
+    sch = cfg.get("schedule", {})
+    every = max(1, int(sch.get("every", 5)))
+    now = datetime.now(NY)
+    sess = session(now)
+    force = os.environ.get("FORCE") == "1"
+    if not force:
+        if not sess or not sch.get(sess, sess == "reg"):
+            print("outside scan hours:", now.isoformat(timespec="minutes"), sess)
+            return
+        if every > 5 and (now.hour * 60 + now.minute) % every >= 5:
+            print(f"skip: scanning every {every} min")
+            return
+    if every >= 5 or force:
+        run_once(cfg, now)
+        return
+    # every 1-3 minutes: this job is started every 5 minutes, so scan several times inside it
+    end = time.time() + 5 * 60 - 20
+    while True:
+        run_once(cfg, datetime.now(NY))
+        if time.time() + every * 60 > end:
+            break
+        time.sleep(every * 60)
+
+
+if __name__ == "__main__":
+    main()
