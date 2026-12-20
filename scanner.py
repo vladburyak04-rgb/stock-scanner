@@ -121,8 +121,30 @@ def tier(r, now):
     return tags
 
 
+def chat_id(token):
+    """TELEGRAM_CHAT_ID if set, else the chat that last messaged the bot (saved in data/telegram.json)."""
+    if os.environ.get("TELEGRAM_CHAT_ID"):
+        return os.environ["TELEGRAM_CHAT_ID"]
+    saved = load("data/telegram.json", {})
+    if saved.get("chat_id"):
+        return saved["chat_id"]
+    try:
+        req = urllib.request.Request(f"https://api.telegram.org/bot{token}/getUpdates")
+        with urllib.request.urlopen(req, timeout=20) as r:
+            upd = json.loads(r.read()).get("result", [])
+        chats = [u["message"]["chat"]["id"] for u in upd if "message" in u]
+        if chats:
+            save("data/telegram.json", {"chat_id": chats[-1]})
+            return chats[-1]
+    except Exception as e:
+        print("telegram getUpdates error:", type(e).__name__)
+    print("telegram: send any message to your bot first")
+    return None
+
+
 def telegram(text):
-    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat = chat_id(token) if token else None
     if not token or not chat:
         print("telegram: no token/chat id, skipping")
         return
@@ -176,6 +198,12 @@ def run_once(cfg, now):
 
 def main():
     cfg = load("config.json", {})
+    if os.environ.get("TELEGRAM_BOT_TOKEN") and not load("data/telegram.json", {}).get("welcomed"):
+        telegram("✅ הסורק מחובר. מעכשיו תקבל כאן התראה על כל מניה שעונה לקריטריונים, בימי מסחר.")
+        t = load("data/telegram.json", {})
+        if t.get("chat_id"):
+            t["welcomed"] = True
+            save("data/telegram.json", t)
     sch = cfg.get("schedule", {})
     every = max(1, int(sch.get("every", 5)))
     now = datetime.now(NY)
