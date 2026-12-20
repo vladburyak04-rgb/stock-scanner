@@ -186,7 +186,7 @@ def run_once(cfg, now):
     alerts = load("data/alerts.json", [])
     today = now.strftime("%Y%m%d")
     have = {a["id"] for a in alerts}
-    for r in rows:
+    for r in rows if sess else []:  # market closed (a manual test run): show results, but no alerts
         aid = f'{r["name"]}_{today}'
         if aid in have:
             continue
