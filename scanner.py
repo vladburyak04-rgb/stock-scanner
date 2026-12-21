@@ -3,6 +3,7 @@
 Runs from GitHub Actions every 5 minutes. Reads config.json, writes data/latest.json and
 data/alerts.json. Data comes from TradingView's public screener endpoint.
 """
+import html
 import json
 import os
 import subprocess
@@ -142,6 +143,80 @@ def tier_pre(r, now):
     return tags
 
 
+NEWS_RULES = [  # (Hebrew label, level, keywords); first match wins
+    ("⚠️ הנפקה / דילול מניות: בדרך כלל לוחץ את המחיר למטה", "warn",
+     ["offering", "private placement", "registered direct", "warrant", "at-the-market", "dilut", "priced"]),
+    ("⚠️ איחוד מניות (reverse split)", "warn", ["reverse split", "reverse stock split"]),
+    ("🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה", "strong",
+     ["acquire", "acquisition", "merger", "buyout", "to be acquired", "tender offer", "take private", "takeover"]),
+    ("🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות", "strong",
+     ["fda", "approval", "approves", "clearance", "phase 1", "phase 2", "phase 3", "trial", "topline", "breakthrough"]),
+    ("📈 דוחות / תחזית", "medium", ["earnings", "revenue", "results", "guidance", "quarter", "q1", "q2", "q3", "q4"]),
+    ("🤝 עסקה / חוזה / שיתוף פעולה", "medium",
+     ["licens", "partnership", "collaborat", "agreement", "contract", "award", "order", "deal"]),
+    ("💬 באזז (AI / קריפטו)", "weak", ["bitcoin", "crypto", "blockchain", "treasury", " ai ", "artificial intelligence"]),
+]
+
+
+def news(ticker, now_ts):
+    """Recent headlines from Yahoo Finance and the most important catalyst among them."""
+    url = f"https://query1.finance.yahoo.com/v1/finance/search?q={ticker}&quotesCount=0&newsCount=8"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            items = json.loads(r.read()).get("news", [])
+    except Exception as e:
+        print("news error", ticker, type(e).__name__)
+        return [], None
+    out = []
+    for n in items:
+        if now_ts - n.get("providerPublishTime", 0) > 3 * 86400:
+            continue
+        if ticker not in (n.get("relatedTickers") or [ticker]):
+            continue
+        text = " " + n.get("title", "").lower() + " "
+        cat = next(((lab, lvl) for lab, lvl, kws in NEWS_RULES if any(k in text for k in kws)), ("📰 ידיעה כללית", "weak"))
+        out.append({"title": n.get("title"), "publisher": n.get("publisher"), "time": n.get("providerPublishTime"),
+                    "link": n.get("link") if str(n.get("link", "")).startswith("https://") else None,
+                    "cat": cat[0], "level": cat[1]})
+    order = {"warn": 0, "strong": 1, "medium": 2, "weak": 3}
+    top = min(out, key=lambda x: order[x["level"]]) if out else None
+    return out[:4], top
+
+
+def news_tag(top):
+    if not top:
+        return "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
+    return top["cat"]
+
+
+def tier_early(r, now, sess):
+    """Tags for the +10% early tier (study: 1,529 pre-market and 4,238 regular-hours alerts, Oct-Dec 2026)."""
+    tags, hi = [], r.get("price_52_week_high") or 0
+    q = r["close"] / hi if hi else None
+    if sess == "pre":
+        if r["close"] < 5:
+            tags.append("מתוך התראות 10% דומות בטרום: 65% הגיעו ל-20%, רק 37% נסגרו מעל הכניסה")
+            tags.append("⚠️ מתחת ל-$5: 54% ירדו 10% מתחת לכניסה")
+        else:
+            tags.append("מתוך התראות 10% דומות בטרום: 56% הגיעו ל-20%, 47% נסגרו מעל הכניסה")
+        if now.hour < 7:
+            tags.append("⚠️ לפני 7:00 בניו יורק: 51% ירדו 10% מתחת לכניסה (אחרי 7:00 רק 27%)")
+        if (r.get("change") or 0) >= 15:
+            tags.append("⚠️ קפיצה חדה בבת אחת: רק 34% נסגרו בירוק")
+    else:
+        m = now.hour * 60 + now.minute
+        reach = 44 if m < 10 * 60 else 9 if m >= 12 * 60 else 18
+        tags.append(f"מתוך התראות 10% דומות: {reach}% הגיעו ל-20%, 47% נסגרו מעל הכניסה")
+        if m >= 12 * 60:
+            tags.append("➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך")
+    if q is not None and q < 0.3:
+        tags.append("⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה")
+    if q is not None and q >= 0.7:
+        tags.append("➖ קרובה לשיא השנתי: 52% נסגרו בירוק")
+    return tags
+
+
 def tier(r, now):
     """Risk tags from the 5-minute-bar study (1,245 alerts, Oct-Dec 2026)."""
     if now.hour * 60 + now.minute < 9 * 60 + 30:
@@ -209,8 +284,12 @@ def telegram(text):
 def run_once(cfg, now):
     crit, sess = cfg["criteria"], session(now)
     rows = screen(crit, sess or "reg")
+    now_ts = time.time()
     for r in rows[:20]:
-        r["bars"] = bars(r["name"].replace(".", "-"))
+        y = r["name"].replace(".", "-")
+        r["bars"] = bars(y)
+        r["news"], top = news(y, now_ts)
+        r["catalyst"] = news_tag(top)
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     save("data/latest.json", {"at": stamp, "source": "scheduled", "session": sess, "criteria": crit, "rows": rows})
 
@@ -224,7 +303,7 @@ def run_once(cfg, now):
         if aid in have:
             a = by_id[aid]
             if a.get("stage") == "early" and r["stage"] == "full":  # an early alert has now crossed the main threshold
-                a.update(stage="full", fullAt=stamp, fullPrice=r["close"], tags=tier(r, now))
+                a.update(stage="full", fullAt=stamp, fullPrice=r["close"], tags=[r.get("catalyst") or news_tag(None)] + tier(r, now))
                 if crit.get("notify", True):
                     since = (r["close"] / a["alertPrice"] - 1) * 100 if a.get("alertPrice") else 0
                     lines = [f'🚀 <b>{r["name"]}</b> עברה {crit["minChange"]:.0f}%: +{r["change"]:.1f}% · ${r["close"]:.2f}',
@@ -233,7 +312,9 @@ def run_once(cfg, now):
             continue
         a = {"id": aid, "symbol": r["name"], "tv": r["symbol"], "name": r.get("description"), "at": stamp,
              "stage": r["stage"], "session": sess, "change": r.get("change"), "alertPrice": r["close"],
-             "relVol": r.get("volRatio"), "tags": tier(r, now),
+             "relVol": r.get("volRatio"),
+             "tags": [r.get("catalyst") or news_tag(None)] + (tier_early(r, now, sess) if r["stage"] == "early" else tier(r, now)),
+             "news": (r.get("news") or [])[:2],
              "peakPrice": r["close"], "peakAt": stamp, "lastPrice": r["close"], "lastAt": stamp}
         alerts.append(a)
         have.add(aid)
@@ -241,14 +322,15 @@ def run_once(cfg, now):
             rv = f' · נפח פי {r["volRatio"]:.1f} מהממוצע' if r.get("volRatio") else ""
             if r["stage"] == "early":
                 head = f'⚡ <b>{r["name"]}</b> התראה מוקדמת{" בטרום" if sess == "pre" else ""} +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
-                note = f'עלתה {early_min(crit):.0f}%+ עם נפח. הסף המוקדם עוד לא נבדק במחקר, אז הסיכוי לא ידוע. תקבל הודעה נוספת אם תעבור {crit["minChange"]:.0f}%.'
+                note = f'עלתה {early_min(crit):.0f}%+ עם נפח. תקבל הודעה נוספת אם תעבור {crit["minChange"]:.0f}%.'
             elif sess == "pre":
                 head = f'🌅 <b>{r["name"]}</b> טרום מסחר +{r["change"]:.1f}% · ${r["close"]:.2f}'
                 note = "למעקב, לא המלצת קנייה. בטרום: קנייה בהתראה ומכירה בפתיחה הצליחה רק ב-40%, וב-55% מהמקרים השיא של הטרום היה השיא של כל היום."
             else:
                 head = f'👀 <b>{r["name"]}</b> +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
                 note = "למעקב, לא המלצת קנייה. בממוצע רק 41% נסגרו בירוק."
-            lines = [head, r.get("description") or "", note, *a["tags"], link(r)]
+            heads = [f'📰 {html.escape(n["title"] or "")} ({html.escape(n["publisher"] or "")})' for n in a["news"]]
+            lines = [head, html.escape(r.get("description") or ""), note, *a["tags"], *heads, link(r)]
             telegram("\n".join(l for l in lines if l))
 
     # follow prices after the alert
