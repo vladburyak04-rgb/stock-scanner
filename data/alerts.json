@@ -16,8 +16,8 @@
   ],
   "peakPrice": 12.51,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 12.27,
-  "lastAt": "2026-12-21T13:35:02+00:00"
+  "lastPrice": 12.15,
+  "lastAt": "2026-12-21T13:40:02+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -38,7 +38,7 @@
   "peakPrice": 2.79,
   "peakAt": "2026-12-21T13:20:01+00:00",
   "lastPrice": 2.78,
-  "lastAt": "2026-12-21T13:35:02+00:00"
+  "lastAt": "2026-12-21T13:40:02+00:00"
  },
  {
   "id": "XE_20261221",
@@ -75,10 +75,10 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 11.16,
-  "peakAt": "2026-12-21T13:35:02+00:00",
-  "lastPrice": 11.16,
-  "lastAt": "2026-12-21T13:35:02+00:00"
+  "peakPrice": 11.265,
+  "peakAt": "2026-12-21T13:40:02+00:00",
+  "lastPrice": 11.265,
+  "lastAt": "2026-12-21T13:40:02+00:00"
  },
  {
   "id": "MLYS_20261221",
@@ -116,8 +116,8 @@
   ],
   "peakPrice": 15.28,
   "peakAt": "2026-12-21T11:25:01+00:00",
-  "lastPrice": 13.7491,
-  "lastAt": "2026-12-21T13:35:02+00:00"
+  "lastPrice": 13.7422,
+  "lastAt": "2026-12-21T13:40:02+00:00"
  },
  {
   "id": "AZI_20261221",
@@ -147,8 +147,8 @@
   ],
   "peakPrice": 4.8702,
   "peakAt": "2026-12-21T12:40:01+00:00",
-  "lastPrice": 4.2431,
-  "lastAt": "2026-12-21T13:35:02+00:00",
+  "lastPrice": 4.18,
+  "lastAt": "2026-12-21T13:40:02+00:00",
   "fullAt": "2026-12-21T12:40:01+00:00",
   "fullPrice": 4.8702
  },
@@ -181,8 +181,8 @@
   ],
   "peakPrice": 3.35,
   "peakAt": "2026-12-21T12:55:01+00:00",
-  "lastPrice": 3.1206,
-  "lastAt": "2026-12-21T13:35:02+00:00"
+  "lastPrice": 3.06,
+  "lastAt": "2026-12-21T13:40:02+00:00"
  },
  {
   "id": "VBIO_20261221",
@@ -212,7 +212,7 @@
   "peakPrice": 2.2196,
   "peakAt": "2026-12-21T13:05:02+00:00",
   "lastPrice": 1.91,
-  "lastAt": "2026-12-21T13:35:02+00:00"
+  "lastAt": "2026-12-21T13:40:02+00:00"
  },
  {
   "id": "CARS_20261221",
@@ -249,8 +249,8 @@
   ],
   "peakPrice": 16.97,
   "peakAt": "2026-12-21T13:35:02+00:00",
-  "lastPrice": 16.97,
-  "lastAt": "2026-12-21T13:35:02+00:00"
+  "lastPrice": 16.9599,
+  "lastAt": "2026-12-21T13:40:02+00:00"
  },
  {
   "id": "SERV_20261221",
@@ -270,9 +270,48 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 2.4321,
-  "peakAt": "2026-12-21T13:35:02+00:00",
-  "lastPrice": 2.4321,
-  "lastAt": "2026-12-21T13:35:02+00:00"
+  "peakPrice": 2.4692,
+  "peakAt": "2026-12-21T13:40:02+00:00",
+  "lastPrice": 2.4692,
+  "lastAt": "2026-12-21T13:40:02+00:00"
+ },
+ {
+  "id": "SANA_20261221",
+  "symbol": "SANA",
+  "tv": "NASDAQ:SANA",
+  "name": "Sana Biotechnology, Inc.",
+  "at": "2026-12-21T13:40:02+00:00",
+  "stage": "early",
+  "session": "pre",
+  "change": 11.075221238938063,
+  "alertPrice": 2.5103,
+  "relVol": 0.04099892170449376,
+  "tags": [
+   "⚠️ הנפקה / דילול מניות: בדרך כלל לוחץ את המחיר למטה",
+   "מתוך התראות 10% דומות בטרום: 65% הגיעו ל-20%, רק 37% נסגרו מעל הכניסה",
+   "⚠️ מתחת ל-$5: 54% ירדו 10% מתחת לכניסה"
+  ],
+  "news": [
+   {
+    "title": "Sana Biotechnology Announces FDA Clearance of Investigational New Drug Application for SC451, a Hypoimmune Pancreatic Islet Cell Therapy; Activation of First Clinical Site; Initiation of Phase 1/2 Study in Type 1 Diabetes; and Pricing of $100M Registered Direct Offering",
+    "publisher": "GlobeNewswire",
+    "time": 1797859080,
+    "link": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-fda-clearance-131800278.html",
+    "cat": "⚠️ הנפקה / דילול מניות: בדרך כלל לוחץ את המחיר למטה",
+    "level": "warn"
+   },
+   {
+    "title": "Sana Biotechnology Announces Execution of $100 Million Equity Financing",
+    "publisher": "GlobeNewswire",
+    "time": 1797858780,
+    "link": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-execution-100-131300429.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   }
+  ],
+  "peakPrice": 2.5103,
+  "peakAt": "2026-12-21T13:40:02+00:00",
+  "lastPrice": 2.5103,
+  "lastAt": "2026-12-21T13:40:02+00:00"
  }
 ]

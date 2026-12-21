@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:35:02+00:00",
+ "at": "2026-12-21T13:40:02+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 12.28,
-   "change": 81.92592592592591,
-   "volume": 4056938,
+   "close": 12.15,
+   "change": 80,
+   "volume": 4085337,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 81.92592592592591,
-   "premarket_close": 12.28,
-   "premarket_volume": 4056938,
+   "premarket_change": 80,
+   "premarket_close": 12.15,
+   "premarket_volume": 4085337,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 334.7142880715476,
+   "volRatio": 337.05732389485667,
    "stage": "full",
    "bars": [
     [
@@ -420,14 +420,21 @@
      12.23,
      12.3,
      12.15,
-     12.195
+     12.17
     ],
     [
-     1797860081,
-     12.17,
-     12.17,
-     12.17,
-     12.17
+     1797860100,
+     12.18,
+     12.22,
+     12.11,
+     12.1741
+    ],
+    [
+     1797860394,
+     12.1501,
+     12.1501,
+     12.1501,
+     12.1501
     ]
    ],
    "news": [
@@ -453,23 +460,23 @@
   {
    "name": "CARS",
    "description": "Cars.com Inc.",
-   "close": 16.97,
-   "change": 32.26812159002338,
-   "volume": 257203,
+   "close": 16.9599,
+   "change": 32.189399844115364,
+   "volume": 266251,
    "relative_volume_10d_calc": 1.9563242275054986,
    "exchange": "NYSE",
    "price_52_week_high": 14.02,
    "Value.Traded": 16244050.17,
    "high": 13,
-   "premarket_change": 32.26812159002338,
-   "premarket_close": 16.97,
-   "premarket_volume": 257203,
+   "premarket_change": 32.189399844115364,
+   "premarket_close": 16.9599,
+   "premarket_volume": 266251,
    "average_volume_10d_calc": 709013.3,
    "open": 12.71,
    "VWAP": 12.783333333333333,
    "premarket_gap": 1.4809041309430984,
    "symbol": "NYSE:CARS",
-   "volRatio": 0.3627618833102284,
+   "volRatio": 0.3755232800287385,
    "stage": "full",
    "bars": [
     [
@@ -545,7 +552,7 @@
     [
      1797859200,
      16.96,
-     16.96,
+     16.97,
      16.9221,
      16.9599
     ],
@@ -560,11 +567,18 @@
      1797859800,
      16.9366,
      16.96,
-     16.9366,
+     16.9349,
      16.96
     ],
     [
-     1797860074,
+     1797860100,
+     16.95,
+     16.96,
+     16.95,
+     16.95
+    ],
+    [
+     1797860383,
      16.96,
      16.96,
      16.96,
@@ -602,23 +616,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 11.16,
-   "change": 17.350157728706627,
-   "volume": 1564391,
+   "close": 11.265,
+   "change": 18.454258675078872,
+   "volume": 1672425,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 17.350157728706627,
-   "premarket_close": 11.16,
-   "premarket_volume": 1564391,
+   "premarket_change": 18.454258675078872,
+   "premarket_close": 11.265,
+   "premarket_volume": 1672425,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.1680086078809786,
+   "volRatio": 0.1796109770737275,
    "stage": "early",
    "bars": [
     [
@@ -979,11 +993,18 @@
      11.1
     ],
     [
-     1797860094,
+     1797860100,
      11.1,
+     11.19,
      11.1,
-     11.1,
-     11.1
+     11.19
+    ],
+    [
+     1797860395,
+     11.19,
+     11.19,
+     11.19,
+     11.19
     ]
    ],
    "news": [
@@ -1025,23 +1046,23 @@
   {
    "name": "SERV",
    "description": "Serve Robotics Inc.",
-   "close": 2.4321,
-   "change": 12.597222222222221,
-   "volume": 411256,
+   "close": 2.4692,
+   "change": 14.314814814814799,
+   "volume": 575210,
    "relative_volume_10d_calc": 1.7069864785760465,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.08,
    "Value.Traded": 22432848.48,
    "high": 2.235,
-   "premarket_change": 12.597222222222221,
-   "premarket_close": 2.4321,
-   "premarket_volume": 411256,
+   "premarket_change": 14.314814814814799,
+   "premarket_close": 2.4692,
+   "premarket_volume": 575210,
    "average_volume_10d_calc": 6888384.6,
    "open": 2.105,
    "VWAP": 2.155,
    "premarket_gap": 5.092592592592586,
    "symbol": "NASDAQ:SERV",
-   "volRatio": 0.059702822052067187,
+   "volRatio": 0.08350433859340549,
    "stage": "early",
    "bars": [
     [
@@ -1343,25 +1364,187 @@
      2.4984,
      2.55,
      2.495,
-     2.538
+     2.53
     ],
     [
-     1797860097,
+     1797860100,
      2.53,
      2.53,
-     2.53,
-     2.53
+     2.5,
+     2.5078
+    ],
+    [
+     1797860394,
+     2.5,
+     2.5,
+     2.5,
+     2.5
     ]
    ],
    "news": [],
    "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
   },
   {
+   "name": "SANA",
+   "description": "Sana Biotechnology, Inc.",
+   "close": 2.5103,
+   "change": 11.075221238938063,
+   "volume": 142244,
+   "relative_volume_10d_calc": 1.9428580690374826,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 5.2,
+   "Value.Traded": 14222476.059999999,
+   "high": 2.28,
+   "premarket_change": 11.075221238938063,
+   "premarket_close": 2.5103,
+   "premarket_volume": 142244,
+   "average_volume_10d_calc": 3469457.1,
+   "open": 2.23,
+   "VWAP": 2.25,
+   "premarket_gap": 1.5486725663716878,
+   "symbol": "NASDAQ:SANA",
+   "volRatio": 0.04099892170449376,
+   "stage": "early",
+   "bars": [
+    [
+     1797847500,
+     2.29,
+     2.29,
+     2.29,
+     2.29
+    ],
+    [
+     1797849000,
+     2.32,
+     2.32,
+     2.32,
+     2.32
+    ],
+    [
+     1797849900,
+     2.33,
+     2.33,
+     2.33,
+     2.33
+    ],
+    [
+     1797851400,
+     2.29,
+     2.29,
+     2.29,
+     2.29
+    ],
+    [
+     1797852600,
+     2.27,
+     2.27,
+     2.27,
+     2.27
+    ],
+    [
+     1797854400,
+     2.26,
+     2.26,
+     2.26,
+     2.26
+    ],
+    [
+     1797854700,
+     2.28,
+     2.28,
+     2.28,
+     2.28
+    ],
+    [
+     1797857700,
+     2.3,
+     2.3,
+     2.3,
+     2.3
+    ],
+    [
+     1797858000,
+     2.33,
+     2.33,
+     2.3,
+     2.3
+    ],
+    [
+     1797858600,
+     2.28,
+     2.3296,
+     2.25,
+     2.3296
+    ],
+    [
+     1797858900,
+     2.33,
+     2.39,
+     2.33,
+     2.3851
+    ],
+    [
+     1797859200,
+     2.3898,
+     2.6,
+     2.3607,
+     2.52
+    ],
+    [
+     1797859500,
+     2.5351,
+     2.59,
+     2.5,
+     2.5667
+    ],
+    [
+     1797859800,
+     2.5803,
+     2.5803,
+     2.4272,
+     2.5005
+    ],
+    [
+     1797860100,
+     2.5,
+     2.5099,
+     2.5,
+     2.5099
+    ],
+    [
+     1797860365,
+     2.5001,
+     2.5001,
+     2.5001,
+     2.5001
+    ]
+   ],
+   "news": [
+    {
+     "title": "Sana Biotechnology Announces FDA Clearance of Investigational New Drug Application for SC451, a Hypoimmune Pancreatic Islet Cell Therapy; Activation of First Clinical Site; Initiation of Phase 1/2 Study in Type 1 Diabetes; and Pricing of $100M Registered Direct Offering",
+     "publisher": "GlobeNewswire",
+     "time": 1797859080,
+     "link": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-fda-clearance-131800278.html",
+     "cat": "⚠️ הנפקה / דילול מניות: בדרך כלל לוחץ את המחיר למטה",
+     "level": "warn"
+    },
+    {
+     "title": "Sana Biotechnology Announces Execution of $100 Million Equity Financing",
+     "publisher": "GlobeNewswire",
+     "time": 1797858780,
+     "link": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-execution-100-131300429.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "⚠️ הנפקה / דילול מניות: בדרך כלל לוחץ את המחיר למטה"
+  },
+  {
    "name": "RCAT",
    "description": "Red Cat Holdings, Inc.",
    "close": 2.78,
    "change": 10.756972111553786,
-   "volume": 469119,
+   "volume": 476543,
    "relative_volume_10d_calc": 2.365816492129191,
    "exchange": "NASDAQ",
    "price_52_week_high": 18.78,
@@ -1369,13 +1552,13 @@
    "high": 2.53,
    "premarket_change": 10.756972111553786,
    "premarket_close": 2.78,
-   "premarket_volume": 469119,
+   "premarket_volume": 476543,
    "average_volume_10d_calc": 6312069.3,
    "open": 2.18,
    "VWAP": 2.4,
    "premarket_gap": 10.756972111553786,
    "symbol": "NASDAQ:RCAT",
-   "volRatio": 0.07432095208460401,
+   "volRatio": 0.0754971115415352,
    "stage": "early",
    "bars": [
     [
@@ -1740,14 +1923,21 @@
      2.7751,
      2.78,
      2.75,
-     2.76
+     2.7793
     ],
     [
-     1797860058,
-     2.7793,
-     2.7793,
-     2.7793,
-     2.7793
+     1797860100,
+     2.7792,
+     2.7792,
+     2.76,
+     2.77
+    ],
+    [
+     1797860347,
+     2.76,
+     2.76,
+     2.76,
+     2.76
     ]
    ],
    "news": [
