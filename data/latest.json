@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:40:01+00:00",
+ "at": "2026-12-21T12:45:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.69,
-   "change": 73.18518518518518,
-   "volume": 3243833,
+   "close": 11.61,
+   "change": 71.99999999999999,
+   "volume": 3336244,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 73.18518518518518,
-   "premarket_close": 11.69,
-   "premarket_volume": 3243833,
+   "premarket_change": 71.99999999999999,
+   "premarket_close": 11.61,
+   "premarket_volume": 3336244,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 267.629737801759,
+   "volRatio": 275.2540303285316,
    "stage": "full",
    "bars": [
     [
@@ -341,16 +341,23 @@
     [
      1797856500,
      11.5084,
-     11.6101,
+     11.72,
      11.43,
-     11.55
+     11.67
     ],
     [
-     1797856798,
-     11.67,
-     11.67,
-     11.67,
-     11.67
+     1797856800,
+     11.69,
+     11.94,
+     11.6885,
+     11.8118
+    ],
+    [
+     1797857095,
+     11.75,
+     11.75,
+     11.75,
+     11.75
     ]
    ],
    "news": [
@@ -374,137 +381,25 @@
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   },
   {
-   "name": "AZI",
-   "description": "Autozi Internet Technology (Global) Ltd.",
-   "close": 4.8702,
-   "change": 21.149253731343286,
-   "volume": 264393,
-   "relative_volume_10d_calc": 4.1376265936186085,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 2300,
-   "Value.Traded": 2788517.2199999997,
-   "high": 7.83,
-   "premarket_change": 21.149253731343286,
-   "premarket_close": 4.8702,
-   "premarket_volume": 264393,
-   "average_volume_10d_calc": 236156.32400000002,
-   "open": 4.37,
-   "VWAP": 5.126666666666666,
-   "premarket_gap": 11.9402985074627,
-   "symbol": "NASDAQ:AZI",
-   "volRatio": 1.119567731753819,
-   "stage": "full",
-   "bars": [
-    [
-     1797845100,
-     4.0,
-     4.0,
-     4.0,
-     4.0
-    ],
-    [
-     1797847500,
-     4.0074,
-     4.0074,
-     4.0,
-     4.0
-    ],
-    [
-     1797852300,
-     4.05,
-     4.05,
-     4.05,
-     4.05
-    ],
-    [
-     1797853800,
-     4.0126,
-     4.0126,
-     4.0126,
-     4.0126
-    ],
-    [
-     1797854400,
-     4.0,
-     4.0168,
-     4.0,
-     4.0014
-    ],
-    [
-     1797855300,
-     4.15,
-     4.99,
-     4.02,
-     4.45
-    ],
-    [
-     1797855600,
-     4.4997,
-     5.06,
-     4.3,
-     4.8113
-    ],
-    [
-     1797855900,
-     4.81,
-     5.35,
-     4.4101,
-     4.46
-    ],
-    [
-     1797856200,
-     4.46,
-     4.47,
-     3.8,
-     4.05
-    ],
-    [
-     1797856500,
-     4.02,
-     4.18,
-     3.8924,
-     4.0
-    ],
-    [
-     1797856794,
-     3.99,
-     3.99,
-     3.99,
-     3.99
-    ]
-   ],
-   "news": [
-    {
-     "title": "Autozi Signs US$55 Million Investment MOUs with Multiple Investors to Accelerate Supply-Chain Integration and Strategic Growth",
-     "publisher": "GlobeNewswire",
-     "time": 1797855300,
-     "link": "https://finance.yahoo.com/technology/articles/autozi-signs-us-55-million-121500252.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    }
-   ],
-   "catalyst": "📰 ידיעה כללית"
-  },
-  {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.6307,
-   "change": 11.784437434279699,
-   "volume": 786162,
+   "close": 10.51,
+   "change": 10.515247108307046,
+   "volume": 826495,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 11.784437434279699,
-   "premarket_close": 10.6307,
-   "premarket_volume": 786162,
+   "premarket_change": 10.515247108307046,
+   "premarket_close": 10.51,
+   "premarket_volume": 826495,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.08443028832876558,
+   "volRatio": 0.08876187242868913,
    "stage": "early",
    "bars": [
     [
@@ -785,14 +680,21 @@
      10.53,
      10.6,
      10.4989,
-     10.5695
+     10.5767
     ],
     [
-     1797856795,
-     10.5767,
-     10.5767,
-     10.5767,
-     10.5767
+     1797856800,
+     10.5999,
+     10.7806,
+     10.5811,
+     10.6977
+    ],
+    [
+     1797857095,
+     10.75,
+     10.75,
+     10.75,
+     10.75
     ]
    ],
    "news": [
@@ -830,6 +732,125 @@
     }
    ],
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
+  },
+  {
+   "name": "AZI",
+   "description": "Autozi Internet Technology (Global) Ltd.",
+   "close": 4.425,
+   "change": 10.074626865671648,
+   "volume": 515159,
+   "relative_volume_10d_calc": 4.1376265936186085,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 2300,
+   "Value.Traded": 2788517.2199999997,
+   "high": 7.83,
+   "premarket_change": 10.074626865671648,
+   "premarket_close": 4.425,
+   "premarket_volume": 515159,
+   "average_volume_10d_calc": 236156.32400000002,
+   "open": 4.37,
+   "VWAP": 5.126666666666666,
+   "premarket_gap": 11.9402985074627,
+   "symbol": "NASDAQ:AZI",
+   "volRatio": 2.18143216016523,
+   "stage": "early",
+   "bars": [
+    [
+     1797845100,
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ],
+    [
+     1797847500,
+     4.0074,
+     4.0074,
+     4.0,
+     4.0
+    ],
+    [
+     1797852300,
+     4.05,
+     4.05,
+     4.05,
+     4.05
+    ],
+    [
+     1797853800,
+     4.0126,
+     4.0126,
+     4.0126,
+     4.0126
+    ],
+    [
+     1797854400,
+     4.0,
+     4.0168,
+     4.0,
+     4.0014
+    ],
+    [
+     1797855300,
+     4.15,
+     4.99,
+     4.02,
+     4.45
+    ],
+    [
+     1797855600,
+     4.4997,
+     5.06,
+     4.3,
+     4.8113
+    ],
+    [
+     1797855900,
+     4.81,
+     5.35,
+     4.4101,
+     4.46
+    ],
+    [
+     1797856200,
+     4.46,
+     4.47,
+     3.8,
+     4.05
+    ],
+    [
+     1797856500,
+     4.02,
+     4.18,
+     3.8924,
+     3.99
+    ],
+    [
+     1797856800,
+     4.01,
+     4.08,
+     3.9501,
+     4.0
+    ],
+    [
+     1797857076,
+     3.9608,
+     3.9608,
+     3.9608,
+     3.9608
+    ]
+   ],
+   "news": [
+    {
+     "title": "Autozi Signs US$55 Million Investment MOUs with Multiple Investors to Accelerate Supply-Chain Integration and Strategic Growth",
+     "publisher": "GlobeNewswire",
+     "time": 1797855300,
+     "link": "https://finance.yahoo.com/technology/articles/autozi-signs-us-55-million-121500252.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "📰 ידיעה כללית"
   }
  ]
 }
