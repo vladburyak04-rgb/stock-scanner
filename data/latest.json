@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:00:02+00:00",
+ "at": "2026-12-21T14:05:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 12,
-   "change": 77.77777777777779,
-   "volume": 4222935,
+   "close": 11.98,
+   "change": 77.48148148148148,
+   "volume": 4253207,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 77.77777777777779,
-   "premarket_close": 12,
-   "premarket_volume": 4222935,
+   "premarket_change": 77.48148148148148,
+   "premarket_close": 11.98,
+   "premarket_volume": 4253207,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 348.40973219147565,
+   "volRatio": 350.9072983185651,
    "stage": "full",
    "bars": [
     [
@@ -453,16 +453,23 @@
     [
      1797861300,
      11.855,
-     12.19,
+     12.24,
      11.855,
-     12.1
+     12.22
     ],
     [
-     1797861598,
-     12.2249,
-     12.2249,
-     12.2249,
-     12.2249
+     1797861600,
+     12.25,
+     12.2584,
+     12.07,
+     12.1201
+    ],
+    [
+     1797861888,
+     12.16,
+     12.16,
+     12.16,
+     12.16
     ]
    ],
    "news": [
@@ -488,23 +495,23 @@
   {
    "name": "CARS",
    "description": "Cars.com Inc.",
-   "close": 16.96,
-   "change": 32.190179267342174,
-   "volume": 545604,
+   "close": 16.97,
+   "change": 32.26812159002338,
+   "volume": 634653,
    "relative_volume_10d_calc": 1.9563242275054986,
    "exchange": "NYSE",
    "price_52_week_high": 14.02,
    "Value.Traded": 16244050.17,
    "high": 13,
-   "premarket_change": 32.190179267342174,
-   "premarket_close": 16.96,
-   "premarket_volume": 545604,
+   "premarket_change": 32.26812159002338,
+   "premarket_close": 16.97,
+   "premarket_volume": 634653,
    "average_volume_10d_calc": 709013.3,
    "open": 12.71,
    "VWAP": 12.783333333333333,
    "premarket_gap": 1.4809041309430984,
    "symbol": "NYSE:CARS",
-   "volRatio": 0.7695257620696254,
+   "volRatio": 0.8951214314315401,
    "stage": "full",
    "bars": [
     [
@@ -634,11 +641,18 @@
      16.96
     ],
     [
-     1797861526,
+     1797861600,
+     16.97,
+     16.98,
      16.96,
-     16.96,
-     16.96,
-     16.96
+     16.97
+    ],
+    [
+     1797861785,
+     16.9695,
+     16.9695,
+     16.9695,
+     16.9695
     ]
    ],
    "news": [
@@ -680,23 +694,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 11.14,
-   "change": 17.13985278654049,
-   "volume": 2009064,
+   "close": 11.0978,
+   "change": 16.696109358569924,
+   "volume": 2069917,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 17.13985278654049,
-   "premarket_close": 11.14,
-   "premarket_volume": 2009064,
+   "premarket_change": 16.696109358569924,
+   "premarket_close": 11.0978,
+   "premarket_volume": 2069917,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.21576450247015638,
+   "volRatio": 0.22229984294154823,
    "stage": "early",
    "bars": [
     [
@@ -1088,15 +1102,22 @@
      1797861300,
      11.26,
      11.3,
-     11.21,
-     11.21
+     11.2,
+     11.2314
     ],
     [
-     1797861598,
-     11.2314,
-     11.2314,
-     11.2314,
-     11.2314
+     1797861600,
+     11.24,
+     11.27,
+     11.2146,
+     11.2498
+    ],
+    [
+     1797861896,
+     11.33,
+     11.33,
+     11.33,
+     11.33
     ]
    ],
    "news": [
@@ -1138,23 +1159,23 @@
   {
    "name": "SERV",
    "description": "Serve Robotics Inc.",
-   "close": 2.454,
-   "change": 13.611111111111112,
-   "volume": 892163,
+   "close": 2.44,
+   "change": 12.962962962962955,
+   "volume": 922478,
    "relative_volume_10d_calc": 1.7069864785760465,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.08,
    "Value.Traded": 22432848.48,
    "high": 2.235,
-   "premarket_change": 13.611111111111112,
-   "premarket_close": 2.454,
-   "premarket_volume": 892163,
+   "premarket_change": 12.962962962962955,
+   "premarket_close": 2.44,
+   "premarket_volume": 922478,
    "average_volume_10d_calc": 6888384.6,
    "open": 2.105,
    "VWAP": 2.155,
    "premarket_gap": 5.092592592592586,
    "symbol": "NASDAQ:SERV",
-   "volRatio": 0.12951701332123647,
+   "volRatio": 0.13391789999646653,
    "stage": "early",
    "bars": [
     [
@@ -1494,11 +1515,18 @@
      2.44
     ],
     [
-     1797861522,
+     1797861600,
+     2.43,
      2.44,
-     2.44,
-     2.44,
-     2.44
+     2.43,
+     2.431
+    ],
+    [
+     1797861888,
+     2.4316,
+     2.4316,
+     2.4316,
+     2.4316
     ]
    ],
    "news": [],
@@ -1507,23 +1535,23 @@
   {
    "name": "SANA",
    "description": "Sana Biotechnology, Inc.",
-   "close": 2.5,
-   "change": 10.619469026548684,
-   "volume": 293412,
+   "close": 2.55,
+   "change": 12.831858407079649,
+   "volume": 334223,
    "relative_volume_10d_calc": 1.9428580690374826,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.2,
    "Value.Traded": 14222476.059999999,
    "high": 2.28,
-   "premarket_change": 10.619469026548684,
-   "premarket_close": 2.5,
-   "premarket_volume": 293412,
+   "premarket_change": 12.831858407079649,
+   "premarket_close": 2.55,
+   "premarket_volume": 334223,
    "average_volume_10d_calc": 3469457.1,
    "open": 2.23,
    "VWAP": 2.25,
    "premarket_gap": 1.5486725663716878,
    "symbol": "NASDAQ:SANA",
-   "volRatio": 0.0845700037622601,
+   "volRatio": 0.09633293923709274,
    "stage": "early",
    "bars": [
     [
@@ -1657,14 +1685,21 @@
      2.54,
      2.54,
      2.5066,
-     2.5131
+     2.52
     ],
     [
-     1797861580,
-     2.52,
-     2.52,
-     2.52,
-     2.52
+     1797861600,
+     2.5242,
+     2.5395,
+     2.5242,
+     2.5395
+    ],
+    [
+     1797861891,
+     2.5395,
+     2.5395,
+     2.5395,
+     2.5395
     ]
    ],
    "news": [
