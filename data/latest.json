@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:00:01+00:00",
+ "at": "2026-12-21T13:05:02+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.76,
-   "change": 74.22222222222223,
-   "volume": 3487678,
+   "close": 11.85,
+   "change": 75.55555555555556,
+   "volume": 3531186,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 74.22222222222223,
-   "premarket_close": 11.76,
-   "premarket_volume": 3487678,
+   "premarket_change": 75.55555555555556,
+   "premarket_close": 11.85,
+   "premarket_volume": 3531186,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 287.74796627229676,
+   "volRatio": 291.3375575466561,
    "stage": "full",
    "bars": [
     [
@@ -371,14 +371,21 @@
      12.1557,
      12.19,
      11.78,
-     11.85
+     11.88
     ],
     [
-     1797857996,
-     11.88,
-     11.88,
-     11.88,
-     11.88
+     1797858000,
+     11.86,
+     12.5,
+     11.8595,
+     12.0601
+    ],
+    [
+     1797858283,
+     12.0279,
+     12.0279,
+     12.0279,
+     12.0279
     ]
    ],
    "news": [
@@ -402,151 +409,236 @@
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   },
   {
-   "name": "VRXA",
-   "description": "Veraxa Biotech AG",
-   "close": 3.3,
-   "change": 16.19718309859155,
-   "volume": 183474,
-   "relative_volume_10d_calc": 0.8080169217994763,
+   "name": "VBIO",
+   "description": "Valion Bio, Inc.",
+   "close": 2.2196,
+   "change": 32.11904761904761,
+   "volume": 1798495,
+   "relative_volume_10d_calc": 0.11312775980718152,
    "exchange": "NASDAQ",
-   "price_52_week_high": 27.36,
-   "Value.Traded": 460423.63999999996,
-   "high": 3,
-   "premarket_change": 16.19718309859155,
-   "premarket_close": 3.3,
-   "premarket_volume": 183474,
-   "average_volume_10d_calc": 208346.1,
-   "open": 2.91,
-   "VWAP": 2.8567,
-   "premarket_gap": 2.4647887323943762,
-   "symbol": "NASDAQ:VRXA",
-   "volRatio": 0.8806212355306866,
-   "stage": "early",
+   "price_52_week_high": 251,
+   "Value.Traded": 1226665.44,
+   "high": 1.83,
+   "premarket_change": 32.11904761904761,
+   "premarket_close": 2.2196,
+   "premarket_volume": 1798495,
+   "average_volume_10d_calc": 5593304.5,
+   "open": 1.68,
+   "VWAP": 1.7033333333333334,
+   "premarket_gap": 11.309523809523819,
+   "symbol": "NASDAQ:VBIO",
+   "volRatio": 0.32154426779375234,
+   "stage": "full",
    "bars": [
     [
-     1797854400,
-     3.07,
-     3.35,
-     3.02,
-     3.2
+     1797847200,
+     1.81,
+     1.81,
+     1.81,
+     1.81
     ],
     [
-     1797854700,
-     3.1003,
-     3.1997,
-     3.04,
-     3.15
+     1797849300,
+     1.8187,
+     1.8187,
+     1.8187,
+     1.8187
+    ],
+    [
+     1797854400,
+     1.8055,
+     1.8055,
+     1.8055,
+     1.8055
     ],
     [
      1797855000,
-     3.04,
-     3.2587,
-     3.04,
-     3.2
+     1.8535,
+     1.8535,
+     1.8535,
+     1.8535
     ],
     [
      1797855300,
-     3.2048,
-     3.21,
-     3.2,
-     3.2
+     1.8503,
+     1.8503,
+     1.8503,
+     1.8503
     ],
     [
      1797855600,
-     3.2,
-     3.2095,
-     3.2,
-     3.2002
-    ],
-    [
-     1797855900,
-     3.21,
-     3.4,
-     3.2,
-     3.36
-    ],
-    [
-     1797856200,
-     3.3983,
-     3.56,
-     3.1387,
-     3.1931
-    ],
-    [
-     1797856500,
-     3.19,
-     3.38,
-     3.18,
-     3.3149
-    ],
-    [
-     1797856800,
-     3.3505,
-     3.359,
-     3.26,
-     3.3
+     1.8536,
+     1.8536,
+     1.8536,
+     1.8536
     ],
     [
      1797857100,
-     3.27,
-     3.2841,
-     3.12,
-     3.1906
+     1.85,
+     2.4699,
+     1.83,
+     2.2397
     ],
     [
      1797857400,
-     3.22,
-     3.24,
-     3.17,
-     3.2097
+     2.23,
+     2.45,
+     1.97,
+     2.05
     ],
     [
      1797857700,
-     3.1894,
-     3.2,
-     3.17,
-     3.17
+     2.0404,
+     2.15,
+     1.86,
+     1.9996
     ],
     [
-     1797857995,
-     3.1806,
-     3.1806,
-     3.1806,
-     3.1806
+     1797858000,
+     1.9902,
+     2.0,
+     1.87,
+     1.895
+    ],
+    [
+     1797858299,
+     1.895,
+     1.895,
+     1.895,
+     1.895
     ]
    ],
    "news": [
     {
-     "title": "VERAXA Biotech Enters Into First Strategic T-Cell Engager Collaboration",
-     "publisher": "GlobeNewswire",
-     "time": 1797854400,
-     "link": "https://finance.yahoo.com/healthcare/articles/veraxa-biotech-enters-first-strategic-120000469.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
+     "title": "Valion Bio Advances Divestiture of Velocity Bioworks CDMO Unit; Schedules January 2027 On-Site Due Diligence with Strategic Acquirer",
+     "publisher": "ACCESS Newswire",
+     "time": 1797857100,
+     "link": "https://finance.yahoo.com/healthcare/articles/valion-bio-advances-divestiture-velocity-124500808.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
     }
    ],
-   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
+   "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
+  },
+  {
+   "name": "CARS",
+   "description": "Cars.com Inc.",
+   "close": 16.75,
+   "change": 30.55339049103663,
+   "volume": 61760,
+   "relative_volume_10d_calc": 1.9563242275054986,
+   "exchange": "NYSE",
+   "price_52_week_high": 14.02,
+   "Value.Traded": 16244050.17,
+   "high": 13,
+   "premarket_change": 30.55339049103663,
+   "premarket_close": 16.75,
+   "premarket_volume": 61760,
+   "average_volume_10d_calc": 709013.3,
+   "open": 12.71,
+   "VWAP": 12.783333333333333,
+   "premarket_gap": 1.4809041309430984,
+   "symbol": "NYSE:CARS",
+   "volRatio": 0.08710696964358779,
+   "stage": "full",
+   "bars": [
+    [
+     1797856200,
+     13.02,
+     18.85,
+     13.02,
+     16.7
+    ],
+    [
+     1797856500,
+     16.67,
+     16.76,
+     16.634,
+     16.75
+    ],
+    [
+     1797856800,
+     16.74,
+     16.77,
+     16.7,
+     16.75
+    ],
+    [
+     1797857100,
+     16.7523,
+     16.78,
+     16.75,
+     16.75
+    ],
+    [
+     1797857400,
+     16.7556,
+     16.78,
+     16.75,
+     16.78
+    ],
+    [
+     1797857700,
+     16.75,
+     16.77,
+     16.75,
+     16.77
+    ],
+    [
+     1797858000,
+     16.7697,
+     16.85,
+     16.7697,
+     16.85
+    ],
+    [
+     1797858285,
+     16.85,
+     16.85,
+     16.85,
+     16.85
+    ]
+   ],
+   "news": [
+    {
+     "title": "Capital One to Acquire Cars.com",
+     "publisher": "Business Wire",
+     "time": 1797858000,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-acquire-cars-com-130000864.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    },
+    {
+     "title": "Market Chatter: Capital One Near Deal to Acquire Cars.com for $993 Million",
+     "publisher": "MT Newswires",
+     "time": 1797857514,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-capital-one-near-125154663.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    }
+   ],
+   "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
   },
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.77,
-   "change": 13.249211356466875,
-   "volume": 950413,
+   "close": 10.76,
+   "change": 13.144058885383808,
+   "volume": 980757,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 13.249211356466875,
-   "premarket_close": 10.77,
-   "premarket_volume": 950413,
+   "premarket_change": 13.144058885383808,
+   "premarket_close": 10.76,
+   "premarket_volume": 980757,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.1020701122941672,
+   "volRatio": 0.1053289223982527,
    "stage": "early",
    "bars": [
     [
@@ -860,9 +952,16 @@
     [
      1797858000,
      11.15,
-     11.15,
-     11.15,
-     11.15
+     11.2019,
+     11.0395,
+     11.2019
+    ],
+    [
+     1797858298,
+     11.2019,
+     11.2019,
+     11.2019,
+     11.2019
     ]
    ],
    "news": [
@@ -897,6 +996,139 @@
      "link": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
+    }
+   ],
+   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
+  },
+  {
+   "name": "VRXA",
+   "description": "Veraxa Biotech AG",
+   "close": 3.1906,
+   "change": 12.345070422535212,
+   "volume": 193328,
+   "relative_volume_10d_calc": 0.8080169217994763,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 27.36,
+   "Value.Traded": 460423.63999999996,
+   "high": 3,
+   "premarket_change": 12.345070422535212,
+   "premarket_close": 3.1906,
+   "premarket_volume": 193328,
+   "average_volume_10d_calc": 208346.1,
+   "open": 2.91,
+   "VWAP": 2.8567,
+   "premarket_gap": 2.4647887323943762,
+   "symbol": "NASDAQ:VRXA",
+   "volRatio": 0.9279175372133195,
+   "stage": "early",
+   "bars": [
+    [
+     1797854400,
+     3.07,
+     3.35,
+     3.02,
+     3.2
+    ],
+    [
+     1797854700,
+     3.1003,
+     3.1997,
+     3.04,
+     3.15
+    ],
+    [
+     1797855000,
+     3.04,
+     3.2587,
+     3.04,
+     3.2
+    ],
+    [
+     1797855300,
+     3.2048,
+     3.21,
+     3.2,
+     3.2
+    ],
+    [
+     1797855600,
+     3.2,
+     3.2095,
+     3.2,
+     3.2002
+    ],
+    [
+     1797855900,
+     3.21,
+     3.4,
+     3.2,
+     3.36
+    ],
+    [
+     1797856200,
+     3.3983,
+     3.56,
+     3.1387,
+     3.1931
+    ],
+    [
+     1797856500,
+     3.19,
+     3.38,
+     3.18,
+     3.3149
+    ],
+    [
+     1797856800,
+     3.3505,
+     3.359,
+     3.26,
+     3.3
+    ],
+    [
+     1797857100,
+     3.27,
+     3.2841,
+     3.12,
+     3.1906
+    ],
+    [
+     1797857400,
+     3.22,
+     3.24,
+     3.17,
+     3.2097
+    ],
+    [
+     1797857700,
+     3.1894,
+     3.2,
+     3.17,
+     3.1806
+    ],
+    [
+     1797858000,
+     3.1994,
+     3.1994,
+     3.1605,
+     3.1606
+    ],
+    [
+     1797858284,
+     3.1794,
+     3.1794,
+     3.1794,
+     3.1794
+    ]
+   ],
+   "news": [
+    {
+     "title": "VERAXA Biotech Enters Into First Strategic T-Cell Engager Collaboration",
+     "publisher": "GlobeNewswire",
+     "time": 1797854400,
+     "link": "https://finance.yahoo.com/healthcare/articles/veraxa-biotech-enters-first-strategic-120000469.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
     }
    ],
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"

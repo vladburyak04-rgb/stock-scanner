@@ -16,8 +16,8 @@
   ],
   "peakPrice": 12.51,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 11.76,
-  "lastAt": "2026-12-21T13:00:01+00:00"
+  "lastPrice": 11.85,
+  "lastAt": "2026-12-21T13:05:02+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -37,8 +37,8 @@
   ],
   "peakPrice": 2.766,
   "peakAt": "2026-12-21T09:58:15+00:00",
-  "lastPrice": 2.71,
-  "lastAt": "2026-12-21T13:00:01+00:00"
+  "lastPrice": 2.7085,
+  "lastAt": "2026-12-21T13:05:02+00:00"
  },
  {
   "id": "XE_20261221",
@@ -77,8 +77,8 @@
   ],
   "peakPrice": 11.0151,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 10.77,
-  "lastAt": "2026-12-21T13:00:01+00:00"
+  "lastPrice": 10.76,
+  "lastAt": "2026-12-21T13:05:02+00:00"
  },
  {
   "id": "MLYS_20261221",
@@ -116,8 +116,8 @@
   ],
   "peakPrice": 15.28,
   "peakAt": "2026-12-21T11:25:01+00:00",
-  "lastPrice": 13.87,
-  "lastAt": "2026-12-21T13:00:01+00:00"
+  "lastPrice": 13.8,
+  "lastAt": "2026-12-21T13:05:02+00:00"
  },
  {
   "id": "AZI_20261221",
@@ -147,8 +147,8 @@
   ],
   "peakPrice": 4.8702,
   "peakAt": "2026-12-21T12:40:01+00:00",
-  "lastPrice": 3.96,
-  "lastAt": "2026-12-21T13:00:01+00:00",
+  "lastPrice": 3.87,
+  "lastAt": "2026-12-21T13:05:02+00:00",
   "fullAt": "2026-12-21T12:40:01+00:00",
   "fullPrice": 4.8702
  },
@@ -181,7 +181,75 @@
   ],
   "peakPrice": 3.35,
   "peakAt": "2026-12-21T12:55:01+00:00",
-  "lastPrice": 3.3,
-  "lastAt": "2026-12-21T13:00:01+00:00"
+  "lastPrice": 3.1906,
+  "lastAt": "2026-12-21T13:05:02+00:00"
+ },
+ {
+  "id": "VBIO_20261221",
+  "symbol": "VBIO",
+  "tv": "NASDAQ:VBIO",
+  "name": "Valion Bio, Inc.",
+  "at": "2026-12-21T13:05:02+00:00",
+  "stage": "full",
+  "session": "pre",
+  "change": 32.11904761904761,
+  "alertPrice": 2.2196,
+  "relVol": 0.32154426779375234,
+  "tags": [
+   "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+   "⚠️ 70%+ מתחת לשיא השנתי"
+  ],
+  "news": [
+   {
+    "title": "Valion Bio Advances Divestiture of Velocity Bioworks CDMO Unit; Schedules January 2027 On-Site Due Diligence with Strategic Acquirer",
+    "publisher": "ACCESS Newswire",
+    "time": 1797857100,
+    "link": "https://finance.yahoo.com/healthcare/articles/valion-bio-advances-divestiture-velocity-124500808.html",
+    "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+    "level": "strong"
+   }
+  ],
+  "peakPrice": 2.2196,
+  "peakAt": "2026-12-21T13:05:02+00:00",
+  "lastPrice": 2.2196,
+  "lastAt": "2026-12-21T13:05:02+00:00"
+ },
+ {
+  "id": "CARS_20261221",
+  "symbol": "CARS",
+  "tv": "NYSE:CARS",
+  "name": "Cars.com Inc.",
+  "at": "2026-12-21T13:05:02+00:00",
+  "stage": "full",
+  "session": "pre",
+  "change": 30.55339049103663,
+  "alertPrice": 16.75,
+  "relVol": 0.08710696964358779,
+  "tags": [
+   "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+   "➖ קרוב לשיא השנתי: בערך 50/50"
+  ],
+  "news": [
+   {
+    "title": "Capital One to Acquire Cars.com",
+    "publisher": "Business Wire",
+    "time": 1797858000,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-acquire-cars-com-130000864.html",
+    "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+    "level": "strong"
+   },
+   {
+    "title": "Market Chatter: Capital One Near Deal to Acquire Cars.com for $993 Million",
+    "publisher": "MT Newswires",
+    "time": 1797857514,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-capital-one-near-125154663.html",
+    "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+    "level": "strong"
+   }
+  ],
+  "peakPrice": 16.75,
+  "peakAt": "2026-12-21T13:05:02+00:00",
+  "lastPrice": 16.75,
+  "lastAt": "2026-12-21T13:05:02+00:00"
  }
 ]
