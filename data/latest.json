@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:35:01+00:00",
+ "at": "2026-12-21T12:40:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 12,
-   "change": 77.77777777777779,
-   "volume": 3141790,
+   "close": 11.69,
+   "change": 73.18518518518518,
+   "volume": 3243833,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 77.77777777777779,
-   "premarket_close": 12,
-   "premarket_volume": 3141790,
+   "premarket_change": 73.18518518518518,
+   "premarket_close": 11.69,
+   "premarket_volume": 3243833,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 259.2107651436397,
+   "volRatio": 267.629737801759,
    "stage": "full",
    "bars": [
     [
@@ -335,15 +335,22 @@
      1797856200,
      11.6526,
      11.8,
-     11.5301,
-     11.6234
+     11.5,
+     11.5
     ],
     [
-     1797856498,
-     11.5201,
-     11.5201,
-     11.5201,
-     11.5201
+     1797856500,
+     11.5084,
+     11.6101,
+     11.43,
+     11.55
+    ],
+    [
+     1797856798,
+     11.67,
+     11.67,
+     11.67,
+     11.67
     ]
    ],
    "news": [
@@ -369,24 +376,24 @@
   {
    "name": "AZI",
    "description": "Autozi Internet Technology (Global) Ltd.",
-   "close": 4.65,
-   "change": 15.671641791044797,
-   "volume": 111578,
+   "close": 4.8702,
+   "change": 21.149253731343286,
+   "volume": 264393,
    "relative_volume_10d_calc": 4.1376265936186085,
    "exchange": "NASDAQ",
    "price_52_week_high": 2300,
    "Value.Traded": 2788517.2199999997,
    "high": 7.83,
-   "premarket_change": 15.671641791044797,
-   "premarket_close": 4.65,
-   "premarket_volume": 111578,
+   "premarket_change": 21.149253731343286,
+   "premarket_close": 4.8702,
+   "premarket_volume": 264393,
    "average_volume_10d_calc": 236156.32400000002,
    "open": 4.37,
    "VWAP": 5.126666666666666,
    "premarket_gap": 11.9402985074627,
    "symbol": "NASDAQ:AZI",
-   "volRatio": 0.472475172843561,
-   "stage": "early",
+   "volRatio": 1.119567731753819,
+   "stage": "full",
    "bars": [
     [
      1797845100,
@@ -449,14 +456,21 @@
      4.46,
      4.47,
      3.8,
-     4.0049
+     4.05
     ],
     [
-     1797856498,
-     4.05,
-     4.05,
-     4.05,
-     4.05
+     1797856500,
+     4.02,
+     4.18,
+     3.8924,
+     4.0
+    ],
+    [
+     1797856794,
+     3.99,
+     3.99,
+     3.99,
+     3.99
     ]
    ],
    "news": [
@@ -472,364 +486,25 @@
    "catalyst": "📰 ידיעה כללית"
   },
   {
-   "name": "MLYS",
-   "description": "Mineralys Therapeutics, Inc.",
-   "close": 14.1498,
-   "change": 11.944620253164558,
-   "volume": 343337,
-   "relative_volume_10d_calc": 2.686081884676589,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 38.225,
-   "Value.Traded": 56892184.96,
-   "high": 13.32,
-   "premarket_change": 11.944620253164558,
-   "premarket_close": 14.1498,
-   "premarket_volume": 343337,
-   "average_volume_10d_calc": 1988871.9,
-   "open": 13.06,
-   "VWAP": 12.86,
-   "premarket_gap": 13.924050632911388,
-   "symbol": "NASDAQ:MLYS",
-   "volRatio": 0.17262901647914078,
-   "stage": "early",
-   "bars": [
-    [
-     1797843600,
-     14.27,
-     14.27,
-     14.26,
-     14.26
-    ],
-    [
-     1797843900,
-     14.29,
-     14.29,
-     14.2703,
-     14.2703
-    ],
-    [
-     1797844200,
-     14.33,
-     14.35,
-     14.33,
-     14.33
-    ],
-    [
-     1797844800,
-     14.33,
-     14.33,
-     14.33,
-     14.33
-    ],
-    [
-     1797845100,
-     14.4206,
-     14.5857,
-     14.4206,
-     14.5857
-    ],
-    [
-     1797845400,
-     14.57,
-     14.64,
-     14.56,
-     14.6091
-    ],
-    [
-     1797845700,
-     14.61,
-     14.62,
-     14.61,
-     14.62
-    ],
-    [
-     1797846300,
-     14.65,
-     14.65,
-     14.61,
-     14.61
-    ],
-    [
-     1797847200,
-     14.75,
-     14.75,
-     14.75,
-     14.75
-    ],
-    [
-     1797847500,
-     14.9771,
-     14.9771,
-     14.9771,
-     14.9771
-    ],
-    [
-     1797847800,
-     14.95,
-     15.0,
-     14.5325,
-     15.0
-    ],
-    [
-     1797848100,
-     15.0,
-     15.08,
-     14.91,
-     15.08
-    ],
-    [
-     1797848400,
-     15.07,
-     15.2,
-     15.07,
-     15.2
-    ],
-    [
-     1797848700,
-     15.2,
-     15.22,
-     15.15,
-     15.22
-    ],
-    [
-     1797849000,
-     15.2,
-     15.2,
-     15.19,
-     15.19
-    ],
-    [
-     1797849300,
-     15.19,
-     15.23,
-     15.17,
-     15.23
-    ],
-    [
-     1797849600,
-     15.21,
-     15.22,
-     15.01,
-     15.01
-    ],
-    [
-     1797849900,
-     15.1,
-     15.1,
-     15.1,
-     15.1
-    ],
-    [
-     1797850200,
-     14.98,
-     15.01,
-     14.98,
-     15.01
-    ],
-    [
-     1797850500,
-     15.13,
-     15.2,
-     15.05,
-     15.05
-    ],
-    [
-     1797850800,
-     15.24,
-     15.2778,
-     15.2,
-     15.2778
-    ],
-    [
-     1797851100,
-     15.2,
-     15.28,
-     15.2,
-     15.28
-    ],
-    [
-     1797851400,
-     15.06,
-     15.1,
-     15.0238,
-     15.1
-    ],
-    [
-     1797851700,
-     15.3,
-     15.3,
-     15.22,
-     15.22
-    ],
-    [
-     1797852000,
-     15.2,
-     15.2,
-     15.2,
-     15.2
-    ],
-    [
-     1797852300,
-     15.2,
-     15.21,
-     15.13,
-     15.2
-    ],
-    [
-     1797852600,
-     15.15,
-     15.2008,
-     15.15,
-     15.2
-    ],
-    [
-     1797852900,
-     15.2,
-     15.2005,
-     15.2,
-     15.2005
-    ],
-    [
-     1797853200,
-     15.18,
-     15.19,
-     15.18,
-     15.19
-    ],
-    [
-     1797853500,
-     15.19,
-     15.2,
-     15.18,
-     15.2
-    ],
-    [
-     1797853800,
-     15.21,
-     15.21,
-     15.19,
-     15.2
-    ],
-    [
-     1797854100,
-     15.2,
-     15.2,
-     15.2,
-     15.2
-    ],
-    [
-     1797854400,
-     15.19,
-     15.4891,
-     14.362,
-     14.4588
-    ],
-    [
-     1797854700,
-     14.5,
-     14.81,
-     13.45,
-     13.71
-    ],
-    [
-     1797855000,
-     13.73,
-     14.07,
-     13.35,
-     14.0
-    ],
-    [
-     1797855300,
-     14.17,
-     14.33,
-     14.0,
-     14.1498
-    ],
-    [
-     1797855600,
-     14.0,
-     14.05,
-     13.65,
-     13.65
-    ],
-    [
-     1797855900,
-     13.6521,
-     13.9423,
-     13.5,
-     13.87
-    ],
-    [
-     1797856200,
-     13.9,
-     13.92,
-     13.7,
-     13.91
-    ],
-    [
-     1797856486,
-     13.98,
-     13.98,
-     13.98,
-     13.98
-    ]
-   ],
-   "news": [
-    {
-     "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
-     "publisher": "GlobeNewswire",
-     "time": 1797854400,
-     "link": "https://finance.yahoo.com/news/fda-approves-mineralys-therapeutics-lohypto-120000948.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    },
-    {
-     "title": "FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict",
-     "publisher": "Stocktwits",
-     "time": 1797854160,
-     "link": "https://finance.yahoo.com/healthcare/articles/fda-decision-watch-mineralys-eyes-115600395.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    },
-    {
-     "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
-     "publisher": "Stocktwits",
-     "time": 1797820154,
-     "link": "https://finance.yahoo.com/healthcare/articles/gilead-7-8b-cancer-bet-022914135.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    },
-    {
-     "title": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
-     "publisher": "Stocktwits",
-     "time": 1797634138,
-     "link": "https://finance.yahoo.com/healthcare/articles/mlys-stock-hits-fresh-52-224858979.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    }
-   ],
-   "catalyst": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות"
-  },
-  {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.6382,
-   "change": 11.863301787592006,
-   "volume": 759877,
+   "close": 10.6307,
+   "change": 11.784437434279699,
+   "volume": 786162,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 11.863301787592006,
-   "premarket_close": 10.6382,
-   "premarket_volume": 759877,
+   "premarket_change": 11.784437434279699,
+   "premarket_close": 10.6307,
+   "premarket_volume": 786162,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.0816073966999135,
+   "volRatio": 0.08443028832876558,
    "stage": "early",
    "bars": [
     [
@@ -1103,14 +778,21 @@
      10.48,
      10.58,
      10.46,
-     10.55
+     10.5293
     ],
     [
-     1797856498,
-     10.5293,
-     10.5293,
-     10.5293,
-     10.5293
+     1797856500,
+     10.53,
+     10.6,
+     10.4989,
+     10.5695
+    ],
+    [
+     1797856795,
+     10.5767,
+     10.5767,
+     10.5767,
+     10.5767
     ]
    ],
    "news": [
