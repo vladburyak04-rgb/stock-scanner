@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T11:50:01+00:00",
+ "at": "2026-12-21T11:55:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.9,
-   "change": 76.2962962962963,
-   "volume": 2054700,
+   "close": 12.19,
+   "change": 80.59259259259258,
+   "volume": 2204832,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 76.2962962962963,
-   "premarket_close": 11.9,
-   "premarket_volume": 2054700,
+   "premarket_change": 80.59259259259258,
+   "premarket_close": 12.19,
+   "premarket_volume": 2204832,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 169.52131082619672,
+   "volRatio": 181.90782634523043,
    "stage": "full",
    "bars": [
     [
@@ -273,14 +273,21 @@
      12.0456,
      12.2292,
      11.69,
-     11.7962
+     11.7237
     ],
     [
-     1797853794,
-     11.7237,
-     11.7237,
-     11.7237,
-     11.7237
+     1797853800,
+     11.7571,
+     12.14,
+     11.7571,
+     11.9389
+    ],
+    [
+     1797854096,
+     11.96,
+     11.96,
+     11.96,
+     11.96
     ]
    ],
    "news": [
@@ -298,23 +305,23 @@
   {
    "name": "MLYS",
    "description": "Mineralys Therapeutics, Inc.",
-   "close": 15.2,
-   "change": 20.253164556962012,
-   "volume": 79065,
+   "close": 15.2005,
+   "change": 20.25712025316455,
+   "volume": 82840,
    "relative_volume_10d_calc": 2.686081884676589,
    "exchange": "NASDAQ",
    "price_52_week_high": 38.225,
    "Value.Traded": 56892184.96,
    "high": 13.32,
-   "premarket_change": 20.253164556962012,
-   "premarket_close": 15.2,
-   "premarket_volume": 79065,
+   "premarket_change": 20.25712025316455,
+   "premarket_close": 15.2005,
+   "premarket_volume": 82840,
    "average_volume_10d_calc": 1988871.9,
    "open": 13.06,
    "VWAP": 12.86,
    "premarket_gap": 13.924050632911388,
    "symbol": "NASDAQ:MLYS",
-   "volRatio": 0.03975369152734271,
+   "volRatio": 0.041651752433125536,
    "stage": "full",
    "bars": [
     [
@@ -523,12 +530,19 @@
     [
      1797853500,
      15.19,
-     15.197,
+     15.2,
      15.18,
-     15.1897
+     15.2
     ],
     [
-     1797853685,
+     1797853800,
+     15.21,
+     15.21,
+     15.19,
+     15.19
+    ],
+    [
+     1797853951,
      15.2,
      15.2,
      15.2,
@@ -558,23 +572,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.66,
-   "change": 12.092534174553107,
-   "volume": 412941,
+   "close": 10.74,
+   "change": 12.93375394321767,
+   "volume": 425243,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 12.092534174553107,
-   "premarket_close": 10.66,
-   "premarket_volume": 412941,
+   "premarket_change": 12.93375394321767,
+   "premarket_close": 10.74,
+   "premarket_volume": 425243,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.04434801948296761,
+   "volRatio": 0.04566919935050188,
    "stage": "early",
    "bars": [
     [
@@ -783,16 +797,23 @@
     [
      1797853500,
      10.8,
-     10.9,
+     10.9203,
      10.8,
-     10.88
+     10.89
     ],
     [
-     1797853792,
-     10.89,
-     10.89,
-     10.89,
-     10.89
+     1797853800,
+     10.88,
+     10.95,
+     10.8,
+     10.9378
+    ],
+    [
+     1797854092,
+     10.9,
+     10.9,
+     10.9,
+     10.9
     ]
    ],
    "news": [
