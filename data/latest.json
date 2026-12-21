@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:05:02+00:00",
+ "at": "2026-12-21T13:10:02+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.85,
-   "change": 75.55555555555556,
-   "volume": 3531186,
+   "close": 12.12,
+   "change": 79.55555555555554,
+   "volume": 3588580,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 75.55555555555556,
-   "premarket_close": 11.85,
-   "premarket_volume": 3531186,
+   "premarket_change": 79.55555555555554,
+   "premarket_close": 12.12,
+   "premarket_volume": 3588580,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 291.3375575466561,
+   "volRatio": 296.07280167648463,
    "stage": "full",
    "bars": [
     [
@@ -378,14 +378,21 @@
      11.86,
      12.5,
      11.8595,
-     12.0601
+     12.0279
     ],
     [
-     1797858283,
-     12.0279,
-     12.0279,
-     12.0279,
-     12.0279
+     1797858300,
+     12.06,
+     12.42,
+     12.01,
+     12.3101
+    ],
+    [
+     1797858593,
+     12.31,
+     12.31,
+     12.31,
+     12.31
     ]
    ],
    "news": [
@@ -409,25 +416,131 @@
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   },
   {
+   "name": "CARS",
+   "description": "Cars.com Inc.",
+   "close": 16.77,
+   "change": 30.70927513639906,
+   "volume": 68147,
+   "relative_volume_10d_calc": 1.9563242275054986,
+   "exchange": "NYSE",
+   "price_52_week_high": 14.02,
+   "Value.Traded": 16244050.17,
+   "high": 13,
+   "premarket_change": 30.70927513639906,
+   "premarket_close": 16.77,
+   "premarket_volume": 68147,
+   "average_volume_10d_calc": 709013.3,
+   "open": 12.71,
+   "VWAP": 12.783333333333333,
+   "premarket_gap": 1.4809041309430984,
+   "symbol": "NYSE:CARS",
+   "volRatio": 0.09611526328208511,
+   "stage": "full",
+   "bars": [
+    [
+     1797856200,
+     13.02,
+     18.85,
+     13.02,
+     16.7
+    ],
+    [
+     1797856500,
+     16.67,
+     16.76,
+     16.634,
+     16.75
+    ],
+    [
+     1797856800,
+     16.74,
+     16.77,
+     16.7,
+     16.75
+    ],
+    [
+     1797857100,
+     16.7523,
+     16.78,
+     16.75,
+     16.75
+    ],
+    [
+     1797857400,
+     16.7556,
+     16.78,
+     16.75,
+     16.78
+    ],
+    [
+     1797857700,
+     16.75,
+     16.77,
+     16.75,
+     16.77
+    ],
+    [
+     1797858000,
+     16.7697,
+     16.85,
+     16.7697,
+     16.85
+    ],
+    [
+     1797858300,
+     16.8669,
+     16.9057,
+     16.85,
+     16.88
+    ],
+    [
+     1797858583,
+     16.88,
+     16.88,
+     16.88,
+     16.88
+    ]
+   ],
+   "news": [
+    {
+     "title": "Capital One to Acquire Cars.com",
+     "publisher": "Business Wire",
+     "time": 1797858000,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-acquire-cars-com-130000864.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    },
+    {
+     "title": "Market Chatter: Capital One Near Deal to Acquire Cars.com for $993 Million",
+     "publisher": "MT Newswires",
+     "time": 1797857514,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-capital-one-near-125154663.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    }
+   ],
+   "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
+  },
+  {
    "name": "VBIO",
    "description": "Valion Bio, Inc.",
-   "close": 2.2196,
-   "change": 32.11904761904761,
-   "volume": 1798495,
+   "close": 2.0395,
+   "change": 21.39880952380952,
+   "volume": 3957910,
    "relative_volume_10d_calc": 0.11312775980718152,
    "exchange": "NASDAQ",
    "price_52_week_high": 251,
    "Value.Traded": 1226665.44,
    "high": 1.83,
-   "premarket_change": 32.11904761904761,
-   "premarket_close": 2.2196,
-   "premarket_volume": 1798495,
+   "premarket_change": 21.39880952380952,
+   "premarket_close": 2.0395,
+   "premarket_volume": 3957910,
    "average_volume_10d_calc": 5593304.5,
    "open": 1.68,
    "VWAP": 1.7033333333333334,
    "premarket_gap": 11.309523809523819,
    "symbol": "NASDAQ:VBIO",
-   "volRatio": 0.32154426779375234,
+   "volRatio": 0.7076156858615511,
    "stage": "full",
    "bars": [
     [
@@ -501,11 +614,18 @@
      1.895
     ],
     [
-     1797858299,
-     1.895,
-     1.895,
-     1.895,
-     1.895
+     1797858300,
+     1.8904,
+     1.95,
+     1.89,
+     1.93
+    ],
+    [
+     1797858600,
+     1.9207,
+     1.9207,
+     1.9207,
+     1.9207
     ]
    ],
    "news": [
@@ -521,124 +641,25 @@
    "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
   },
   {
-   "name": "CARS",
-   "description": "Cars.com Inc.",
-   "close": 16.75,
-   "change": 30.55339049103663,
-   "volume": 61760,
-   "relative_volume_10d_calc": 1.9563242275054986,
-   "exchange": "NYSE",
-   "price_52_week_high": 14.02,
-   "Value.Traded": 16244050.17,
-   "high": 13,
-   "premarket_change": 30.55339049103663,
-   "premarket_close": 16.75,
-   "premarket_volume": 61760,
-   "average_volume_10d_calc": 709013.3,
-   "open": 12.71,
-   "VWAP": 12.783333333333333,
-   "premarket_gap": 1.4809041309430984,
-   "symbol": "NYSE:CARS",
-   "volRatio": 0.08710696964358779,
-   "stage": "full",
-   "bars": [
-    [
-     1797856200,
-     13.02,
-     18.85,
-     13.02,
-     16.7
-    ],
-    [
-     1797856500,
-     16.67,
-     16.76,
-     16.634,
-     16.75
-    ],
-    [
-     1797856800,
-     16.74,
-     16.77,
-     16.7,
-     16.75
-    ],
-    [
-     1797857100,
-     16.7523,
-     16.78,
-     16.75,
-     16.75
-    ],
-    [
-     1797857400,
-     16.7556,
-     16.78,
-     16.75,
-     16.78
-    ],
-    [
-     1797857700,
-     16.75,
-     16.77,
-     16.75,
-     16.77
-    ],
-    [
-     1797858000,
-     16.7697,
-     16.85,
-     16.7697,
-     16.85
-    ],
-    [
-     1797858285,
-     16.85,
-     16.85,
-     16.85,
-     16.85
-    ]
-   ],
-   "news": [
-    {
-     "title": "Capital One to Acquire Cars.com",
-     "publisher": "Business Wire",
-     "time": 1797858000,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-acquire-cars-com-130000864.html",
-     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
-     "level": "strong"
-    },
-    {
-     "title": "Market Chatter: Capital One Near Deal to Acquire Cars.com for $993 Million",
-     "publisher": "MT Newswires",
-     "time": 1797857514,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-capital-one-near-125154663.html",
-     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
-     "level": "strong"
-    }
-   ],
-   "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
-  },
-  {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.76,
-   "change": 13.144058885383808,
-   "volume": 980757,
+   "close": 11.03,
+   "change": 15.983175604626704,
+   "volume": 1060159,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 13.144058885383808,
-   "premarket_close": 10.76,
-   "premarket_volume": 980757,
+   "premarket_change": 15.983175604626704,
+   "premarket_close": 11.03,
+   "premarket_volume": 1060159,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.1053289223982527,
+   "volRatio": 0.11385634264227447,
    "stage": "early",
    "bars": [
     [
@@ -957,11 +978,18 @@
      11.2019
     ],
     [
-     1797858298,
-     11.2019,
-     11.2019,
-     11.2019,
-     11.2019
+     1797858300,
+     11.15,
+     11.21,
+     11.0,
+     11.1
+    ],
+    [
+     1797858595,
+     11.1078,
+     11.1078,
+     11.1078,
+     11.1078
     ]
    ],
    "news": [
@@ -1003,23 +1031,23 @@
   {
    "name": "VRXA",
    "description": "Veraxa Biotech AG",
-   "close": 3.1906,
-   "change": 12.345070422535212,
-   "volume": 193328,
+   "close": 3.2,
+   "change": 12.67605633802818,
+   "volume": 197839,
    "relative_volume_10d_calc": 0.8080169217994763,
    "exchange": "NASDAQ",
    "price_52_week_high": 27.36,
    "Value.Traded": 460423.63999999996,
    "high": 3,
-   "premarket_change": 12.345070422535212,
-   "premarket_close": 3.1906,
-   "premarket_volume": 193328,
+   "premarket_change": 12.67605633802818,
+   "premarket_close": 3.2,
+   "premarket_volume": 197839,
    "average_volume_10d_calc": 208346.1,
    "open": 2.91,
    "VWAP": 2.8567,
    "premarket_gap": 2.4647887323943762,
    "symbol": "NASDAQ:VRXA",
-   "volRatio": 0.9279175372133195,
+   "volRatio": 0.949569010411042,
    "stage": "early",
    "bars": [
     [
@@ -1110,18 +1138,33 @@
      1797858000,
      3.1994,
      3.1994,
-     3.1605,
-     3.1606
+     3.16,
+     3.1794
     ],
     [
-     1797858284,
-     3.1794,
-     3.1794,
-     3.1794,
-     3.1794
+     1797858300,
+     3.1705,
+     3.1705,
+     3.17,
+     3.1701
+    ],
+    [
+     1797858423,
+     3.17,
+     3.17,
+     3.17,
+     3.17
     ]
    ],
    "news": [
+    {
+     "title": "Veraxa Biotech Enters Up to $1.11 Billion T-Cell Engager Deal With Johnson & Johnson",
+     "publisher": "MT Newswires",
+     "time": 1797857732,
+     "link": "https://finance.yahoo.com/healthcare/articles/veraxa-biotech-enters-1-11-125532488.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    },
     {
      "title": "VERAXA Biotech Enters Into First Strategic T-Cell Engager Collaboration",
      "publisher": "GlobeNewswire",
