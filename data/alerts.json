@@ -16,8 +16,8 @@
   ],
   "peakPrice": 12.51,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 12.15,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "lastPrice": 12.05,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -37,8 +37,8 @@
   ],
   "peakPrice": 2.79,
   "peakAt": "2026-12-21T13:20:01+00:00",
-  "lastPrice": 2.73,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "lastPrice": 2.76,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "XE_20261221",
@@ -77,8 +77,8 @@
   ],
   "peakPrice": 11.265,
   "peakAt": "2026-12-21T13:40:02+00:00",
-  "lastPrice": 11.265,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "lastPrice": 11.23,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "MLYS_20261221",
@@ -116,8 +116,8 @@
   ],
   "peakPrice": 15.28,
   "peakAt": "2026-12-21T11:25:01+00:00",
-  "lastPrice": 14.07,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "lastPrice": 14.21,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "AZI_20261221",
@@ -148,7 +148,7 @@
   "peakPrice": 4.8702,
   "peakAt": "2026-12-21T12:40:01+00:00",
   "lastPrice": 4.33,
-  "lastAt": "2026-12-21T14:20:03+00:00",
+  "lastAt": "2026-12-21T14:25:03+00:00",
   "fullAt": "2026-12-21T12:40:01+00:00",
   "fullPrice": 4.8702
  },
@@ -182,7 +182,7 @@
   "peakPrice": 3.35,
   "peakAt": "2026-12-21T12:55:01+00:00",
   "lastPrice": 2.99,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "VBIO_20261221",
@@ -211,8 +211,8 @@
   ],
   "peakPrice": 2.2196,
   "peakAt": "2026-12-21T13:05:02+00:00",
-  "lastPrice": 1.96,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "lastPrice": 1.91,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "CARS_20261221",
@@ -247,10 +247,10 @@
     "level": "strong"
    }
   ],
-  "peakPrice": 16.97,
-  "peakAt": "2026-12-21T13:35:02+00:00",
-  "lastPrice": 16.96,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "peakPrice": 16.975,
+  "peakAt": "2026-12-21T14:25:03+00:00",
+  "lastPrice": 16.975,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "SERV_20261221",
@@ -272,8 +272,8 @@
   "news": [],
   "peakPrice": 2.53,
   "peakAt": "2026-12-21T13:50:02+00:00",
-  "lastPrice": 2.4316,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "lastPrice": 2.42,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "SANA_20261221",
@@ -311,8 +311,8 @@
   ],
   "peakPrice": 2.5651,
   "peakAt": "2026-12-21T13:45:02+00:00",
-  "lastPrice": 2.5395,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "lastPrice": 2.53,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  },
  {
   "id": "ASTS_20261221",
@@ -348,9 +348,68 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 31.79,
-  "peakAt": "2026-12-21T14:20:03+00:00",
-  "lastPrice": 31.79,
-  "lastAt": "2026-12-21T14:20:03+00:00"
+  "peakPrice": 31.8,
+  "peakAt": "2026-12-21T14:25:03+00:00",
+  "lastPrice": 31.8,
+  "lastAt": "2026-12-21T14:25:03+00:00"
+ },
+ {
+  "id": "TWG_20261221",
+  "symbol": "TWG",
+  "tv": "NASDAQ:TWG",
+  "name": "Top Wealth Group Holding Limited",
+  "at": "2026-12-21T14:25:03+00:00",
+  "stage": "full",
+  "session": "pre",
+  "change": 42.28873239436622,
+  "alertPrice": 2.0205,
+  "relVol": 0.3950427876496783,
+  "tags": [
+   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
+   "⚠️ 70%+ מתחת לשיא השנתי"
+  ],
+  "news": [],
+  "peakPrice": 2.0205,
+  "peakAt": "2026-12-21T14:25:03+00:00",
+  "lastPrice": 2.0205,
+  "lastAt": "2026-12-21T14:25:03+00:00"
+ },
+ {
+  "id": "ONDS_20261221",
+  "symbol": "ONDS",
+  "tv": "NASDAQ:ONDS",
+  "name": "Ondas Inc",
+  "at": "2026-12-21T14:25:03+00:00",
+  "stage": "early",
+  "session": "pre",
+  "change": 10.681623931623937,
+  "alertPrice": 5.1799,
+  "relVol": 0.09714879326492863,
+  "tags": [
+   "🤝 עסקה / חוזה / שיתוף פעולה",
+   "מתוך התראות 10% דומות בטרום: 56% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
+  ],
+  "news": [
+   {
+    "title": "Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
+    "publisher": "24/7 Wall St.",
+    "time": 1797854609,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ondas-down-52-one-analyst-120329892.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   },
+   {
+    "title": "Kratos Is Down 75% From Its January High. Is It Time to Sell, or Load Up?",
+    "publisher": "TIKR",
+    "time": 1797777583,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-75-january-high-143943495.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   }
+  ],
+  "peakPrice": 5.1799,
+  "peakAt": "2026-12-21T14:25:03+00:00",
+  "lastPrice": 5.1799,
+  "lastAt": "2026-12-21T14:25:03+00:00"
  }
 ]
