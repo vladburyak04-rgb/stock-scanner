@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:10:02+00:00",
+ "at": "2026-12-21T13:15:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 12.12,
-   "change": 79.55555555555554,
-   "volume": 3588580,
+   "close": 11.85,
+   "change": 75.55555555555556,
+   "volume": 3681675,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 79.55555555555554,
-   "premarket_close": 12.12,
-   "premarket_volume": 3588580,
+   "premarket_change": 75.55555555555556,
+   "premarket_close": 11.85,
+   "premarket_volume": 3681675,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 296.07280167648463,
+   "volRatio": 303.75352705311616,
    "stage": "full",
    "bars": [
     [
@@ -385,14 +385,21 @@
      12.06,
      12.42,
      12.01,
-     12.3101
+     12.31
     ],
     [
-     1797858593,
-     12.31,
-     12.31,
-     12.31,
-     12.31
+     1797858600,
+     12.37,
+     12.5,
+     12.1508,
+     12.3697
+    ],
+    [
+     1797858894,
+     12.25,
+     12.25,
+     12.25,
+     12.25
     ]
    ],
    "news": [
@@ -418,23 +425,23 @@
   {
    "name": "CARS",
    "description": "Cars.com Inc.",
-   "close": 16.77,
-   "change": 30.70927513639906,
-   "volume": 68147,
+   "close": 16.76,
+   "change": 30.63133281371786,
+   "volume": 79048,
    "relative_volume_10d_calc": 1.9563242275054986,
    "exchange": "NYSE",
    "price_52_week_high": 14.02,
    "Value.Traded": 16244050.17,
    "high": 13,
-   "premarket_change": 30.70927513639906,
-   "premarket_close": 16.77,
-   "premarket_volume": 68147,
+   "premarket_change": 30.63133281371786,
+   "premarket_close": 16.76,
+   "premarket_volume": 79048,
    "average_volume_10d_calc": 709013.3,
    "open": 12.71,
    "VWAP": 12.783333333333333,
    "premarket_gap": 1.4809041309430984,
    "symbol": "NYSE:CARS",
-   "volRatio": 0.09611526328208511,
+   "volRatio": 0.1114901511720584,
    "stage": "full",
    "bars": [
     [
@@ -474,7 +481,7 @@
     ],
     [
      1797857700,
-     16.75,
+     16.77,
      16.77,
      16.75,
      16.77
@@ -494,11 +501,18 @@
      16.88
     ],
     [
-     1797858583,
-     16.88,
-     16.88,
-     16.88,
-     16.88
+     1797858600,
+     16.89,
+     16.91,
+     16.89,
+     16.89
+    ],
+    [
+     1797858860,
+     16.8916,
+     16.8916,
+     16.8916,
+     16.8916
     ]
    ],
    "news": [
@@ -522,144 +536,25 @@
    "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
   },
   {
-   "name": "VBIO",
-   "description": "Valion Bio, Inc.",
-   "close": 2.0395,
-   "change": 21.39880952380952,
-   "volume": 3957910,
-   "relative_volume_10d_calc": 0.11312775980718152,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 251,
-   "Value.Traded": 1226665.44,
-   "high": 1.83,
-   "premarket_change": 21.39880952380952,
-   "premarket_close": 2.0395,
-   "premarket_volume": 3957910,
-   "average_volume_10d_calc": 5593304.5,
-   "open": 1.68,
-   "VWAP": 1.7033333333333334,
-   "premarket_gap": 11.309523809523819,
-   "symbol": "NASDAQ:VBIO",
-   "volRatio": 0.7076156858615511,
-   "stage": "full",
-   "bars": [
-    [
-     1797847200,
-     1.81,
-     1.81,
-     1.81,
-     1.81
-    ],
-    [
-     1797849300,
-     1.8187,
-     1.8187,
-     1.8187,
-     1.8187
-    ],
-    [
-     1797854400,
-     1.8055,
-     1.8055,
-     1.8055,
-     1.8055
-    ],
-    [
-     1797855000,
-     1.8535,
-     1.8535,
-     1.8535,
-     1.8535
-    ],
-    [
-     1797855300,
-     1.8503,
-     1.8503,
-     1.8503,
-     1.8503
-    ],
-    [
-     1797855600,
-     1.8536,
-     1.8536,
-     1.8536,
-     1.8536
-    ],
-    [
-     1797857100,
-     1.85,
-     2.4699,
-     1.83,
-     2.2397
-    ],
-    [
-     1797857400,
-     2.23,
-     2.45,
-     1.97,
-     2.05
-    ],
-    [
-     1797857700,
-     2.0404,
-     2.15,
-     1.86,
-     1.9996
-    ],
-    [
-     1797858000,
-     1.9902,
-     2.0,
-     1.87,
-     1.895
-    ],
-    [
-     1797858300,
-     1.8904,
-     1.95,
-     1.89,
-     1.93
-    ],
-    [
-     1797858600,
-     1.9207,
-     1.9207,
-     1.9207,
-     1.9207
-    ]
-   ],
-   "news": [
-    {
-     "title": "Valion Bio Advances Divestiture of Velocity Bioworks CDMO Unit; Schedules January 2027 On-Site Due Diligence with Strategic Acquirer",
-     "publisher": "ACCESS Newswire",
-     "time": 1797857100,
-     "link": "https://finance.yahoo.com/healthcare/articles/valion-bio-advances-divestiture-velocity-124500808.html",
-     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
-     "level": "strong"
-    }
-   ],
-   "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
-  },
-  {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 11.03,
-   "change": 15.983175604626704,
-   "volume": 1060159,
+   "close": 11.14,
+   "change": 17.13985278654049,
+   "volume": 1198286,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 15.983175604626704,
-   "premarket_close": 11.03,
-   "premarket_volume": 1060159,
+   "premarket_change": 17.13985278654049,
+   "premarket_close": 11.14,
+   "premarket_volume": 1198286,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.11385634264227447,
+   "volRatio": 0.1286905656599062,
    "stage": "early",
    "bars": [
     [
@@ -982,14 +877,21 @@
      11.15,
      11.21,
      11.0,
-     11.1
+     11.1078
     ],
     [
-     1797858595,
-     11.1078,
-     11.1078,
-     11.1078,
-     11.1078
+     1797858600,
+     11.0987,
+     11.12,
+     11.05,
+     11.0607
+    ],
+    [
+     1797858895,
+     11.0206,
+     11.0206,
+     11.0206,
+     11.0206
     ]
    ],
    "news": [
@@ -1031,23 +933,23 @@
   {
    "name": "VRXA",
    "description": "Veraxa Biotech AG",
-   "close": 3.2,
-   "change": 12.67605633802818,
-   "volume": 197839,
+   "close": 3.18,
+   "change": 11.971830985915505,
+   "volume": 202226,
    "relative_volume_10d_calc": 0.8080169217994763,
    "exchange": "NASDAQ",
    "price_52_week_high": 27.36,
    "Value.Traded": 460423.63999999996,
    "high": 3,
-   "premarket_change": 12.67605633802818,
-   "premarket_close": 3.2,
-   "premarket_volume": 197839,
+   "premarket_change": 11.971830985915505,
+   "premarket_close": 3.18,
+   "premarket_volume": 202226,
    "average_volume_10d_calc": 208346.1,
    "open": 2.91,
    "VWAP": 2.8567,
    "premarket_gap": 2.4647887323943762,
    "symbol": "NASDAQ:VRXA",
-   "volRatio": 0.949569010411042,
+   "volRatio": 0.9706253200803855,
    "stage": "early",
    "bars": [
     [
@@ -1146,14 +1048,21 @@
      3.1705,
      3.1705,
      3.17,
-     3.1701
+     3.17
     ],
     [
-     1797858423,
-     3.17,
-     3.17,
-     3.17,
-     3.17
+     1797858600,
+     3.19,
+     3.2,
+     3.18,
+     3.18
+    ],
+    [
+     1797858883,
+     3.1967,
+     3.1967,
+     3.1967,
+     3.1967
     ]
    ],
    "news": [
