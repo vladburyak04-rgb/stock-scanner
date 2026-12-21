@@ -16,8 +16,8 @@
   ],
   "peakPrice": 12.51,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 12.1181,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastPrice": 12.15,
+  "lastAt": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -37,8 +37,8 @@
   ],
   "peakPrice": 2.79,
   "peakAt": "2026-12-21T13:20:01+00:00",
-  "lastPrice": 2.74,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastPrice": 2.73,
+  "lastAt": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": "XE_20261221",
@@ -77,8 +77,8 @@
   ],
   "peakPrice": 11.265,
   "peakAt": "2026-12-21T13:40:02+00:00",
-  "lastPrice": 11.2313,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastPrice": 11.265,
+  "lastAt": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": "MLYS_20261221",
@@ -116,8 +116,8 @@
   ],
   "peakPrice": 15.28,
   "peakAt": "2026-12-21T11:25:01+00:00",
-  "lastPrice": 13.9902,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastPrice": 14.07,
+  "lastAt": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": "AZI_20261221",
@@ -147,8 +147,8 @@
   ],
   "peakPrice": 4.8702,
   "peakAt": "2026-12-21T12:40:01+00:00",
-  "lastPrice": 4.21,
-  "lastAt": "2026-12-21T14:15:03+00:00",
+  "lastPrice": 4.33,
+  "lastAt": "2026-12-21T14:20:03+00:00",
   "fullAt": "2026-12-21T12:40:01+00:00",
   "fullPrice": 4.8702
  },
@@ -181,8 +181,8 @@
   ],
   "peakPrice": 3.35,
   "peakAt": "2026-12-21T12:55:01+00:00",
-  "lastPrice": 2.93,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastPrice": 2.99,
+  "lastAt": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": "VBIO_20261221",
@@ -211,8 +211,8 @@
   ],
   "peakPrice": 2.2196,
   "peakAt": "2026-12-21T13:05:02+00:00",
-  "lastPrice": 1.9433,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastPrice": 1.96,
+  "lastAt": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": "CARS_20261221",
@@ -250,7 +250,7 @@
   "peakPrice": 16.97,
   "peakAt": "2026-12-21T13:35:02+00:00",
   "lastPrice": 16.96,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastAt": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": "SERV_20261221",
@@ -272,8 +272,8 @@
   "news": [],
   "peakPrice": 2.53,
   "peakAt": "2026-12-21T13:50:02+00:00",
-  "lastPrice": 2.44,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastPrice": 2.4316,
+  "lastAt": "2026-12-21T14:20:03+00:00"
  },
  {
   "id": "SANA_20261221",
@@ -311,7 +311,46 @@
   ],
   "peakPrice": 2.5651,
   "peakAt": "2026-12-21T13:45:02+00:00",
-  "lastPrice": 2.52,
-  "lastAt": "2026-12-21T14:15:03+00:00"
+  "lastPrice": 2.5395,
+  "lastAt": "2026-12-21T14:20:03+00:00"
+ },
+ {
+  "id": "ASTS_20261221",
+  "symbol": "ASTS",
+  "tv": "NASDAQ:ASTS",
+  "name": "AST SpaceMobile, Inc.",
+  "at": "2026-12-21T14:20:03+00:00",
+  "stage": "early",
+  "session": "pre",
+  "change": 13.051209103840675,
+  "alertPrice": 31.79,
+  "relVol": 0.05652673496638041,
+  "tags": [
+   "📰 ידיעה כללית",
+   "מתוך התראות 10% דומות בטרום: 56% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
+   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
+  ],
+  "news": [
+   {
+    "title": "AT&T, T-Mobile, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Direct-to-Device Satellite Partner to Help End Dead Zones",
+    "publisher": "GlobeNewswire",
+    "time": 1797861600,
+    "link": "https://finance.yahoo.com/technology/articles/t-t-mobile-verizon-joint-140000400.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   },
+   {
+    "title": "Rocket Lab Shed More Than 45% of Its Value Over 6 Months: Here’s Why One Respected Wall Street Pro Predicts 80% Gains From Here",
+    "publisher": "24/7 Wall St.",
+    "time": 1797855935,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-shed-more-45-122535033.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   }
+  ],
+  "peakPrice": 31.79,
+  "peakAt": "2026-12-21T14:20:03+00:00",
+  "lastPrice": 31.79,
+  "lastAt": "2026-12-21T14:20:03+00:00"
  }
 ]
