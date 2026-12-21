@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T10:35:00+00:00",
+ "at": "2026-12-21T10:40:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 10.19,
-   "change": 50.962962962962955,
-   "volume": 749162,
+   "close": 10.2401,
+   "change": 51.70518518518519,
+   "volume": 826200,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 50.962962962962955,
-   "premarket_close": 10.19,
-   "premarket_volume": 749162,
+   "premarket_change": 51.70518518518519,
+   "premarket_close": 10.2401,
+   "premarket_volume": 826200,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 61.808986353810866,
+   "volRatio": 68.16494232958765,
    "stage": "full",
    "bars": [
     [
@@ -166,16 +166,23 @@
     [
      1797849000,
      10.32,
-     11.3,
+     11.4931,
      10.31,
-     11.2538
+     11.49
     ],
     [
-     1797849299,
-     11.49,
-     11.49,
-     11.49,
-     11.49
+     1797849300,
+     11.479,
+     12.09,
+     11.25,
+     12.0274
+    ],
+    [
+     1797849596,
+     12.0099,
+     12.0099,
+     12.0099,
+     12.0099
     ]
    ],
    "news": [
