@@ -16,8 +16,8 @@
   ],
   "peakPrice": 12.1031,
   "peakAt": "2026-12-21T10:55:00+00:00",
-  "lastPrice": 11.56,
-  "lastAt": "2026-12-21T11:10:01+00:00"
+  "lastPrice": 11.305,
+  "lastAt": "2026-12-21T11:15:01+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -37,8 +37,8 @@
   ],
   "peakPrice": 2.766,
   "peakAt": "2026-12-21T09:58:15+00:00",
-  "lastPrice": 2.67,
-  "lastAt": "2026-12-21T11:10:01+00:00"
+  "lastPrice": 2.705,
+  "lastAt": "2026-12-21T11:15:01+00:00"
  },
  {
   "id": "XE_20261221",
@@ -77,7 +77,46 @@
   ],
   "peakPrice": 10.69,
   "peakAt": "2026-12-21T10:50:01+00:00",
-  "lastPrice": 10.55,
-  "lastAt": "2026-12-21T11:10:01+00:00"
+  "lastPrice": 10.51,
+  "lastAt": "2026-12-21T11:15:01+00:00"
+ },
+ {
+  "id": "MLYS_20261221",
+  "symbol": "MLYS",
+  "tv": "NASDAQ:MLYS",
+  "name": "Mineralys Therapeutics, Inc.",
+  "at": "2026-12-21T11:15:01+00:00",
+  "stage": "full",
+  "session": "pre",
+  "change": 20.174050632911385,
+  "alertPrice": 15.19,
+  "relVol": 0.027407496681912998,
+  "tags": [
+   "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+   "➖ עלייה של 20-30%: כמעט הטלת מטבע, 45% הרוויחו עד הפתיחה",
+   "⚠️ לפני 7:00 בניו יורק: התראות מוקדמות הצליחו פחות"
+  ],
+  "news": [
+   {
+    "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
+    "publisher": "Stocktwits",
+    "time": 1797820154,
+    "link": "https://finance.yahoo.com/healthcare/articles/gilead-7-8b-cancer-bet-022914135.html",
+    "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+    "level": "strong"
+   },
+   {
+    "title": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
+    "publisher": "Stocktwits",
+    "time": 1797634138,
+    "link": "https://finance.yahoo.com/healthcare/articles/mlys-stock-hits-fresh-52-224858979.html",
+    "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+    "level": "strong"
+   }
+  ],
+  "peakPrice": 15.19,
+  "peakAt": "2026-12-21T11:15:01+00:00",
+  "lastPrice": 15.19,
+  "lastAt": "2026-12-21T11:15:01+00:00"
  }
 ]
