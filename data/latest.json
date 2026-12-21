@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:05:01+00:00",
+ "at": "2026-12-21T12:10:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.81,
-   "change": 74.96296296296298,
-   "volume": 2440702,
+   "close": 11.9691,
+   "change": 77.32,
+   "volume": 2501605,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 74.96296296296298,
-   "premarket_close": 11.81,
-   "premarket_volume": 2440702,
+   "premarket_change": 77.32,
+   "premarket_close": 11.9691,
+   "premarket_volume": 2501605,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 201.36808408824646,
+   "volRatio": 206.39283533818457,
    "stage": "full",
    "bars": [
     [
@@ -294,14 +294,21 @@
      11.98,
      13.0,
      11.9001,
-     12.4184
+     12.599
     ],
     [
-     1797854699,
-     12.599,
-     12.599,
-     12.599,
-     12.599
+     1797854700,
+     12.5991,
+     12.7597,
+     12.02,
+     12.12
+    ],
+    [
+     1797854999,
+     11.9298,
+     11.9298,
+     11.9298,
+     11.9298
     ]
    ],
    "news": [
@@ -321,7 +328,7 @@
    "description": "Mineralys Therapeutics, Inc.",
    "close": 15.2,
    "change": 20.253164556962012,
-   "volume": 103417,
+   "volume": 106863,
    "relative_volume_10d_calc": 2.686081884676589,
    "exchange": "NASDAQ",
    "price_52_week_high": 38.225,
@@ -329,13 +336,13 @@
    "high": 13.32,
    "premarket_change": 20.253164556962012,
    "premarket_close": 15.2,
-   "premarket_volume": 103417,
+   "premarket_volume": 106863,
    "average_volume_10d_calc": 1988871.9,
    "open": 13.06,
    "VWAP": 12.86,
    "premarket_gap": 13.924050632911388,
    "symbol": "NASDAQ:MLYS",
-   "volRatio": 0.05199781846181245,
+   "volRatio": 0.05373045896017738,
    "stage": "full",
    "bars": [
     [
@@ -566,18 +573,33 @@
      1797854400,
      15.19,
      15.4891,
-     14.6,
-     15.0719
+     14.362,
+     14.4588
     ],
     [
-     1797854694,
-     14.4588,
-     14.4588,
-     14.4588,
-     14.4588
+     1797854700,
+     14.5,
+     14.81,
+     13.45,
+     13.6826
+    ],
+    [
+     1797854977,
+     13.71,
+     13.71,
+     13.71,
+     13.71
     ]
    ],
    "news": [
+    {
+     "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
+     "publisher": "GlobeNewswire",
+     "time": 1797854400,
+     "link": "https://finance.yahoo.com/news/fda-approves-mineralys-therapeutics-lohypto-120000948.html",
+     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+     "level": "strong"
+    },
     {
      "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
      "publisher": "Stocktwits",
@@ -600,23 +622,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.9203,
-   "change": 14.829652996845422,
-   "volume": 490267,
+   "close": 10.8948,
+   "change": 14.5615141955836,
+   "volume": 499541,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 14.829652996845422,
-   "premarket_close": 10.9203,
-   "premarket_volume": 490267,
+   "premarket_change": 14.5615141955836,
+   "premarket_close": 10.8948,
+   "premarket_volume": 499541,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.052652486597010426,
+   "volRatio": 0.053648472785558045,
    "stage": "early",
    "bars": [
     [
@@ -846,16 +868,23 @@
     [
      1797854400,
      10.895,
-     11.0,
+     11.0912,
      10.78,
-     11.0
+     11.0408
     ],
     [
-     1797854696,
-     11.0408,
-     11.0408,
-     11.0408,
-     11.0408
+     1797854700,
+     10.96,
+     11.0265,
+     10.8138,
+     10.85
+    ],
+    [
+     1797854996,
+     10.7533,
+     10.7533,
+     10.7533,
+     10.7533
     ]
    ],
    "news": [
