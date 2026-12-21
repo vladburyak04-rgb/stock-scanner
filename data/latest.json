@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:10:01+00:00",
+ "at": "2026-12-21T12:15:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.9691,
-   "change": 77.32,
-   "volume": 2501605,
+   "close": 11.99,
+   "change": 77.62962962962963,
+   "volume": 2527036,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 77.32,
-   "premarket_close": 11.9691,
-   "premarket_volume": 2501605,
+   "premarket_change": 77.62962962962963,
+   "premarket_close": 11.99,
+   "premarket_volume": 2527036,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 206.39283533818457,
+   "volRatio": 208.49099879543917,
    "stage": "full",
    "bars": [
     [
@@ -300,18 +300,33 @@
      1797854700,
      12.5991,
      12.7597,
-     12.02,
-     12.12
+     11.84,
+     11.9298
     ],
     [
-     1797854999,
-     11.9298,
-     11.9298,
-     11.9298,
-     11.9298
+     1797855000,
+     11.93,
+     12.18,
+     11.8901,
+     12.01
+    ],
+    [
+     1797855298,
+     12.113,
+     12.113,
+     12.113,
+     12.113
     ]
    ],
    "news": [
+    {
+     "title": "Top Premarket Gainers",
+     "publisher": "MT Newswires",
+     "time": 1797854396,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-115956046.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880 Million",
      "publisher": "ACCESS Newswire",
@@ -326,24 +341,24 @@
   {
    "name": "MLYS",
    "description": "Mineralys Therapeutics, Inc.",
-   "close": 15.2,
-   "change": 20.253164556962012,
-   "volume": 106863,
+   "close": 15.12,
+   "change": 19.62025316455695,
+   "volume": 107706,
    "relative_volume_10d_calc": 2.686081884676589,
    "exchange": "NASDAQ",
    "price_52_week_high": 38.225,
    "Value.Traded": 56892184.96,
    "high": 13.32,
-   "premarket_change": 20.253164556962012,
-   "premarket_close": 15.2,
-   "premarket_volume": 106863,
+   "premarket_change": 19.62025316455695,
+   "premarket_close": 15.12,
+   "premarket_volume": 107706,
    "average_volume_10d_calc": 1988871.9,
    "open": 13.06,
    "VWAP": 12.86,
    "premarket_gap": 13.924050632911388,
    "symbol": "NASDAQ:MLYS",
-   "volRatio": 0.05373045896017738,
-   "stage": "full",
+   "volRatio": 0.054154317329336295,
+   "stage": "early",
    "bars": [
     [
      1797843600,
@@ -581,14 +596,21 @@
      14.5,
      14.81,
      13.45,
-     13.6826
+     13.71
     ],
     [
-     1797854977,
-     13.71,
-     13.71,
-     13.71,
-     13.71
+     1797855000,
+     13.73,
+     13.7422,
+     13.35,
+     13.5
+    ],
+    [
+     1797855295,
+     14.0,
+     14.0,
+     14.0,
+     14.0
     ]
    ],
    "news": [
@@ -597,6 +619,14 @@
      "publisher": "GlobeNewswire",
      "time": 1797854400,
      "link": "https://finance.yahoo.com/news/fda-approves-mineralys-therapeutics-lohypto-120000948.html",
+     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+     "level": "strong"
+    },
+    {
+     "title": "FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict",
+     "publisher": "Stocktwits",
+     "time": 1797854160,
+     "link": "https://finance.yahoo.com/healthcare/articles/fda-decision-watch-mineralys-eyes-115600395.html",
      "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
      "level": "strong"
     },
@@ -622,23 +652,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.8948,
-   "change": 14.5615141955836,
-   "volume": 499541,
+   "close": 10.9,
+   "change": 14.6161934805468,
+   "volume": 506467,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 14.5615141955836,
-   "premarket_close": 10.8948,
-   "premarket_volume": 499541,
+   "premarket_change": 14.6161934805468,
+   "premarket_close": 10.9,
+   "premarket_volume": 506467,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.053648472785558045,
+   "volRatio": 0.054392294258695933,
    "stage": "early",
    "bars": [
     [
@@ -876,15 +906,22 @@
      1797854700,
      10.96,
      11.0265,
-     10.8138,
-     10.85
+     10.715,
+     10.7533
     ],
     [
-     1797854996,
-     10.7533,
-     10.7533,
-     10.7533,
-     10.7533
+     1797855000,
+     10.7125,
+     10.79,
+     10.63,
+     10.631
+    ],
+    [
+     1797855295,
+     10.6521,
+     10.6521,
+     10.6521,
+     10.6521
     ]
    ],
    "news": [
