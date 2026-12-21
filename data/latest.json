@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:25:02+00:00",
+ "at": "2026-12-21T13:30:02+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 12.38,
-   "change": 83.40740740740742,
-   "volume": 3891973,
+   "close": 12.28,
+   "change": 81.92592592592591,
+   "volume": 4007384,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 83.40740740740742,
-   "premarket_close": 12.38,
-   "premarket_volume": 3891973,
+   "premarket_change": 81.92592592592591,
+   "premarket_close": 12.28,
+   "premarket_volume": 4007384,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 321.1039882514067,
+   "volRatio": 330.62587660676866,
    "stage": "full",
    "bars": [
     [
@@ -406,14 +406,21 @@
      12.27,
      12.27,
      12.0702,
-     12.18
+     12.129
     ],
     [
-     1797859499,
-     12.129,
-     12.129,
-     12.129,
-     12.129
+     1797859500,
+     12.11,
+     12.28,
+     12.0084,
+     12.15
+    ],
+    [
+     1797859797,
+     12.31,
+     12.31,
+     12.31,
+     12.31
     ]
    ],
    "news": [
@@ -439,23 +446,23 @@
   {
    "name": "CARS",
    "description": "Cars.com Inc.",
-   "close": 16.88,
-   "change": 31.566640685892434,
-   "volume": 116523,
+   "close": 16.8916,
+   "change": 31.657053780202656,
+   "volume": 220114,
    "relative_volume_10d_calc": 1.9563242275054986,
    "exchange": "NYSE",
    "price_52_week_high": 14.02,
    "Value.Traded": 16244050.17,
    "high": 13,
-   "premarket_change": 31.566640685892434,
-   "premarket_close": 16.88,
-   "premarket_volume": 116523,
+   "premarket_change": 31.657053780202656,
+   "premarket_close": 16.8916,
+   "premarket_volume": 220114,
    "average_volume_10d_calc": 709013.3,
    "open": 12.71,
    "VWAP": 12.783333333333333,
    "premarket_gap": 1.4809041309430984,
    "symbol": "NYSE:CARS",
-   "volRatio": 0.16434529507415446,
+   "volRatio": 0.3104511579684048,
    "stage": "full",
    "bars": [
     [
@@ -533,17 +540,32 @@
      16.96,
      16.96,
      16.9221,
-     16.96
+     16.9599
     ],
     [
-     1797859451,
-     16.9599,
-     16.9599,
-     16.9599,
-     16.9599
+     1797859500,
+     16.96,
+     16.96,
+     16.9308,
+     16.94
+    ],
+    [
+     1797859795,
+     16.96,
+     16.96,
+     16.96,
+     16.96
     ]
    ],
    "news": [
+    {
+     "title": "Update: Capital One to Acquire Cars.com for $17 a Share in All-Cash Deal",
+     "publisher": "MT Newswires",
+     "time": 1797859321,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-acquire-cars-com-132201250.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    },
     {
      "title": "Capital One to Acquire Cars.com",
      "publisher": "Business Wire",
@@ -566,23 +588,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 11.0595,
-   "change": 16.293375394321767,
-   "volume": 1363628,
+   "close": 11.04,
+   "change": 16.088328075709775,
+   "volume": 1403696,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 16.293375394321767,
-   "premarket_close": 11.0595,
-   "premarket_volume": 1363628,
+   "premarket_change": 16.088328075709775,
+   "premarket_close": 11.04,
+   "premarket_volume": 1403696,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.14644755815363492,
+   "volRatio": 0.15075068243687043,
    "stage": "early",
    "bars": [
     [
@@ -924,16 +946,23 @@
     [
      1797859200,
      11.1728,
-     11.3332,
+     11.34,
      11.0949,
-     11.28
+     11.3
     ],
     [
-     1797859494,
+     1797859500,
      11.3,
-     11.3,
-     11.3,
-     11.3
+     11.42,
+     11.1233,
+     11.16
+    ],
+    [
+     1797859795,
+     11.29,
+     11.29,
+     11.29,
+     11.29
     ]
    ],
    "news": [
@@ -975,23 +1004,23 @@
   {
    "name": "VRXA",
    "description": "Veraxa Biotech AG",
-   "close": 3.17,
-   "change": 11.619718309859158,
-   "volume": 218446,
+   "close": 3.1967,
+   "change": 12.559859154929578,
+   "volume": 221333,
    "relative_volume_10d_calc": 0.8080169217994763,
    "exchange": "NASDAQ",
    "price_52_week_high": 27.36,
    "Value.Traded": 460423.63999999996,
    "high": 3,
-   "premarket_change": 11.619718309859158,
-   "premarket_close": 3.17,
-   "premarket_volume": 218446,
+   "premarket_change": 12.559859154929578,
+   "premarket_close": 3.1967,
+   "premarket_volume": 221333,
    "average_volume_10d_calc": 208346.1,
    "open": 2.91,
    "VWAP": 2.8567,
    "premarket_gap": 2.4647887323943762,
    "symbol": "NASDAQ:VRXA",
-   "volRatio": 1.0484765493570554,
+   "volRatio": 1.0623333002153628,
    "stage": "early",
    "bars": [
     [
@@ -1110,15 +1139,22 @@
      1797859200,
      3.13,
      3.13,
-     3.0603,
-     3.07
+     3.03,
+     3.0332
     ],
     [
-     1797859493,
-     3.0332,
-     3.0332,
-     3.0332,
-     3.0332
+     1797859500,
+     3.0395,
+     3.04,
+     3.0,
+     3.0
+    ],
+    [
+     1797859781,
+     3.03,
+     3.03,
+     3.03,
+     3.03
     ]
    ],
    "news": [
@@ -1144,23 +1180,23 @@
   {
    "name": "SERV",
    "description": "Serve Robotics Inc.",
-   "close": 2.39,
-   "change": 10.648148148148147,
-   "volume": 351882,
+   "close": 2.4,
+   "change": 11.1111111111111,
+   "volume": 389076,
    "relative_volume_10d_calc": 1.7069864785760465,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.08,
    "Value.Traded": 22432848.48,
    "high": 2.235,
-   "premarket_change": 10.648148148148147,
-   "premarket_close": 2.39,
-   "premarket_volume": 351882,
+   "premarket_change": 11.1111111111111,
+   "premarket_close": 2.4,
+   "premarket_volume": 389076,
    "average_volume_10d_calc": 6888384.6,
    "open": 2.105,
    "VWAP": 2.155,
    "premarket_gap": 5.092592592592586,
    "symbol": "NASDAQ:SERV",
-   "volRatio": 0.05108338462983034,
+   "volRatio": 0.05648290892468461,
    "stage": "early",
    "bars": [
     [
@@ -1448,14 +1484,21 @@
      2.4399,
      2.47,
      2.43,
-     2.45
+     2.4695
     ],
     [
-     1797859496,
-     2.4695,
-     2.4695,
-     2.4695,
-     2.4695
+     1797859500,
+     2.47,
+     2.5,
+     2.46,
+     2.49
+    ],
+    [
+     1797859800,
+     2.4984,
+     2.4984,
+     2.4984,
+     2.4984
     ]
    ],
    "news": [],
@@ -1464,23 +1507,23 @@
   {
    "name": "RCAT",
    "description": "Red Cat Holdings, Inc.",
-   "close": 2.77,
-   "change": 10.358565737051803,
-   "volume": 449643,
+   "close": 2.78,
+   "change": 10.756972111553786,
+   "volume": 463345,
    "relative_volume_10d_calc": 2.365816492129191,
    "exchange": "NASDAQ",
    "price_52_week_high": 18.78,
    "Value.Traded": 32543871.859999996,
    "high": 2.53,
-   "premarket_change": 10.358565737051803,
-   "premarket_close": 2.77,
-   "premarket_volume": 449643,
+   "premarket_change": 10.756972111553786,
+   "premarket_close": 2.78,
+   "premarket_volume": 463345,
    "average_volume_10d_calc": 6312069.3,
    "open": 2.18,
    "VWAP": 2.4,
    "premarket_gap": 10.756972111553786,
    "symbol": "NASDAQ:RCAT",
-   "volRatio": 0.0712354346299715,
+   "volRatio": 0.0734061966018022,
    "stage": "early",
    "bars": [
     [
@@ -1829,16 +1872,23 @@
     [
      1797859200,
      2.7692,
-     2.7717,
+     2.78,
      2.741,
+     2.78
+    ],
+    [
+     1797859500,
+     2.77,
+     2.7741,
+     2.75,
      2.75
     ],
     [
-     1797859476,
-     2.78,
-     2.78,
-     2.78,
-     2.78
+     1797859791,
+     2.76,
+     2.76,
+     2.76,
+     2.76
     ]
    ],
    "news": [
