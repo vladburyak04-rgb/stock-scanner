@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:10:02+00:00",
+ "at": "2026-12-21T14:15:03+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.86,
-   "change": 75.7037037037037,
-   "volume": 4274506,
+   "close": 12.1181,
+   "change": 79.52740740740741,
+   "volume": 4326942,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 75.7037037037037,
-   "premarket_close": 11.86,
-   "premarket_volume": 4274506,
+   "premarket_change": 79.52740740740741,
+   "premarket_close": 12.1181,
+   "premarket_volume": 4326942,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 352.6645545600053,
+   "volRatio": 356.99074303252314,
    "stage": "full",
    "bars": [
     [
@@ -469,14 +469,21 @@
      12.1608,
      12.2,
      11.9601,
-     11.9601
+     12.0801
     ],
     [
-     1797862197,
+     1797862200,
      12.0801,
-     12.0801,
-     12.0801,
+     12.16,
+     12.0799,
      12.0801
+    ],
+    [
+     1797862496,
+     12.01,
+     12.01,
+     12.01,
+     12.01
     ]
    ],
    "news": [
@@ -502,23 +509,23 @@
   {
    "name": "CARS",
    "description": "Cars.com Inc.",
-   "close": 16.97,
-   "change": 32.26812159002338,
-   "volume": 641054,
+   "close": 16.96,
+   "change": 32.190179267342174,
+   "volume": 709942,
    "relative_volume_10d_calc": 1.9563242275054986,
    "exchange": "NYSE",
    "price_52_week_high": 14.02,
    "Value.Traded": 16244050.17,
    "high": 13,
-   "premarket_change": 32.26812159002338,
-   "premarket_close": 16.97,
-   "premarket_volume": 641054,
+   "premarket_change": 32.190179267342174,
+   "premarket_close": 16.96,
+   "premarket_volume": 709942,
    "average_volume_10d_calc": 709013.3,
    "open": 12.71,
    "VWAP": 12.783333333333333,
    "premarket_gap": 1.4809041309430984,
    "symbol": "NYSE:CARS",
-   "volRatio": 0.9041494708209281,
+   "volRatio": 1.001309848489443,
    "stage": "full",
    "bars": [
     [
@@ -657,19 +664,34 @@
     [
      1797861900,
      16.97,
-     16.97,
+     16.98,
      16.96,
-     16.96
+     16.97
     ],
     [
-     1797862194,
+     1797862200,
+     16.98,
+     16.98,
      16.97,
-     16.97,
-     16.97,
-     16.97
+     16.98
+    ],
+    [
+     1797862446,
+     16.98,
+     16.98,
+     16.98,
+     16.98
     ]
    ],
    "news": [
+    {
+     "title": "Sector Update: Tech Stocks Mixed Premarket Monday",
+     "publisher": "MT Newswires",
+     "time": 1797861909,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-premarket-140509983.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "Cars.com shares jump 31% as Capital One agrees to buy car-shopping site for $993M",
      "publisher": "Investing.com",
@@ -693,14 +715,6 @@
      "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-buy-online-seller-132526847.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
-    },
-    {
-     "title": "Update: Capital One to Acquire Cars.com for $17 a Share in All-Cash Deal",
-     "publisher": "MT Newswires",
-     "time": 1797859321,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-acquire-cars-com-132201250.html",
-     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
-     "level": "strong"
     }
    ],
    "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
@@ -708,23 +722,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 11.1567,
-   "change": 17.31545741324922,
-   "volume": 2103101,
+   "close": 11.2313,
+   "change": 18.099894847528912,
+   "volume": 2166341,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 17.31545741324922,
-   "premarket_close": 11.1567,
-   "premarket_volume": 2103101,
+   "premarket_change": 18.099894847528912,
+   "premarket_close": 11.2313,
+   "premarket_volume": 2166341,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.22586365636410205,
+   "volRatio": 0.23265534997675585,
    "stage": "early",
    "bars": [
     [
@@ -1130,15 +1144,22 @@
      1797861900,
      11.3,
      11.35,
-     11.25,
-     11.25
+     11.249,
+     11.2491
     ],
     [
-     1797862182,
-     11.2491,
-     11.2491,
-     11.2491,
-     11.2491
+     1797862200,
+     11.249,
+     11.28,
+     11.1715,
+     11.2133
+    ],
+    [
+     1797862498,
+     11.2,
+     11.2,
+     11.2,
+     11.2
     ]
    ],
    "news": [
@@ -1180,23 +1201,23 @@
   {
    "name": "SERV",
    "description": "Serve Robotics Inc.",
-   "close": 2.432,
-   "change": 12.592592592592583,
-   "volume": 944676,
+   "close": 2.44,
+   "change": 12.962962962962955,
+   "volume": 951224,
    "relative_volume_10d_calc": 1.7069864785760465,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.08,
    "Value.Traded": 22432848.48,
    "high": 2.235,
-   "premarket_change": 12.592592592592583,
-   "premarket_close": 2.432,
-   "premarket_volume": 944676,
+   "premarket_change": 12.962962962962955,
+   "premarket_close": 2.44,
+   "premarket_volume": 951224,
    "average_volume_10d_calc": 6888384.6,
    "open": 2.105,
    "VWAP": 2.155,
    "premarket_gap": 5.092592592592586,
    "symbol": "NASDAQ:SERV",
-   "volRatio": 0.13714042621836187,
+   "volRatio": 0.13809101193333487,
    "stage": "early",
    "bars": [
     [
@@ -1546,15 +1567,22 @@
      1797861900,
      2.4307,
      2.4307,
-     2.43,
-     2.43
+     2.41,
+     2.42
     ],
     [
-     1797862198,
+     1797862200,
+     2.4107,
      2.42,
-     2.42,
-     2.42,
-     2.42
+     2.4,
+     2.4022
+    ],
+    [
+     1797862493,
+     2.4,
+     2.4,
+     2.4,
+     2.4
     ]
    ],
    "news": [],
@@ -1563,23 +1591,23 @@
   {
    "name": "SANA",
    "description": "Sana Biotechnology, Inc.",
-   "close": 2.53,
-   "change": 11.946902654867259,
-   "volume": 344072,
+   "close": 2.52,
+   "change": 11.504424778761074,
+   "volume": 352657,
    "relative_volume_10d_calc": 1.9428580690374826,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.2,
    "Value.Traded": 14222476.059999999,
    "high": 2.28,
-   "premarket_change": 11.946902654867259,
-   "premarket_close": 2.53,
-   "premarket_volume": 344072,
+   "premarket_change": 11.504424778761074,
+   "premarket_close": 2.52,
+   "premarket_volume": 352657,
    "average_volume_10d_calc": 3469457.1,
    "open": 2.23,
    "VWAP": 2.25,
    "premarket_gap": 1.5486725663716878,
    "symbol": "NASDAQ:SANA",
-   "volRatio": 0.09917171190847121,
+   "volRatio": 0.10164616245002712,
    "stage": "early",
    "bars": [
     [
@@ -1727,14 +1755,21 @@
      2.54,
      2.54,
      2.5,
-     2.5
+     2.53
     ],
     [
-     1797862144,
-     2.53,
-     2.53,
-     2.53,
-     2.53
+     1797862200,
+     2.5085,
+     2.5085,
+     2.5085,
+     2.5085
+    ],
+    [
+     1797862458,
+     2.516,
+     2.516,
+     2.516,
+     2.516
     ]
    ],
    "news": [
@@ -1760,23 +1795,23 @@
   {
    "name": "MLYS",
    "description": "Mineralys Therapeutics, Inc.",
-   "close": 13.978,
-   "change": 10.585443037974676,
-   "volume": 721111,
+   "close": 13.9902,
+   "change": 10.68196202531645,
+   "volume": 752898,
    "relative_volume_10d_calc": 2.686081884676589,
    "exchange": "NASDAQ",
    "price_52_week_high": 38.225,
    "Value.Traded": 56892184.96,
    "high": 13.32,
-   "premarket_change": 10.585443037974676,
-   "premarket_close": 13.978,
-   "premarket_volume": 721111,
+   "premarket_change": 10.68196202531645,
+   "premarket_close": 13.9902,
+   "premarket_volume": 752898,
    "average_volume_10d_calc": 1988871.9,
    "open": 13.06,
    "VWAP": 12.86,
    "premarket_gap": 13.924050632911388,
    "symbol": "NASDAQ:MLYS",
-   "volRatio": 0.3625728735973393,
+   "volRatio": 0.37855530062041703,
    "stage": "early",
    "bars": [
     [
@@ -2181,16 +2216,23 @@
     [
      1797861900,
      14.19,
-     14.28,
+     14.31,
      14.17,
-     14.2434
+     14.31
     ],
     [
-     1797862198,
-     14.31,
-     14.31,
-     14.31,
-     14.31
+     1797862200,
+     14.3,
+     14.37,
+     14.17,
+     14.35
+    ],
+    [
+     1797862499,
+     14.45,
+     14.45,
+     14.45,
+     14.45
     ]
    ],
    "news": [
