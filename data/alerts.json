@@ -16,8 +16,8 @@
   ],
   "peakPrice": 12.51,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 12.09,
-  "lastAt": "2026-12-21T12:30:01+00:00"
+  "lastPrice": 12,
+  "lastAt": "2026-12-21T12:35:01+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -37,8 +37,8 @@
   ],
   "peakPrice": 2.766,
   "peakAt": "2026-12-21T09:58:15+00:00",
-  "lastPrice": 2.6934,
-  "lastAt": "2026-12-21T12:30:01+00:00"
+  "lastPrice": 2.66,
+  "lastAt": "2026-12-21T12:35:01+00:00"
  },
  {
   "id": "XE_20261221",
@@ -77,8 +77,8 @@
   ],
   "peakPrice": 11.0151,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 10.64,
-  "lastAt": "2026-12-21T12:30:01+00:00"
+  "lastPrice": 10.6382,
+  "lastAt": "2026-12-21T12:35:01+00:00"
  },
  {
   "id": "MLYS_20261221",
@@ -116,7 +116,40 @@
   ],
   "peakPrice": 15.28,
   "peakAt": "2026-12-21T11:25:01+00:00",
-  "lastPrice": 14.03,
-  "lastAt": "2026-12-21T12:30:01+00:00"
+  "lastPrice": 14.1498,
+  "lastAt": "2026-12-21T12:35:01+00:00"
+ },
+ {
+  "id": "AZI_20261221",
+  "symbol": "AZI",
+  "tv": "NASDAQ:AZI",
+  "name": "Autozi Internet Technology (Global) Ltd.",
+  "at": "2026-12-21T12:35:01+00:00",
+  "stage": "early",
+  "session": "pre",
+  "change": 15.671641791044797,
+  "alertPrice": 4.65,
+  "relVol": 0.472475172843561,
+  "tags": [
+   "📰 ידיעה כללית",
+   "מתוך התראות 10% דומות בטרום: 65% הגיעו ל-20%, רק 37% נסגרו מעל הכניסה",
+   "⚠️ מתחת ל-$5: 54% ירדו 10% מתחת לכניסה",
+   "⚠️ קפיצה חדה בבת אחת: רק 34% נסגרו בירוק",
+   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
+  ],
+  "news": [
+   {
+    "title": "Autozi Signs US$55 Million Investment MOUs with Multiple Investors to Accelerate Supply-Chain Integration and Strategic Growth",
+    "publisher": "GlobeNewswire",
+    "time": 1797855300,
+    "link": "https://finance.yahoo.com/technology/articles/autozi-signs-us-55-million-121500252.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   }
+  ],
+  "peakPrice": 4.65,
+  "peakAt": "2026-12-21T12:35:01+00:00",
+  "lastPrice": 4.65,
+  "lastAt": "2026-12-21T12:35:01+00:00"
  }
 ]
