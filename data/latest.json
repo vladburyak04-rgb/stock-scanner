@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:45:01+00:00",
+ "at": "2026-12-21T12:50:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.61,
-   "change": 71.99999999999999,
-   "volume": 3336244,
+   "close": 11.59,
+   "change": 71.70370370370371,
+   "volume": 3382478,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 71.99999999999999,
-   "premarket_close": 11.61,
-   "premarket_volume": 3336244,
+   "premarket_change": 71.70370370370371,
+   "premarket_close": 11.59,
+   "premarket_volume": 3382478,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 275.2540303285316,
+   "volRatio": 279.068527960662,
    "stage": "full",
    "bars": [
     [
@@ -350,14 +350,21 @@
      11.69,
      11.94,
      11.6885,
-     11.8118
+     11.75
     ],
     [
-     1797857095,
-     11.75,
-     11.75,
-     11.75,
-     11.75
+     1797857100,
+     11.7401,
+     11.94,
+     11.7401,
+     11.84
+    ],
+    [
+     1797857396,
+     12.0,
+     12.0,
+     12.0,
+     12.0
     ]
    ],
    "news": [
@@ -381,25 +388,137 @@
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   },
   {
+   "name": "VRXA",
+   "description": "Veraxa Biotech AG",
+   "close": 3.21,
+   "change": 13.028169014084511,
+   "volume": 138382,
+   "relative_volume_10d_calc": 0.8080169217994763,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 27.36,
+   "Value.Traded": 460423.63999999996,
+   "high": 3,
+   "premarket_change": 13.028169014084511,
+   "premarket_close": 3.21,
+   "premarket_volume": 138382,
+   "average_volume_10d_calc": 208346.1,
+   "open": 2.91,
+   "VWAP": 2.8567,
+   "premarket_gap": 2.4647887323943762,
+   "symbol": "NASDAQ:VRXA",
+   "volRatio": 0.6641928982591947,
+   "stage": "early",
+   "bars": [
+    [
+     1797854400,
+     3.07,
+     3.35,
+     3.02,
+     3.2
+    ],
+    [
+     1797854700,
+     3.1003,
+     3.1997,
+     3.04,
+     3.15
+    ],
+    [
+     1797855000,
+     3.04,
+     3.2587,
+     3.04,
+     3.2
+    ],
+    [
+     1797855300,
+     3.2048,
+     3.21,
+     3.2,
+     3.2
+    ],
+    [
+     1797855600,
+     3.2,
+     3.2095,
+     3.2,
+     3.2002
+    ],
+    [
+     1797855900,
+     3.21,
+     3.4,
+     3.2,
+     3.36
+    ],
+    [
+     1797856200,
+     3.3983,
+     3.56,
+     3.1387,
+     3.1931
+    ],
+    [
+     1797856500,
+     3.19,
+     3.38,
+     3.18,
+     3.3149
+    ],
+    [
+     1797856800,
+     3.3505,
+     3.359,
+     3.26,
+     3.3
+    ],
+    [
+     1797857100,
+     3.27,
+     3.2841,
+     3.12,
+     3.1951
+    ],
+    [
+     1797857381,
+     3.1906,
+     3.1906,
+     3.1906,
+     3.1906
+    ]
+   ],
+   "news": [
+    {
+     "title": "VERAXA Biotech Enters Into First Strategic T-Cell Engager Collaboration",
+     "publisher": "GlobeNewswire",
+     "time": 1797854400,
+     "link": "https://finance.yahoo.com/healthcare/articles/veraxa-biotech-enters-first-strategic-120000469.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    }
+   ],
+   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
+  },
+  {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.51,
-   "change": 10.515247108307046,
-   "volume": 826495,
+   "close": 10.53,
+   "change": 10.725552050473182,
+   "volume": 866457,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 10.515247108307046,
-   "premarket_close": 10.51,
-   "premarket_volume": 826495,
+   "premarket_change": 10.725552050473182,
+   "premarket_close": 10.53,
+   "premarket_volume": 866457,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.08876187242868913,
+   "volRatio": 0.09305361278524939,
    "stage": "early",
    "bars": [
     [
@@ -687,14 +806,21 @@
      10.5999,
      10.7806,
      10.5811,
-     10.6977
+     10.75
     ],
     [
-     1797857095,
-     10.75,
-     10.75,
-     10.75,
-     10.75
+     1797857100,
+     10.77,
+     10.7799,
+     10.71,
+     10.76
+    ],
+    [
+     1797857395,
+     10.7679,
+     10.7679,
+     10.7679,
+     10.7679
     ]
    ],
    "news": [
@@ -734,123 +860,364 @@
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   },
   {
-   "name": "AZI",
-   "description": "Autozi Internet Technology (Global) Ltd.",
-   "close": 4.425,
-   "change": 10.074626865671648,
-   "volume": 515159,
-   "relative_volume_10d_calc": 4.1376265936186085,
+   "name": "MLYS",
+   "description": "Mineralys Therapeutics, Inc.",
+   "close": 13.98,
+   "change": 10.601265822784809,
+   "volume": 457113,
+   "relative_volume_10d_calc": 2.686081884676589,
    "exchange": "NASDAQ",
-   "price_52_week_high": 2300,
-   "Value.Traded": 2788517.2199999997,
-   "high": 7.83,
-   "premarket_change": 10.074626865671648,
-   "premarket_close": 4.425,
-   "premarket_volume": 515159,
-   "average_volume_10d_calc": 236156.32400000002,
-   "open": 4.37,
-   "VWAP": 5.126666666666666,
-   "premarket_gap": 11.9402985074627,
-   "symbol": "NASDAQ:AZI",
-   "volRatio": 2.18143216016523,
+   "price_52_week_high": 38.225,
+   "Value.Traded": 56892184.96,
+   "high": 13.32,
+   "premarket_change": 10.601265822784809,
+   "premarket_close": 13.98,
+   "premarket_volume": 457113,
+   "average_volume_10d_calc": 1988871.9,
+   "open": 13.06,
+   "VWAP": 12.86,
+   "premarket_gap": 13.924050632911388,
+   "symbol": "NASDAQ:MLYS",
+   "volRatio": 0.22983531518545766,
    "stage": "early",
    "bars": [
     [
+     1797843600,
+     14.27,
+     14.27,
+     14.26,
+     14.26
+    ],
+    [
+     1797843900,
+     14.29,
+     14.29,
+     14.2703,
+     14.2703
+    ],
+    [
+     1797844200,
+     14.33,
+     14.35,
+     14.33,
+     14.33
+    ],
+    [
+     1797844800,
+     14.33,
+     14.33,
+     14.33,
+     14.33
+    ],
+    [
      1797845100,
-     4.0,
-     4.0,
-     4.0,
-     4.0
+     14.4206,
+     14.5857,
+     14.4206,
+     14.5857
+    ],
+    [
+     1797845400,
+     14.57,
+     14.64,
+     14.56,
+     14.6091
+    ],
+    [
+     1797845700,
+     14.61,
+     14.62,
+     14.61,
+     14.62
+    ],
+    [
+     1797846300,
+     14.65,
+     14.65,
+     14.61,
+     14.61
+    ],
+    [
+     1797847200,
+     14.75,
+     14.75,
+     14.75,
+     14.75
     ],
     [
      1797847500,
-     4.0074,
-     4.0074,
-     4.0,
-     4.0
+     14.9771,
+     14.9771,
+     14.9771,
+     14.9771
+    ],
+    [
+     1797847800,
+     14.95,
+     15.0,
+     14.5325,
+     15.0
+    ],
+    [
+     1797848100,
+     15.0,
+     15.08,
+     14.91,
+     15.08
+    ],
+    [
+     1797848400,
+     15.07,
+     15.2,
+     15.07,
+     15.2
+    ],
+    [
+     1797848700,
+     15.2,
+     15.22,
+     15.15,
+     15.22
+    ],
+    [
+     1797849000,
+     15.2,
+     15.2,
+     15.19,
+     15.19
+    ],
+    [
+     1797849300,
+     15.19,
+     15.23,
+     15.17,
+     15.23
+    ],
+    [
+     1797849600,
+     15.21,
+     15.22,
+     15.01,
+     15.01
+    ],
+    [
+     1797849900,
+     15.1,
+     15.1,
+     15.1,
+     15.1
+    ],
+    [
+     1797850200,
+     14.98,
+     15.01,
+     14.98,
+     15.01
+    ],
+    [
+     1797850500,
+     15.13,
+     15.2,
+     15.05,
+     15.05
+    ],
+    [
+     1797850800,
+     15.24,
+     15.2778,
+     15.2,
+     15.2778
+    ],
+    [
+     1797851100,
+     15.2,
+     15.28,
+     15.2,
+     15.28
+    ],
+    [
+     1797851400,
+     15.06,
+     15.1,
+     15.0238,
+     15.1
+    ],
+    [
+     1797851700,
+     15.3,
+     15.3,
+     15.22,
+     15.22
+    ],
+    [
+     1797852000,
+     15.2,
+     15.2,
+     15.2,
+     15.2
     ],
     [
      1797852300,
-     4.05,
-     4.05,
-     4.05,
-     4.05
+     15.2,
+     15.21,
+     15.13,
+     15.2
+    ],
+    [
+     1797852600,
+     15.15,
+     15.2008,
+     15.15,
+     15.2
+    ],
+    [
+     1797852900,
+     15.2,
+     15.2005,
+     15.2,
+     15.2005
+    ],
+    [
+     1797853200,
+     15.18,
+     15.19,
+     15.18,
+     15.19
+    ],
+    [
+     1797853500,
+     15.19,
+     15.2,
+     15.18,
+     15.2
     ],
     [
      1797853800,
-     4.0126,
-     4.0126,
-     4.0126,
-     4.0126
+     15.21,
+     15.21,
+     15.19,
+     15.2
+    ],
+    [
+     1797854100,
+     15.2,
+     15.2,
+     15.2,
+     15.2
     ],
     [
      1797854400,
-     4.0,
-     4.0168,
-     4.0,
-     4.0014
+     15.19,
+     15.4891,
+     14.362,
+     14.4588
+    ],
+    [
+     1797854700,
+     14.5,
+     14.81,
+     13.45,
+     13.71
+    ],
+    [
+     1797855000,
+     13.73,
+     14.07,
+     13.35,
+     14.0
     ],
     [
      1797855300,
-     4.15,
-     4.99,
-     4.02,
-     4.45
+     14.17,
+     14.33,
+     14.0,
+     14.1498
     ],
     [
      1797855600,
-     4.4997,
-     5.06,
-     4.3,
-     4.8113
+     14.0,
+     14.05,
+     13.65,
+     13.65
     ],
     [
      1797855900,
-     4.81,
-     5.35,
-     4.4101,
-     4.46
+     13.6521,
+     13.9423,
+     13.5,
+     13.87
     ],
     [
      1797856200,
-     4.46,
-     4.47,
-     3.8,
-     4.05
+     13.9,
+     14.0,
+     13.7,
+     13.98
     ],
     [
      1797856500,
-     4.02,
-     4.18,
-     3.8924,
-     3.99
+     13.9715,
+     14.1,
+     13.8912,
+     13.9
     ],
     [
      1797856800,
-     4.01,
-     4.08,
-     3.9501,
-     4.0
+     13.9,
+     14.0,
+     13.86,
+     13.87
     ],
     [
-     1797857076,
-     3.9608,
-     3.9608,
-     3.9608,
-     3.9608
+     1797857100,
+     13.93,
+     13.93,
+     13.68,
+     13.87
+    ],
+    [
+     1797857369,
+     13.87,
+     13.87,
+     13.87,
+     13.87
     ]
    ],
    "news": [
     {
-     "title": "Autozi Signs US$55 Million Investment MOUs with Multiple Investors to Accelerate Supply-Chain Integration and Strategic Growth",
+     "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
      "publisher": "GlobeNewswire",
-     "time": 1797855300,
-     "link": "https://finance.yahoo.com/technology/articles/autozi-signs-us-55-million-121500252.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
+     "time": 1797854400,
+     "link": "https://finance.yahoo.com/news/fda-approves-mineralys-therapeutics-lohypto-120000948.html",
+     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+     "level": "strong"
+    },
+    {
+     "title": "FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict",
+     "publisher": "Stocktwits",
+     "time": 1797854160,
+     "link": "https://finance.yahoo.com/healthcare/articles/fda-decision-watch-mineralys-eyes-115600395.html",
+     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+     "level": "strong"
+    },
+    {
+     "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
+     "publisher": "Stocktwits",
+     "time": 1797820154,
+     "link": "https://finance.yahoo.com/healthcare/articles/gilead-7-8b-cancer-bet-022914135.html",
+     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+     "level": "strong"
+    },
+    {
+     "title": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
+     "publisher": "Stocktwits",
+     "time": 1797634138,
+     "link": "https://finance.yahoo.com/healthcare/articles/mlys-stock-hits-fresh-52-224858979.html",
+     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+     "level": "strong"
     }
    ],
-   "catalyst": "📰 ידיעה כללית"
+   "catalyst": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות"
   }
  ]
 }

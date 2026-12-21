@@ -16,8 +16,8 @@
   ],
   "peakPrice": 12.51,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 11.61,
-  "lastAt": "2026-12-21T12:45:01+00:00"
+  "lastPrice": 11.5,
+  "lastAt": "2026-12-21T12:50:01+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -37,8 +37,8 @@
   ],
   "peakPrice": 2.766,
   "peakAt": "2026-12-21T09:58:15+00:00",
-  "lastPrice": 2.68,
-  "lastAt": "2026-12-21T12:45:01+00:00"
+  "lastPrice": 2.73,
+  "lastAt": "2026-12-21T12:50:01+00:00"
  },
  {
   "id": "XE_20261221",
@@ -77,8 +77,8 @@
   ],
   "peakPrice": 11.0151,
   "peakAt": "2026-12-21T12:20:01+00:00",
-  "lastPrice": 10.51,
-  "lastAt": "2026-12-21T12:45:01+00:00"
+  "lastPrice": 10.53,
+  "lastAt": "2026-12-21T12:50:01+00:00"
  },
  {
   "id": "MLYS_20261221",
@@ -116,8 +116,8 @@
   ],
   "peakPrice": 15.28,
   "peakAt": "2026-12-21T11:25:01+00:00",
-  "lastPrice": 13.87,
-  "lastAt": "2026-12-21T12:45:01+00:00"
+  "lastPrice": 13.98,
+  "lastAt": "2026-12-21T12:50:01+00:00"
  },
  {
   "id": "AZI_20261221",
@@ -147,9 +147,41 @@
   ],
   "peakPrice": 4.8702,
   "peakAt": "2026-12-21T12:40:01+00:00",
-  "lastPrice": 4.425,
-  "lastAt": "2026-12-21T12:45:01+00:00",
+  "lastPrice": 4.06,
+  "lastAt": "2026-12-21T12:50:01+00:00",
   "fullAt": "2026-12-21T12:40:01+00:00",
   "fullPrice": 4.8702
+ },
+ {
+  "id": "VRXA_20261221",
+  "symbol": "VRXA",
+  "tv": "NASDAQ:VRXA",
+  "name": "Veraxa Biotech AG",
+  "at": "2026-12-21T12:50:01+00:00",
+  "stage": "early",
+  "session": "pre",
+  "change": 13.028169014084511,
+  "alertPrice": 3.21,
+  "relVol": 0.6641928982591947,
+  "tags": [
+   "🤝 עסקה / חוזה / שיתוף פעולה",
+   "מתוך התראות 10% דומות בטרום: 65% הגיעו ל-20%, רק 37% נסגרו מעל הכניסה",
+   "⚠️ מתחת ל-$5: 54% ירדו 10% מתחת לכניסה",
+   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
+  ],
+  "news": [
+   {
+    "title": "VERAXA Biotech Enters Into First Strategic T-Cell Engager Collaboration",
+    "publisher": "GlobeNewswire",
+    "time": 1797854400,
+    "link": "https://finance.yahoo.com/healthcare/articles/veraxa-biotech-enters-first-strategic-120000469.html",
+    "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+    "level": "medium"
+   }
+  ],
+  "peakPrice": 3.21,
+  "peakAt": "2026-12-21T12:50:01+00:00",
+  "lastPrice": 3.21,
+  "lastAt": "2026-12-21T12:50:01+00:00"
  }
 ]
