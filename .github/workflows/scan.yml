@@ -1,10 +1,12 @@
 name: scan
 on:
   schedule:
-    # every 5 minutes in US regular hours, Mon-Fri (UTC; covers both winter and summer time).
-    # Kept to regular hours so a private repo stays inside GitHub's 2,000 free minutes a month.
-    - cron: "30-55/5 13 * * 1-5"
-    - cron: "*/5 14-20 * * 1-5"
+    # Times are UTC (US winter time: New York = UTC-5). Kept to about 84 runs a day so a
+    # private repo stays inside GitHub's 2,000 free minutes a month.
+    - cron: "*/15 9-11 * * 1-5"     # 4:00-6:45 NY pre-market, every 15 min
+    - cron: "*/5 12-13 * * 1-5"     # 7:00-8:55 NY pre-market, every 5 min
+    - cron: "*/5 14 * * 1-5"        # 9:00-9:55 NY, pre-market end and the open
+    - cron: "*/10 15-20 * * 1-5"    # 10:00-15:50 NY, every 10 min
   workflow_dispatch: {}
 concurrency:
   group: scan

@@ -16,7 +16,7 @@ NY = ZoneInfo("America/New_York")
 SCAN_URL = "https://scanner.tradingview.com/america/scan"
 COLS = ["name", "description", "close", "change", "volume", "relative_volume_10d_calc",
         "exchange", "price_52_week_high", "Value.Traded", "high",
-        "premarket_change", "premarket_close", "premarket_volume", "average_volume_10d_calc", "open", "VWAP"]
+        "premarket_change", "premarket_close", "premarket_volume", "average_volume_10d_calc", "open", "VWAP", "premarket_gap"]
 TRACK_DAYS = 30  # keep updating price after an alert for this many days
 
 
@@ -59,10 +59,13 @@ def screen(crit, sess):
         {"left": "exchange", "operation": "in_range", "right": ["NYSE", "NASDAQ", "AMEX"]},
         {"left": chg, "operation": "egreater", "right": crit["minChange"]},
     ]
+    price = "premarket_close" if sess == "pre" else "close"
     if crit.get("minPrice"):
-        flt.append({"left": "close", "operation": "egreater", "right": crit["minPrice"]})
+        flt.append({"left": price, "operation": "egreater", "right": crit["minPrice"]})
     if crit.get("maxPrice"):
-        flt.append({"left": "close", "operation": "eless", "right": crit["maxPrice"]})
+        flt.append({"left": price, "operation": "eless", "right": crit["maxPrice"]})
+    if sess == "pre" and crit.get("minPreVolume"):
+        flt.append({"left": "premarket_volume", "operation": "egreater", "right": crit["minPreVolume"]})
     if sess != "pre":  # volume filters are meaningless before the open
         if crit.get("minVolume"):
             flt.append({"left": "volume", "operation": "egreater", "right": crit["minVolume"]})
@@ -113,8 +116,27 @@ def bars(ticker):
         return []
 
 
+def tier_pre(r, now):
+    """Pre-market risk tags from the study of 464 pre-market alerts (Oct-Dec 2026)."""
+    tags, chg = [], r.get("change") or 0
+    if chg >= 50:
+        tags.append("⚠️ כבר עלתה 50%+ בטרום: רק 24% הרוויחו עד הפתיחה, חציון ‎-15%")
+    elif chg < 30:
+        tags.append("➖ עלייה של 20-30%: כמעט הטלת מטבע, 45% הרוויחו עד הפתיחה")
+    if now.hour < 7:
+        tags.append("⚠️ לפני 7:00 בניו יורק: התראות מוקדמות הצליחו פחות")
+    hi = r.get("price_52_week_high") or 0
+    if hi and r["close"] / hi >= 0.7:
+        tags.append("➖ קרוב לשיא השנתי: בערך 50/50")
+    if hi and r["close"] / hi < 0.3:
+        tags.append("⚠️ 70%+ מתחת לשיא השנתי")
+    return tags
+
+
 def tier(r, now):
     """Risk tags from the 5-minute-bar study (1,245 alerts, Oct-Dec 2026)."""
+    if now.hour * 60 + now.minute < 9 * 60 + 30:
+        return tier_pre(r, now)
     tags, chg = [], r.get("change") or 0
     prev = r["close"] / (1 + chg / 100) if chg > -100 else None
     gap = (r["open"] / prev - 1) * 100 if prev and r.get("open") else None
@@ -198,8 +220,13 @@ def run_once(cfg, now):
         have.add(aid)
         if crit.get("notify", True):
             rv = f' · נפח פי {r["volRatio"]:.1f} מהממוצע' if r.get("volRatio") else ""
-            lines = [f'👀 <b>{r["name"]}</b> +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}',
-                     r.get("description") or "", "למעקב, לא המלצת קנייה. בממוצע רק 41% נסגרו בירוק.", *a["tags"],
+            if sess == "pre":
+                head = f'🌅 <b>{r["name"]}</b> טרום מסחר +{r["change"]:.1f}% · ${r["close"]:.2f}'
+                note = "למעקב, לא המלצת קנייה. בטרום: קנייה בהתראה ומכירה בפתיחה הצליחה רק ב-40%, וב-55% מהמקרים השיא של הטרום היה השיא של כל היום."
+            else:
+                head = f'👀 <b>{r["name"]}</b> +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
+                note = "למעקב, לא המלצת קנייה. בממוצע רק 41% נסגרו בירוק."
+            lines = [head, r.get("description") or "", note, *a["tags"],
                      f'https://www.tradingview.com/symbols/{r["symbol"].replace(":", "-")}/']
             telegram("\n".join(l for l in lines if l))
 
