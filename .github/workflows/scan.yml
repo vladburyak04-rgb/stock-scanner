@@ -1,11 +1,15 @@
 name: scan
 on:
   schedule:
-    # Every 5 minutes, Mon-Fri, 08:00-21:55 UTC: covers 4:00-16:00 New York in both winter and
-    # summer time; scanner.py skips runs outside the sessions turned on in config.json.
-    # (Public repo: GitHub Actions minutes are free.)
-    - cron: "*/5 8-21 * * 1-5"
-  workflow_dispatch: {}
+    # Starts the scanner's long-running loop. It is tried every 30 minutes so a missed or late
+    # GitHub cron does not matter: while a loop is running, the next start waits in the queue.
+    - cron: "*/30 8-21 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      once:
+        description: "Run a single scan (a test), not the all-day loop"
+        type: boolean
+        default: false
 concurrency:
   group: scan
   cancel-in-progress: false
@@ -14,21 +18,23 @@ permissions:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Git identity
+        run: |
+          git config user.name "scanner-bot"
+          git config user.email "scanner-bot@users.noreply.github.com"
       - name: Scan
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          FORCE: ${{ inputs.once && '1' || '' }}
         run: python scanner.py
       - name: Save results
         run: |
-          git config user.name "scanner-bot"
-          git config user.email "scanner-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || (git commit -m "scan results" && git pull --rebase && git push)

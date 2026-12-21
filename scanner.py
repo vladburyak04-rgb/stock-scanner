@@ -5,6 +5,7 @@ data/alerts.json. Data comes from TradingView's public screener endpoint.
 """
 import json
 import os
+import subprocess
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -273,29 +274,53 @@ def main():
         if t.get("chat_id"):
             t["welcomed"] = True
             save("data/telegram.json", t)
-    sch = cfg.get("schedule", {})
-    every = max(1, int(sch.get("every", 5)))
-    now = datetime.now(NY)
-    sess = session(now)
-    force = os.environ.get("FORCE") == "1"
-    if not force:
-        if not sess or not sch.get(sess, sess == "reg"):
-            print("outside scan hours:", now.isoformat(timespec="minutes"), sess)
-            return
-        if every > 5 and (now.hour * 60 + now.minute) % every >= 5:
-            print(f"skip: scanning every {every} min")
-            return
-    if every >= 5 or force:
-        run_once(cfg, now)
-        return
-    # every 1-3 minutes: this job is started every 5 minutes, so scan several times inside it
-    end = time.time() + 5 * 60 - 20
-    while True:
+    if os.environ.get("FORCE") == "1":
         run_once(cfg, datetime.now(NY))
-        if time.time() + every * 60 > end:
-            break
-        time.sleep(every * 60)
+        return
+    # Long-running loop: one job scans every N minutes for up to ~5h45m (GitHub's job limit is 6h).
+    # The cron only has to start it; this is far more reliable than GitHub firing a cron every 5 minutes.
+    start = time.time()
+    while time.time() - start < 5 * 3600 + 45 * 60:
+        commit_pull()
+        cfg = load("config.json", cfg)
+        sch = cfg.get("schedule", {})
+        every = max(1, int(sch.get("every", 5)))
+        now = datetime.now(NY)
+        sess = session(now)
+        if sess and sch.get(sess, sess == "reg"):
+            try:
+                run_once(cfg, now)
+            except Exception as e:  # a bad scan must not stop the loop
+                print("scan error:", type(e).__name__, e)
+            commit_push()
+        elif now.weekday() >= 5 or now.hour >= 20 or (not sess and now.hour >= 16 and not sch.get("post")):
+            print("market closed for today:", now.isoformat(timespec="minutes"))
+            return
+        # sleep to the next multiple of `every` minutes
+        nxt = (int(time.time() // 60) // every + 1) * every * 60
+        time.sleep(max(5, nxt - time.time()))
 
+
+def git(*args):
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+
+
+def commit_pull():
+    if os.environ.get("GITHUB_ACTIONS"):
+        git("pull", "--rebase", "-q")
+
+
+def commit_push():
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    git("add", "data")
+    if git("diff", "--cached", "--quiet").returncode:
+        git("commit", "-q", "-m", "scan results")
+        for _ in range(3):
+            if git("push", "-q").returncode == 0:
+                return
+            git("pull", "--rebase", "-q")
+        print("push failed")
 
 if __name__ == "__main__":
     main()
