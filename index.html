@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סורק מניות</title>
+<meta name="description" content="סורק מניות אמריקאיות בעברית עם מסך כניסה של גרף נרות ירוקים ואדומים. לוח זינוקים צבעוני לפי סיכון עם גרף נרות לכל מניה ומסך מסחר עם גרף גדול, את הפגיעות של הסורק בשבוע, בחודש ובשנה ממוינות לפי אחוז העלייה מרגע ההתראה, הגדרת תדירות סריקה עם מחשבון בדיקות ליום, וממצאי מחקר על זינוקים של 50% ומעלה. עיצוב כהה בסגנון פלטפורמת מסחר.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c1118;--panel:#131a23;--panel2:#18212c;--line:#243141;--ink:#e9eef4;--mute:#8d9bab;--green:#16c784;--red:#ea3943;--sky:#4fb3e8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Heebo,sans-serif;line-height:1.08;margin:0}
+.scroll{overflow-x:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+a{color:var(--sky)}
+button{font:inherit;font-weight:600;min-height:44px;padding:0 20px;border-radius:10px;border:0;cursor:pointer;background:var(--green);color:#03140c}
+button:disabled{opacity:.55;cursor:wait}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.num,.ltr{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.g{color:var(--green)}.r{color:var(--red)}.m{color:var(--mute)}
+
+/* splash */
+#splash{position:fixed;inset:0;z-index:10;background:radial-gradient(120% 80% at 50% 100%,#0f2a20 0%,var(--bg) 60%);display:grid;place-items:center;overflow:hidden;transition:opacity .5s,visibility .5s}
+#splash.gone{opacity:0;visibility:hidden}
+#splash[hidden]{display:none}
+#candles{position:absolute;inset:0;width:100%;height:100%}
+.sp-in{position:relative;text-align:center;padding:40px;background:radial-gradient(closest-side,rgba(12,17,24,.9),rgba(12,17,24,0))}
+.sp-in h1{font-size:clamp(44px,9vw,88px);font-weight:800}
+.sp-in h1 span{color:var(--green)}
+.sp-in p{font-size:18px;color:var(--mute);margin:10px 0 26px}
+.sp-in button{font-size:18px;min-height:54px;padding:0 44px;border-radius:14px;box-shadow:0 0 40px rgba(22,199,132,.35)}
+.cd{transform-box:fill-box;transform-origin:50% 100%}
+@media(prefers-reduced-motion:no-preference){.cd{animation:grow .5s ease-out both}@keyframes grow{from{transform:scaleY(0);opacity:0}}}
+
+/* app */
+header{border-bottom:1px solid var(--line);background:var(--panel)}
+.hbar{display:flex;align-items:center;gap:14px;justify-content:space-between;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px Rubik,sans-serif}
+.logo svg{flex:none}
+.live{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:14px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
+nav{display:flex;gap:2px;overflow-x:auto}
+nav a{flex:none;padding:12px 16px;color:var(--mute);text-decoration:none;font-weight:500;border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--ink);border-bottom-color:var(--green)}
+main{padding:24px 0 70px}
+section[hidden]{display:none}
+.title{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.title h2{font-size:clamp(28px,4vw,40px)}
+.title p{margin:6px 0 0;color:var(--mute)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:20px}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fig b{display:block;font:700 32px/1.1 Rubik,sans-serif}
+.fig span{font-size:14px;color:var(--mute)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 16px 10px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px 8px;text-align:start;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+th{font-size:13px;color:var(--mute);font-weight:500}
+th button{all:unset;cursor:pointer;display:inline-flex;gap:4px;min-height:32px;align-items:center}
+th button[aria-sort]{color:var(--ink);font-weight:700}
+th button:focus-visible{outline:3px solid var(--sky)}
+.tk{font:700 17px Rubik,sans-serif;direction:ltr;display:inline-block;color:var(--ink);text-decoration:none}
+.nm{display:block;font-size:13px;color:var(--mute)}
+.bar{display:flex;align-items:center;gap:10px}
+.bar i{display:block;height:10px;border-radius:3px;background:var(--green);opacity:.5}
+.bar i.big{opacity:1}
+.bar i.neg{background:var(--red)}
+.tag{display:inline-block;font-size:12.5px;padding:2px 9px;border-radius:99px;border:1px solid var(--line);margin:2px 0 2px 4px;color:var(--mute)}
+.tag.warn{border-color:var(--red);color:var(--red)}
+.tag.good{border-color:var(--green);color:var(--green)}
+.empty{padding:34px 20px;text-align:center;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px}
+.seg button{background:transparent;color:var(--mute);min-height:40px;padding:0 18px}
+.seg button[aria-pressed=true]{background:var(--panel2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--green)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.box h3{font-size:20px;margin-bottom:12px}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:500}
+label small{font-weight:400;color:var(--mute)}
+input,select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.chk{display:flex;gap:10px;align-items:center;font-weight:400;min-height:36px}
+.chk input{min-height:auto;width:22px;height:22px;accent-color:var(--green)}
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.calc div{background:var(--bg);border-radius:12px;padding:12px}
+.calc b{display:block;font:700 26px Rubik,sans-serif}
+.calc span{font-size:13px;color:var(--mute)}
+.msg{padding:10px 14px;border-radius:10px;background:var(--panel2);margin-bottom:14px}
+.msg.err{border:1px solid var(--red)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card.loser{border-top:3px solid var(--red)}.card.winner{border-top:3px solid var(--green)}
+.card ul{margin:8px 0 0;padding-inline-start:20px}
+.note{color:var(--mute);font-size:14px}
+
+.tape{background:#080b10;border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;direction:ltr;height:36px}
+.tape div{display:inline-block;padding:8px 0;font:600 14px Rubik,sans-serif}
+.tape span{margin:0 22px}
+@media(prefers-reduced-motion:no-preference){.tape div{animation:mv 45s linear infinite}@keyframes mv{to{transform:translateX(-50%)}}}
+:root{--cg:#0e7a52;--ca:#8a5a12;--cr:#8f1f2a}
+.map{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:118px;grid-auto-flow:dense;gap:8px}
+.cell{all:unset;box-sizing:border-box;cursor:pointer;border-radius:14px;padding:12px 14px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;color:#fff;transition:transform .15s,box-shadow .15s}
+.cell:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.cell:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.cell svg{position:absolute;inset:auto 0 0 0;width:100%;height:58%;opacity:.5;pointer-events:none}
+.cell .ctk{font:800 22px/1 Rubik,sans-serif;direction:ltr;text-align:right;position:relative}
+.cell .cn{font-size:12.5px;opacity:.85;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell .cpc{font:800 26px/1 Rubik,sans-serif;direction:ltr;text-align:right;position:relative}
+.cell.s1 .ctk{font-size:34px}.cell.s1 .cpc{font-size:44px}
+.cell .rk{position:absolute;top:10px;left:10px;font-size:11.5px;background:rgba(0,0,0,.45);padding:2px 8px;border-radius:99px}
+@media(prefers-reduced-motion:no-preference){.cell{animation:pop .5s both}@keyframes pop{from{transform:scale(.92);opacity:0}}}
+.leg{display:flex;flex-wrap:wrap;gap:18px;color:var(--mute);font-size:13px;margin:12px 0 4px}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+#detail{position:fixed;inset:0;z-index:5;background:rgba(4,6,10,.78);display:grid;place-items:center;padding:16px}
+#detail[hidden]{display:none}
+.dbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;width:min(1000px,100%);max-height:100%;overflow:auto;padding:18px 20px}
+.dtop{display:flex;gap:16px;align-items:flex-start;justify-content:space-between}
+.tk.big{font-size:40px}
+.dpc{display:grid;text-align:end;margin-inline-start:auto}.dpc b{font:800 38px Rubik,sans-serif;color:var(--green)}.dpc span{color:var(--mute)}
+.x{background:var(--panel2);color:var(--ink);min-width:44px;padding:0}
+.dchart{height:min(52vh,420px);margin:14px 0;position:relative}
+.dchart svg{width:100%;height:100%;display:block}
+.dchart .empty{height:100%;display:grid;place-items:center}
+.dstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.dstats div{background:var(--bg);border-radius:12px;padding:10px 12px}.dstats b{display:block;font:700 20px Rubik,sans-serif}.dstats span{font-size:13px;color:var(--mute)}
+.dtags{margin-top:12px}
+.dnews{margin-top:14px}.dnews h3{font-size:17px;margin-bottom:6px}
+.nw{display:grid;gap:2px;padding:8px 0;border-top:1px solid var(--line)}.nw .m{font-size:12.5px}.nw a{color:var(--ink);text-align:left}
+@media(max-width:700px){.map{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:104px}.cell.w3,.cell.w2{grid-column:span 2!important}.tk.big{font-size:30px}.dpc b{font-size:28px}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-size:13px}.stack td:empty{display:none}.calc{grid-template-columns:1fr}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<div id="splash">
+  <svg id="candles" aria-hidden="true"></svg>
+  <div class="sp-in">
+    <h1>סורק <span>מניות</span></h1>
+    <p>זינוקים חריגים בבורסה האמריקאית, ברגע שהם מתחילים</p>
+    <button id="enter" type="button">כניסה</button>
+  </div>
+</div>
+
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+<header>
+  <div class="wrap">
+    <div class="hbar">
+      <div class="logo">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><line x1="8" y1="4" x2="8" y2="26" stroke="#ea3943" stroke-width="2"/><rect x="4" y="9" width="8" height="11" rx="1.5" fill="#ea3943"/><line x1="22" y1="2" x2="22" y2="24" stroke="#16c784" stroke-width="2"/><rect x="18" y="5" width="8" height="14" rx="1.5" fill="#16c784"/></svg>
+        סורק מניות
+      </div>
+      <div class="live"><span class="dot" id="dot"></span><span id="liveTxt">טוען…</span></div>
+    </div>
+    <nav>
+      <a href="#scan">לוח הזינוקים</a>
+      <a href="#hits">הפגיעות שלי</a>
+      <a href="#schedule">תזמון וקריטריונים</a>
+      <a href="#research">מחקר</a>
+    </nav>
+  </div>
+</header>
+
+<div id="detail" hidden role="dialog" aria-modal="true" aria-labelledby="dTk">
+  <div class="dbox">
+    <div class="dtop">
+      <div><h2 id="dTk" class="tk big"></h2><span id="dNm" class="nm"></span></div>
+      <div class="dpc"><b id="dPc" class="num"></b><span id="dPr" class="num"></span></div>
+      <button id="dClose" type="button" class="x" aria-label="סגירה">✕</button>
+    </div>
+    <div id="dChart" class="dchart"></div>
+    <div class="dstats" id="dStats"></div>
+    <div id="dTags" class="dtags"></div>
+    <div id="dNews" class="dnews"></div>
+    <p class="note" id="dLink"></p>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="status"></div>
+
+  <section id="v-scan">
+    <div class="title">
+      <div><h2>לוח הזינוקים</h2><p id="scanSub">כל ריבוע הוא מניה. הגודל לפי מחזור המסחר, והצבע לפי הסיכון. לחץ על מניה לגרף מלא</p></div>
+      <button id="scanBtn" type="button">רענון</button>
+    </div>
+    <div class="figs">
+      <div class="fig"><b id="fCount" class="g">–</b><span>מניות עונות לקריטריונים</span></div>
+      <div class="fig"><b id="fTop" class="num">–</b><span>הזינוק הגדול ביותר</span></div>
+      <div class="fig"><b id="fQual" class="g">–</b><span>בלי תגית סיכון אדומה</span></div>
+      <div class="fig"><b id="fRisk" class="r">–</b><span>עם תגית סיכון אדומה</span></div>
+    </div>
+    <div id="results"><div class="panel empty">טוען…</div></div>
+    <div class="leg"><span><i style="background:var(--cg)"></i>בלי תגית סיכון אדומה</span><span><i style="background:var(--ca)"></i>תגית סיכון אחת</span><span><i style="background:var(--cr)"></i>שתיים או יותר</span></div>
+    <p class="note">האתר מתעדכן לבד כל דקה מהסריקות של הסורק. התראה היא סימן למעקב, לא לקנייה: במחקר על 1,245 התראות, קנייה ברגע ההתראה ומכירה בסגירה הניבה בממוצע רק 41% עסקאות ירוקות, עם חציון של ‎-1.6%. נתונים מ-TradingView, חדשות מ-Yahoo Finance.</p>
+  </section>
+
+  <section id="v-hits" hidden>
+    <div class="title">
+      <div><h2>הפגיעות שלי</h2><p>כל מניה שהסורק התריע עליה, לפי כמה עלתה מרגע ההתראה</p></div>
+      <div class="seg" id="period" role="group" aria-label="תקופה">
+        <button type="button" data-d="7" aria-pressed="true">שבוע</button>
+        <button type="button" data-d="30" aria-pressed="false">חודש</button>
+        <button type="button" data-d="365" aria-pressed="false">שנה</button>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><b id="hCount">–</b><span>התראות בתקופה</span></div>
+      <div class="fig"><b id="hWin" class="g">–</b><span>עלו אחרי ההתראה</span></div>
+      <div class="fig"><b id="hBest" class="num g">–</b><span>הפגיעה הטובה ביותר</span></div>
+      <div class="fig"><b id="hMed" class="num">–</b><span>חציון השיא אחרי ההתראה</span></div>
+    </div>
+    <div class="panel" id="hits"><div class="empty">טוען…</div></div>
+  </section>
+
+  <section id="v-schedule" hidden>
+    <div class="title"><div><h2>תזמון וקריטריונים</h2><p>כמה פעמים הסורק בודק, ומה נחשב פגיעה</p></div></div>
+    <div class="grid2">
+      <div class="box">
+        <h3>תדירות סריקה</h3>
+        <form id="schedForm">
+          <label>לבדוק כל
+            <select id="every">
+              <option value="1">דקה</option><option value="3">3 דקות</option><option value="5">5 דקות</option>
+              <option value="15">15 דקות</option><option value="30">30 דקות</option><option value="60">שעה</option>
+            </select>
+          </label>
+          <div>
+            <label class="chk"><input id="pre" type="checkbox"> טרום מסחר <span class="hrs" data-h="4:00-9:30"></span></label>
+            <label class="chk"><input id="reg" type="checkbox"> מסחר רגיל <span class="hrs" data-h="9:30-16:00"></span></label>
+            <label class="chk"><input id="post" type="checkbox"> אחרי סגירה <span class="hrs" data-h="16:00-20:00"></span></label>
+          </div>
+          <label>עלות לבדיקה ($)<input id="cost" type="number" step="0.001" min="0" inputmode="decimal"><small>אם השירות גובה לפי בדיקה. 0 = חינם</small></label>
+          <div class="calc">
+            <div><b id="cDay" class="num">–</b><span>בדיקות ביום</span></div>
+            <div><b id="cMonth" class="num">–</b><span>בדיקות בחודש (21 ימי מסחר)</span></div>
+            <div><b id="cCost" class="num">–</b><span>עלות לחודש</span></div>
+          </div>
+          <div><button type="submit" id="saveSched">שמירת תזמון</button></div>
+          <p class="note">השמירה פותחת עמוד ב-GitHub: לוחצים שם "Submit new issue", והסורק מתעדכן תוך דקה.</p>
+        </form>
+      </div>
+      <div class="box">
+        <h3>קריטריונים לפגיעה</h3>
+        <form id="critForm">
+          <label>התראה מוקדמת מ- (%)<input id="minChangeEarly" type="number" step="1" inputmode="decimal"><small>עם אישור נפח. הודעה נוספת כשהמניה עוברת את הסף הראשי</small></label>
+          <label>סף ראשי (%)<input id="minChange" type="number" step="1" inputmode="decimal"></label>
+          <label>נפח עד עכשיו, מתוך הממוצע היומי (×)<input id="minRelVol" type="number" step="0.1" inputmode="decimal"><small>0.3 = כבר נסחר 30% מנפח יום ממוצע</small></label>
+          <label>מחיר מינימלי ($)<input id="minPrice" type="number" step="0.1" inputmode="decimal"></label>
+          <label>מחיר מקסימלי ($)<input id="maxPrice" type="number" step="1" inputmode="decimal"><small>0 = ללא הגבלה</small></label>
+          <label>נפח מסחר מינימלי (מניות)<input id="minVolume" type="number" step="100000" inputmode="numeric"></label>
+          <label>מחזור כספי מינימלי ($)<input id="minDollarVol" type="number" step="100000" inputmode="numeric"></label>
+          <label class="chk"><input id="notify" type="checkbox"> לשלוח התראה לטלגרם על מניה חדשה</label>
+          <div><button type="submit" id="saveCrit">שמירת קריטריונים</button></div>
+          <p class="note">השמירה פותחת עמוד ב-GitHub: לוחצים שם "Submit new issue", והסורק מתעדכן תוך דקה.</p>
+        </form>
+        <p class="note">ברירת המחדל מבוססת על המחקר: 582 זינוקים של 50% ומעלה בשנה האחרונה.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="v-research" hidden>
+    <div class="title"><div><h2>ממצאי המחקר</h2><p>מה קרה סביב זינוקים של 50% ומעלה ביום אחד, ומניות עם אותם סימנים שקרסו</p></div></div>
+    <div id="research"><div class="empty">טוען…</div></div>
+  </section>
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DEF = {minChangeEarly:10, minChange:20, minRelVol:0.3, minPrice:2, maxPrice:0, minVolume:500000, minDollarVol:1000000, limit:50, notify:true};
+const SDEF = {every:5, pre:true, reg:true, post:false, cost:(() => { try { return +localStorage.getItem('cost') || 0; } catch { return 0; } })()};
+let crit = {...DEF}, sched = {...SDEF}, db = null, mcp = null, latest = null, alerts = [], alertsLoaded = false, days = 7, sortK = 'change', sortD = -1;
+
+const fmtN = n => n == null || isNaN(n) ? '–' : n >= 1e9 ? (n/1e9).toFixed(1)+'B' : n >= 1e6 ? (n/1e6).toFixed(1)+'M' : n >= 1e3 ? (n/1e3).toFixed(0)+'K' : (+n).toFixed(0);
+const fmtT = iso => iso ? new Date(iso).toLocaleString('he-IL',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}) : '–';
+const pct = (v, d=1) => v == null || isNaN(v) ? '–' : (v >= 0 ? '+' : '') + (+v).toFixed(d) + '%';
+const say = (t, err) => { $('status').innerHTML = t ? `<div class="msg${err?' err':''}">${esc(t)}</div>` : ''; };
+
+/* ---- splash: candles ---- */
+function drawCandles(){
+  const svg = $('candles'), W = svg.clientWidth || innerWidth, H = svg.clientHeight || innerHeight;
+  const n = Math.max(18, Math.round(W / 38)), w = W / n;
+  let p = H * 0.78, out = '';
+  for (let i = 0; i < n; i++){
+    const drift = i > n * 0.6 ? -H * 0.07 : (Math.random() - 0.45) * H * 0.09;
+    const o = p, c = Math.min(H * 0.92, Math.max(H * 0.08, p + drift + (Math.random() - 0.5) * H * 0.05));
+    const hi = Math.min(o, c) - Math.random() * H * 0.05, lo = Math.max(o, c) + Math.random() * H * 0.05;
+    const col = c < o ? '#16c784' : '#ea3943', x = i * w + w / 2, bw = w * 0.6;
+    out += `<g class="cd" style="animation-delay:${(i * 0.035).toFixed(2)}s" opacity="${(0.45 + 0.5 * i / n).toFixed(2)}"><line x1="${x}" x2="${x}" y1="${hi}" y2="${lo}" stroke="${col}" stroke-width="2.5"/><rect x="${x - bw/2}" y="${Math.min(o,c)}" width="${bw}" height="${Math.max(3, Math.abs(c - o))}" rx="2" fill="${col}"/></g>`;
+    p = c;
+  }
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = out;
+}
+drawCandles();
+const enter = () => { $('splash').classList.add('gone'); setTimeout(() => $('splash').hidden = true, 600); };
+$('enter').addEventListener('click', enter);
+addEventListener('keydown', e => { if (e.key === 'Enter' && !$('splash').hidden && !$('splash').classList.contains('gone')) enter(); });
+if (location.hash) $('splash').hidden = true;
+
+/* ---- routing ---- */
+const views = ['scan','hits','schedule','research'];
+function route(){
+  const v = views.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'scan';
+  views.forEach(x => $('v-'+x).hidden = x !== v);
+  document.querySelectorAll('nav a').forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#'+v));
+}
+addEventListener('hashchange', route); route();
+
+/* ---- signals ---- */
+const ratio = r => { const hi = +r.price_52_week_high; return hi > 0 ? r.close / hi : null; };
+const volR = r => r.volRatio ?? (r.average_volume_10d_calc ? r.volume / r.average_volume_10d_calc : null);
+function riskTags(r){
+  if ((r.session || latest?.session) === 'pre'){
+    const t = [], chg = +r.change || 0, q = ratio(r);
+    if (chg >= 50) t.push(['טרום: כבר עלתה 50%+: רק 24% הרוויחו עד הפתיחה','warn']);
+    else if (chg < 30) t.push(['טרום: 20-30%, כמעט הטלת מטבע (45%)','']);
+    if (q != null && q >= 0.7) t.push(['קרוב לשיא השנתי: בערך 50/50','']);
+    if (q != null && q < 0.3) t.push(['70%+ מתחת לשיא השנתי','warn']);
+    return t;
+  }
+  const t = [], chg = +r.change || 0, prev = r.close / (1 + chg / 100), gap = r.open && prev ? (r.open / prev - 1) * 100 : null, q = ratio(r), v = volR(r);
+  if (gap != null && gap >= 40) t.push(['פער פתיחה 40%+: רק 27% בירוק','warn']);
+  if (chg >= 30) t.push(['כבר עלתה 30%+: רק 31% בירוק','warn']);
+  if (v != null && v >= 2) t.push(['נפח פי 2+ מהממוצע: רק 33% בירוק','warn']);
+  if (q != null && q < 0.3) t.push(['70%+ מתחת לשיא השנתי','warn']);
+  if (q != null && q >= 0.7) t.push(['קרוב לשיא השנתי: 49% בירוק','']);
+  if (r.VWAP && r.close > r.VWAP) t.push(['מעל VWAP','']);
+  return t;
+}
+const tags = r => riskTags(r).map(([s,c]) => `<span class="tag ${c}">${esc(s)}</span>`).join('');
+
+/* ---- latest scan: heat map ---- */
+function candleSvg(bars, W, H, pad, axis){
+  if (!bars || bars.length < 2) return '';
+  const hi = Math.max(...bars.map(b => b[2])), lo = Math.min(...bars.map(b => b[3])), rng = hi - lo || 1;
+  const left = axis ? 56 : 0, w = (W - left) / bars.length, y = v => pad + (hi - v) / rng * (H - 2 * pad);
+  let out = '';
+  if (axis){
+    for (let k = 0; k <= 4; k++){ const v = lo + rng * k / 4, yy = y(v);
+      out += `<line x1="${left}" x2="${W}" y1="${yy}" y2="${yy}" stroke="#243141" stroke-dasharray="3 4"/><text x="4" y="${yy + 4}" fill="#8d9bab" font-size="12" font-family="Heebo">$${v.toFixed(v < 10 ? 2 : 1)}</text>`; }
+    const step = Math.max(1, Math.round(bars.length / 6));
+    bars.forEach((b, i) => { if (i % step === 0){ const t = new Date(b[0] * 1000).toLocaleTimeString('he-IL', {hour:'2-digit', minute:'2-digit', timeZone:'America/New_York'});
+      out += `<text x="${left + i * w + w / 2}" y="${H - 2}" fill="#8d9bab" font-size="11" text-anchor="middle" font-family="Heebo">${t}</text>`; } });
+  }
+  bars.forEach((b, i) => {
+    const x = left + i * w + w / 2, c = b[4] >= b[1] ? '#16c784' : '#ea3943', bw = Math.max(1.5, w * 0.62);
+    out += `<line x1="${x}" x2="${x}" y1="${y(b[2])}" y2="${y(b[3])}" stroke="${c}" stroke-width="${axis ? 1.5 : 1.2}"/><rect x="${x - bw / 2}" y="${y(Math.max(b[1], b[4]))}" width="${bw}" height="${Math.max(1.2, Math.abs(y(b[1]) - y(b[4])))}" fill="${c}" rx="1"/>`;
+  });
+  return out;
+}
+const reds = r => riskTags(r).filter(x => x[1] === 'warn').length;
+const COLR = n => n === 0 ? 'var(--cg)' : n === 1 ? 'var(--ca)' : 'var(--cr)';
+let shown = [];
+function renderResults(){
+  const rows = latest?.rows || [];
+  $('liveTxt').textContent = 'סריקה אחרונה' + (latest?.session === 'pre' ? ' (טרום מסחר)' : '') + ': ' + (latest ? fmtT(latest.at) : '–');
+  $('fCount').textContent = latest ? rows.length : '–';
+  const top = rows.reduce((a,r) => !a || +r.change > +a.change ? r : a, null);
+  $('fTop').textContent = top ? top.name + ' ' + pct(top.change, 0) : '–';
+  $('fQual').textContent = latest ? rows.filter(r => !reds(r)).length : '–';
+  $('fRisk').textContent = latest ? rows.filter(r => reds(r)).length : '–';
+  const tape = rows.map(r => `<span>${esc(r.name)} <b style="color:#16c784">${esc(pct(r.change))}</b> $${esc((+r.close).toFixed(2))}</span>`).join('');
+  $('tape').innerHTML = tape ? tape + tape : '';
+  if (!latest){ $('results').innerHTML = '<div class="panel empty"><b>עוד לא נשמרה סריקה</b>לחץ "סרוק עכשיו".</div>'; return; }
+  if (!rows.length){ $('results').innerHTML = '<div class="panel empty"><b>אין זינוקים כרגע</b>אף מניה לא עונה לקריטריונים בסריקה האחרונה.</div>'; return; }
+  shown = [...rows].sort((a,b) => (+b.change||0) - (+a.change||0));
+  const money = r => +r.value_traded || (+r.volume || 0) * (+r.close || 0);
+  const rank = [...shown].sort((a,b) => money(b) - money(a));
+  const size = r => { const i = rank.indexOf(r); return i === 0 ? [3,2,'s1 w3'] : i < 3 ? [2,2,'w2'] : i < 6 ? [2,1,'w2'] : [1,1,'']; };
+  $('results').innerHTML = `<div class="map">${shown.map((r, i) => {
+    const [c, h, cls] = size(r), n = reds(r);
+    return `<button type="button" class="cell ${cls}" data-i="${i}" style="grid-column:span ${c};grid-row:span ${h};background:linear-gradient(160deg,${COLR(n)},#0c1016);animation-delay:${(i * 0.04).toFixed(2)}s">
+      ${n || r.stage === 'early' || r.catalyst ? `<span class="rk">${r.catalyst ? esc([...r.catalyst][0]) + ' ' : ''}${r.stage === 'early' ? '⚡ מוקדם' + (n ? ' · ' : '') : ''}${n ? (n === 1 ? 'תגית סיכון' : n + ' תגיות סיכון') : ''}</span>` : ''}
+      <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true">${candleSvg(r.bars, 200, 60, 2, false)}</svg>
+      <div><div class="ctk">${esc(r.name)}</div><div class="cn">${esc(r.description || '')} · $${esc((+r.close).toFixed(2))}</div></div>
+      <div class="cpc">${esc(pct(r.change, 0))}</div></button>`; }).join('')}</div>`;
+}
+$('results').addEventListener('click', e => { const b = e.target.closest('.cell'); if (b) openDetail(shown[+b.dataset.i], b); });
+
+/* ---- detail: trading view of one stock ---- */
+let lastFocus = null, cur = null;
+const chartRO = new ResizeObserver(() => drawDetail());
+function drawDetail(){
+  if (!cur || $('detail').hidden) return;
+  const box = $('dChart'), W = box.clientWidth, H = box.clientHeight;
+  box.innerHTML = cur.bars?.length > 1 ? `<svg style="direction:ltr" viewBox="0 0 ${W} ${H}" role="img" aria-label="גרף נרות של 5 דקות">${candleSvg(cur.bars, W, H, 16, true)}</svg>` : '<div class="empty">הגרף יופיע מהסריקה האוטומטית הבאה, שתשמור את הנרות של היום.</div>';
+}
+function openDetail(r, from){
+  cur = r; lastFocus = from;
+  $('dTk').textContent = r.name; $('dNm').textContent = r.description || '';
+  $('dPc').textContent = pct(r.change); $('dPr').textContent = '$' + (+r.close).toFixed(2);
+  const hi = +r.price_52_week_high, v = volR(r);
+  const st = [['מחיר', '$' + (+r.close).toFixed(2)], ['שינוי יומי', pct(r.change)], ['נפח', fmtN(r.volume)], ['נפח מול ממוצע יומי', v == null ? '–' : v.toFixed(1) + '×'], ['שיא שנתי', hi ? '$' + hi.toFixed(2) : '–'], ['מרחק מהשיא', hi ? pct((r.close / hi - 1) * 100, 0) : '–']];
+  $('dStats').innerHTML = st.map(([l, x]) => `<div><b class="num">${esc(x)}</b><span>${l}</span></div>`).join('');
+  $('dTags').innerHTML = (r.catalyst ? `<span class="tag ${/⚠️/.test(r.catalyst) ? 'warn' : 'good'}">${esc(r.catalyst)}</span>` : '') + (tags(r) || '');
+  const nw = Array.isArray(r.news) ? r.news : [];
+  $('dNews').innerHTML = r.news === undefined ? '' : nw.length ? '<h3>חדשות מ-3 הימים האחרונים</h3>' + nw.map(n => `<div class="nw"><span class="m">${esc(n.time ? new Date(n.time * 1000).toLocaleString('he-IL', {day:'numeric', month:'numeric', hour:'2-digit', minute:'2-digit'}) : '')} · ${esc(n.publisher || '')} · ${esc(n.cat || '')}</span>${String(n.link || '').startsWith('https://') ? `<a href="${esc(n.link)}" dir="ltr">${esc(n.title)}</a>` : `<span dir="ltr">${esc(n.title)}</span>`}</div>`).join('') : '<p class="note">אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה.</p>';
+  $('dLink').innerHTML = `נרות של 5 דקות, שעון ניו יורק. <a href="https://www.tradingview.com/symbols/${encodeURIComponent(String(r.symbol || r.name).replace(':','-'))}/">פתיחה ב-TradingView</a>`;
+  $('detail').hidden = false; chartRO.observe($('dChart')); drawDetail(); $('dClose').focus();
+}
+function closeDetail(){ $('detail').hidden = true; chartRO.disconnect(); lastFocus?.focus(); }
+$('dClose').addEventListener('click', closeDetail);
+$('detail').addEventListener('click', e => { if (e.target.id === 'detail') closeDetail(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !$('detail').hidden) closeDetail(); });
+
+/* ---- hits ---- */
+const gainOf = (a, p) => a.alertPrice > 0 && p > 0 ? (p / a.alertPrice - 1) * 100 : null;
+function renderHits(){
+  const from = Date.now() - days * 864e5;
+  const list = alerts.filter(a => new Date(a.at) >= from).map(a => ({...a, peak: gainOf(a, a.peakPrice), now: gainOf(a, a.lastPrice)}))
+    .sort((a,b) => (b.peak ?? -1e9) - (a.peak ?? -1e9));
+  $('hCount').textContent = list.length;
+  const wp = list.filter(a => a.peak != null);
+  $('hWin').textContent = wp.length ? Math.round(100 * wp.filter(a => a.peak > 0).length / wp.length) + '%' : '–';
+  $('hBest').textContent = wp.length ? wp[0].symbol + ' ' + pct(wp[0].peak, 0) : '–';
+  const s = wp.map(a => a.peak).sort((x,y) => x - y);
+  $('hMed').textContent = s.length ? pct(s.length % 2 ? s[(s.length-1)/2] : (s[s.length/2-1] + s[s.length/2]) / 2, 0) : '–';
+  if (!list.length){
+    $('hits').innerHTML = alerts.length ? '<div class="empty"><b>אין התראות בתקופה הזו</b>נסה תקופה ארוכה יותר.</div>' : '<div class="empty"><b>עדיין אין התראות</b>ברגע שהסריקה האוטומטית תתחיל לרוץ, כל מניה שהסורק מצא תופיע כאן, עם המחיר ברגע ההתראה וכמה עלתה מאז.</div>';
+    return;
+  }
+  const max = Math.max(...list.map(a => Math.abs(a.peak || 0)), 1);
+  $('hits').innerHTML = `<table class="stack"><thead><tr><th>מניה</th><th>מועד ההתראה</th><th>שינוי ביום ההתראה</th><th>מחיר בהתראה</th><th>שיא מאז ההתראה</th><th>עכשיו מול ההתראה</th></tr></thead><tbody>${
+    list.map(a => `<tr>
+      <td><span class="tk">${esc(a.symbol)}</span>${a.stage === 'early' ? ' <span class="tag">⚡ מוקדם</span>' : ''}<span class="nm">${esc(a.name || '')}</span></td>
+      <td class="num">${esc(fmtT(a.at))}</td>
+      <td class="num g">${esc(pct(a.change))}</td>
+      <td class="num">$${esc((+a.alertPrice || 0).toFixed(2))}</td>
+      <td><div class="bar"><b class="num ${a.peak >= 0 ? 'g' : 'r'}">${esc(pct(a.peak))}</b><i class="big${a.peak < 0 ? ' neg' : ''}" style="width:${Math.max(4, Math.abs(a.peak || 0) / max * 90).toFixed(0)}px"></i></div></td>
+      <td class="num ${a.now >= 0 ? 'g' : 'r'}">${esc(pct(a.now))}</td></tr>`).join('')
+  }</tbody></table>`;
+}
+$('period').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  days = +b.dataset.d;
+  $('period').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  renderHits();
+});
+
+/* ---- research ---- */
+function renderResearch(docs){
+  if (!docs.length){ $('research').innerHTML = '<div class="empty">המחקר עדיין לא נשמר.</div>'; return; }
+  const ins = docs.filter(d => d.kind === 'insight').sort((a,b)=>(a.order??99)-(b.order??99));
+  const cases = docs.filter(d => d.kind !== 'insight').sort((a,b)=>(a.order??99)-(b.order??99));
+  const list = a => Array.isArray(a) && a.length ? `<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>` : '';
+  $('research').innerHTML =
+    (ins.length ? `<div class="cards" style="margin-bottom:26px">${ins.map(d=>`<div class="card"><h3>${esc(d.title)}</h3><p>${esc(d.summary)}</p>${list(d.points)}</div>`).join('')}</div>` : '') +
+    (cases.length ? `<h3 style="margin:8px 0 12px;font-size:24px">מקרים</h3><div class="cards">${cases.map(d=>`<div class="card ${d.outcome==='loser'?'loser':'winner'}"><h3><span class="tk">${esc(d.ticker)}</span> ${d.gain!=null?`<span class="num g">+${esc(d.gain)}%</span>`:''}</h3><span class="nm">${esc(d.date)} · ${d.outcome==='loser'?'אותם סימנים, קרסה':'זינוק שהחזיק'}</span><p>${esc(d.summary)}</p>${list(d.signals)}${d.after?`<p class="note">אחר כך: ${esc(d.after)}</p>`:''}</div>`).join('')}</div>` : '');
+}
+
+/* ---- schedule + calculator ---- */
+{
+  const now = new Date(), ny = new Date(now.toLocaleString('en-US', {timeZone:'America/New_York'})), off = now - ny;
+  const loc = hm => { const [h,m] = hm.split(':').map(Number), d = new Date(ny); d.setHours(h, m, 0, 0); return new Date(+d + off).toLocaleTimeString('he-IL', {hour:'2-digit', minute:'2-digit'}); };
+  document.querySelectorAll('.hrs').forEach(el => { const [a,b] = el.dataset.h.split('-'); el.textContent = `(${loc(a)}–${loc(b)} בשעון שלך)`; el.classList.add('m'); });
+}
+const MIN = {pre:330, reg:390, post:240};
+const readSched = () => ({every:+$('every').value, pre:$('pre').checked, reg:$('reg').checked, post:$('post').checked, cost:+$('cost').value || 0});
+function calc(){
+  const s = readSched(), mins = (s.pre?MIN.pre:0) + (s.reg?MIN.reg:0) + (s.post?MIN.post:0);
+  const day = Math.floor(mins / s.every), month = day * 21;
+  $('cDay').textContent = day.toLocaleString('he-IL');
+  $('cMonth').textContent = month.toLocaleString('he-IL');
+  $('cCost').textContent = '$' + (month * s.cost).toLocaleString('he-IL', {maximumFractionDigits:2});
+}
+function fillSched(){ $('every').value = String(sched.every); $('pre').checked = !!sched.pre; $('reg').checked = !!sched.reg; $('post').checked = !!sched.post; $('cost').value = sched.cost; calc(); }
+fillSched();
+$('schedForm').addEventListener('input', calc);
+$('schedForm').addEventListener('change', calc);
+$('schedForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const x = readSched(); try { localStorage.setItem('cost', x.cost); } catch {}
+  sendSettings({schedule: {every: x.every, pre: x.pre, reg: x.reg, post: x.post}});
+});
+
+/* ---- criteria ---- */
+const fields = ['minChangeEarly','minChange','minRelVol','minPrice','maxPrice','minVolume','minDollarVol'];
+function fillCrit(){ fields.forEach(f => $(f).value = crit[f]); $('notify').checked = !!crit.notify; }
+fillCrit();
+$('critForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const c = {}; fields.forEach(f => c[f] = +$(f).value); c.notify = $('notify').checked;
+  sendSettings({criteria: c});
+});
+
+/* ---- data from the scanner's GitHub repository ---- */
+const RAW = 'https://raw.githubusercontent.com/vladburyak04-rgb/stock-scanner/main/';
+const REPO = 'https://github.com/vladburyak04-rgb/stock-scanner';
+const getJSON = f => fetch(RAW + f + '?t=' + Date.now(), {cache:'no-store'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+let cfgAll = null, firstLoad = true;
+async function refresh(){
+  try {
+    const [lat, al, cfg] = await Promise.all([getJSON('data/latest.json'), getJSON('data/alerts.json').catch(() => []), getJSON('config.json')]);
+    if (!latest || lat.at !== latest.at) { latest = lat; renderResults(); }
+    alerts = al.map(a => ({...a, name: a.name})); alertsLoaded = true; renderHits();
+    if (firstLoad || JSON.stringify(cfg) !== JSON.stringify(cfgAll)) {
+      cfgAll = cfg; crit = {...DEF, ...cfg.criteria}; sched = {...SDEF, ...(cfg.schedule || {}), cost: sched.cost}; fillCrit(); fillSched();
+    }
+    firstLoad = false;
+    const age = (Date.now() - new Date(latest.at)) / 60000, sess = latest.session;
+    const label = sess === 'pre' ? 'טרום מסחר' : sess === 'reg' ? 'מסחר רגיל' : sess === 'post' ? 'אחרי סגירה' : 'השוק סגור';
+    $('liveTxt').textContent = `סריקה אחרונה: ${fmtT(latest.at)} · ${label}` + (age > 20 ? ' · הסורק לא פעיל כרגע' : '');
+    $('dot').style.background = age > 20 ? 'var(--mute)' : '';
+    $('dot').style.boxShadow = age > 20 ? 'none' : '';
+    say('');
+  } catch (err) {
+    say('לא הצלחתי לטעון את הנתונים מ-GitHub. אנסה שוב בעוד דקה.', 1);
+  }
+}
+getJSON('data/research.json').then(renderResearch).catch(() => renderResearch([]));
+refresh(); setInterval(refresh, 60000);
+$('scanBtn').addEventListener('click', refresh);
+
+/* ---- settings: saved through a GitHub issue that the repository's workflow applies ---- */
+function sendSettings(part){
+  const body = JSON.stringify(part, null, 1);
+  const url = `${REPO}/issues/new?title=${encodeURIComponent('settings')}&body=${encodeURIComponent(body)}`;
+  window.open(url, '_blank', 'noopener');
+  say('נפתח עמוד ב-GitHub. לחץ שם "Submit new issue", והסורק יתעדכן תוך דקה.');
+}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
