@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T10:45:00+00:00",
+ "at": "2026-12-21T10:50:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 9.93,
-   "change": 47.11111111111111,
-   "volume": 863917,
+   "close": 11.31,
+   "change": 67.55555555555556,
+   "volume": 1045452,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 47.11111111111111,
-   "premarket_close": 9.93,
-   "premarket_volume": 863917,
+   "premarket_change": 67.55555555555556,
+   "premarket_close": 11.31,
+   "premarket_volume": 1045452,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 71.27675197597479,
+   "volRatio": 86.25414583436464,
    "stage": "full",
    "bars": [
     [
@@ -182,14 +182,21 @@
      12.0,
      12.4497,
      10.5,
-     11.131
+     11.1107
     ],
     [
-     1797849898,
-     11.1107,
-     11.1107,
-     11.1107,
-     11.1107
+     1797849900,
+     11.12,
+     11.25,
+     10.94,
+     11.1258
+    ],
+    [
+     1797850196,
+     11.25,
+     11.25,
+     11.25,
+     11.25
     ]
    ],
    "news": [
@@ -203,6 +210,198 @@
     }
    ],
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
+  },
+  {
+   "name": "XE",
+   "description": "X-Energy, Inc.",
+   "close": 10.69,
+   "change": 12.40799158780231,
+   "volume": 126024,
+   "relative_volume_10d_calc": 2.1008360850512067,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 37.1,
+   "Value.Traded": 164609094.03,
+   "high": 9.56,
+   "premarket_change": 12.40799158780231,
+   "premarket_close": 10.69,
+   "premarket_volume": 126024,
+   "average_volume_10d_calc": 9311374.1,
+   "open": 8.52,
+   "VWAP": 9.143333333333333,
+   "premarket_gap": 3.154574132492121,
+   "symbol": "NASDAQ:XE",
+   "volRatio": 0.013534414861497188,
+   "stage": "early",
+   "bars": [
+    [
+     1797843600,
+     9.81,
+     9.81,
+     9.81,
+     9.81
+    ],
+    [
+     1797843900,
+     9.88,
+     9.88,
+     9.85,
+     9.85
+    ],
+    [
+     1797844800,
+     9.8003,
+     9.811,
+     9.8003,
+     9.811
+    ],
+    [
+     1797845100,
+     9.8278,
+     9.8278,
+     9.81,
+     9.82
+    ],
+    [
+     1797845700,
+     9.86,
+     9.86,
+     9.83,
+     9.832
+    ],
+    [
+     1797846000,
+     9.83,
+     9.88,
+     9.83,
+     9.88
+    ],
+    [
+     1797846600,
+     9.85,
+     9.88,
+     9.849,
+     9.849
+    ],
+    [
+     1797846900,
+     9.87,
+     9.87,
+     9.82,
+     9.82
+    ],
+    [
+     1797847200,
+     9.94,
+     10.05,
+     9.92,
+     10.04
+    ],
+    [
+     1797847500,
+     10.0716,
+     10.08,
+     10.0,
+     10.0
+    ],
+    [
+     1797847800,
+     10.05,
+     10.07,
+     10.04,
+     10.0446
+    ],
+    [
+     1797848100,
+     10.098,
+     10.098,
+     10.098,
+     10.098
+    ],
+    [
+     1797848400,
+     10.06,
+     10.16,
+     10.06,
+     10.16
+    ],
+    [
+     1797848700,
+     10.2,
+     10.28,
+     10.12,
+     10.28
+    ],
+    [
+     1797849000,
+     10.26,
+     10.75,
+     10.2,
+     10.75
+    ],
+    [
+     1797849300,
+     10.77,
+     10.7847,
+     10.5,
+     10.6
+    ],
+    [
+     1797849600,
+     10.6192,
+     10.6208,
+     10.5,
+     10.6019
+    ],
+    [
+     1797849900,
+     10.62,
+     10.7097,
+     10.56,
+     10.65
+    ],
+    [
+     1797850159,
+     10.63,
+     10.63,
+     10.63,
+     10.63
+    ]
+   ],
+   "news": [
+    {
+     "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
+     "publisher": "GlobeNewswire",
+     "time": 1797847200,
+     "link": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+     "publisher": "PR Newswire",
+     "time": 1797847200,
+     "link": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-partner-100000909.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "X-Energy Insider Sold Shares Worth $2,943,500, According to a Recent SEC Filing",
+     "publisher": "MT Newswires",
+     "time": 1797842140,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/x-energy-insider-sold-shares-083540743.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "Amazon Plans to Back 12 Small Nuclear Reactors at a Vistra Plant",
+     "publisher": "24/7 Wall St.",
+     "time": 1797770852,
+     "link": "https://finance.yahoo.com/energy/articles/amazon-plans-back-12-small-124732256.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "📰 ידיעה כללית"
   }
  ]
 }

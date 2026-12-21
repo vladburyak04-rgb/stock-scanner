@@ -14,10 +14,10 @@
    "⚠️ לפני 7:00 בניו יורק: התראות מוקדמות הצליחו פחות",
    "➖ קרוב לשיא השנתי: בערך 50/50"
   ],
-  "peakPrice": 10.4,
-  "peakAt": "2026-12-21T10:30:00+00:00",
-  "lastPrice": 9.93,
-  "lastAt": "2026-12-21T10:45:00+00:00"
+  "peakPrice": 11.31,
+  "peakAt": "2026-12-21T10:50:01+00:00",
+  "lastPrice": 11.31,
+  "lastAt": "2026-12-21T10:50:01+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -37,7 +37,47 @@
   ],
   "peakPrice": 2.766,
   "peakAt": "2026-12-21T09:58:15+00:00",
-  "lastPrice": 2.7,
-  "lastAt": "2026-12-21T10:45:00+00:00"
+  "lastPrice": 2.72,
+  "lastAt": "2026-12-21T10:50:01+00:00"
+ },
+ {
+  "id": "XE_20261221",
+  "symbol": "XE",
+  "tv": "NASDAQ:XE",
+  "name": "X-Energy, Inc.",
+  "at": "2026-12-21T10:50:01+00:00",
+  "stage": "early",
+  "session": "pre",
+  "change": 12.40799158780231,
+  "alertPrice": 10.69,
+  "relVol": 0.013534414861497188,
+  "tags": [
+   "📰 ידיעה כללית",
+   "מתוך התראות 10% דומות בטרום: 56% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
+   "⚠️ לפני 7:00 בניו יורק: 51% ירדו 10% מתחת לכניסה (אחרי 7:00 רק 27%)",
+   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
+  ],
+  "news": [
+   {
+    "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
+    "publisher": "GlobeNewswire",
+    "time": 1797847200,
+    "link": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   },
+   {
+    "title": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+    "publisher": "PR Newswire",
+    "time": 1797847200,
+    "link": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-partner-100000909.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   }
+  ],
+  "peakPrice": 10.69,
+  "peakAt": "2026-12-21T10:50:01+00:00",
+  "lastPrice": 10.69,
+  "lastAt": "2026-12-21T10:50:01+00:00"
  }
 ]
