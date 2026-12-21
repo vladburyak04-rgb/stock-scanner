@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T11:05:01+00:00",
+ "at": "2026-12-21T11:10:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.34,
-   "change": 68,
-   "volume": 1522721,
+   "close": 11.56,
+   "change": 71.25925925925927,
+   "volume": 1642969,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 68,
-   "premarket_close": 11.34,
-   "premarket_volume": 1522721,
+   "premarket_change": 71.25925925925927,
+   "premarket_close": 11.56,
+   "premarket_volume": 1642969,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 125.63082685675626,
+   "volRatio": 135.5517878652872,
    "stage": "full",
    "bars": [
     [
@@ -213,11 +213,18 @@
      11.18
     ],
     [
-     1797851099,
-     11.18,
-     11.18,
-     11.18,
-     11.18
+     1797851100,
+     11.161,
+     11.2931,
+     10.95,
+     11.1999
+    ],
+    [
+     1797851396,
+     11.1265,
+     11.1265,
+     11.1265,
+     11.1265
     ]
    ],
    "news": [
@@ -235,23 +242,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.63,
-   "change": 11.777076761303901,
-   "volume": 207804,
+   "close": 10.55,
+   "change": 10.935856992639337,
+   "volume": 214772,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 11.777076761303901,
-   "premarket_close": 10.63,
-   "premarket_volume": 207804,
+   "premarket_change": 10.935856992639337,
+   "premarket_close": 10.55,
+   "premarket_volume": 214772,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.022317221686968845,
+   "volRatio": 0.023065553772562957,
    "stage": "early",
    "bars": [
     [
@@ -397,19 +404,34 @@
     [
      1797850800,
      10.4864,
-     10.54,
+     10.5534,
      10.4501,
-     10.49
+     10.54
     ],
     [
-     1797851098,
-     10.54,
-     10.54,
-     10.54,
-     10.54
+     1797851100,
+     10.4878,
+     10.5,
+     10.4679,
+     10.4679
+    ],
+    [
+     1797851371,
+     10.49,
+     10.49,
+     10.49,
+     10.49
     ]
    ],
    "news": [
+    {
+     "title": "Vistra, Amazon, X-Energy Advance 960-MW Nuclear Project in Pennsylvania",
+     "publisher": "MT Newswires",
+     "time": 1797850498,
+     "link": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-advance-105458059.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
      "publisher": "GlobeNewswire",
@@ -431,14 +453,6 @@
      "publisher": "MT Newswires",
      "time": 1797842140,
      "link": "https://finance.yahoo.com/markets/stocks/articles/x-energy-insider-sold-shares-083540743.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Amazon Plans to Back 12 Small Nuclear Reactors at a Vistra Plant",
-     "publisher": "24/7 Wall St.",
-     "time": 1797770852,
-     "link": "https://finance.yahoo.com/energy/articles/amazon-plans-back-12-small-124732256.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
     }
