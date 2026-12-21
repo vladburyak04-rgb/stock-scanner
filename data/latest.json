@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:30:02+00:00",
+ "at": "2026-12-21T13:35:02+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -20,7 +20,7 @@
    "description": "Champions Oncology, Inc.",
    "close": 12.28,
    "change": 81.92592592592591,
-   "volume": 4007384,
+   "volume": 4056938,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
@@ -28,13 +28,13 @@
    "high": 6.77,
    "premarket_change": 81.92592592592591,
    "premarket_close": 12.28,
-   "premarket_volume": 4007384,
+   "premarket_volume": 4056938,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 330.62587660676866,
+   "volRatio": 334.7142880715476,
    "stage": "full",
    "bars": [
     [
@@ -411,16 +411,23 @@
     [
      1797859500,
      12.11,
-     12.28,
+     12.38,
      12.0084,
-     12.15
+     12.31
     ],
     [
-     1797859797,
-     12.31,
-     12.31,
-     12.31,
-     12.31
+     1797859800,
+     12.23,
+     12.3,
+     12.15,
+     12.195
+    ],
+    [
+     1797860081,
+     12.17,
+     12.17,
+     12.17,
+     12.17
     ]
    ],
    "news": [
@@ -446,23 +453,23 @@
   {
    "name": "CARS",
    "description": "Cars.com Inc.",
-   "close": 16.8916,
-   "change": 31.657053780202656,
-   "volume": 220114,
+   "close": 16.97,
+   "change": 32.26812159002338,
+   "volume": 257203,
    "relative_volume_10d_calc": 1.9563242275054986,
    "exchange": "NYSE",
    "price_52_week_high": 14.02,
    "Value.Traded": 16244050.17,
    "high": 13,
-   "premarket_change": 31.657053780202656,
-   "premarket_close": 16.8916,
-   "premarket_volume": 220114,
+   "premarket_change": 32.26812159002338,
+   "premarket_close": 16.97,
+   "premarket_volume": 257203,
    "average_volume_10d_calc": 709013.3,
    "open": 12.71,
    "VWAP": 12.783333333333333,
    "premarket_gap": 1.4809041309430984,
    "symbol": "NYSE:CARS",
-   "volRatio": 0.3104511579684048,
+   "volRatio": 0.3627618833102284,
    "stage": "full",
    "bars": [
     [
@@ -545,12 +552,19 @@
     [
      1797859500,
      16.96,
-     16.96,
-     16.9308,
-     16.94
+     16.97,
+     16.93,
+     16.96
     ],
     [
-     1797859795,
+     1797859800,
+     16.9366,
+     16.96,
+     16.9366,
+     16.96
+    ],
+    [
+     1797860074,
      16.96,
      16.96,
      16.96,
@@ -588,23 +602,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 11.04,
-   "change": 16.088328075709775,
-   "volume": 1403696,
+   "close": 11.16,
+   "change": 17.350157728706627,
+   "volume": 1564391,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 16.088328075709775,
-   "premarket_close": 11.04,
-   "premarket_volume": 1403696,
+   "premarket_change": 17.350157728706627,
+   "premarket_close": 11.16,
+   "premarket_volume": 1564391,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.15075068243687043,
+   "volRatio": 0.1680086078809786,
    "stage": "early",
    "bars": [
     [
@@ -955,14 +969,21 @@
      11.3,
      11.42,
      11.1233,
-     11.16
+     11.29
     ],
     [
-     1797859795,
+     1797859800,
+     11.23,
      11.29,
-     11.29,
-     11.29,
-     11.29
+     11.0203,
+     11.1
+    ],
+    [
+     1797860094,
+     11.1,
+     11.1,
+     11.1,
+     11.1
     ]
    ],
    "news": [
@@ -1002,201 +1023,25 @@
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   },
   {
-   "name": "VRXA",
-   "description": "Veraxa Biotech AG",
-   "close": 3.1967,
-   "change": 12.559859154929578,
-   "volume": 221333,
-   "relative_volume_10d_calc": 0.8080169217994763,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 27.36,
-   "Value.Traded": 460423.63999999996,
-   "high": 3,
-   "premarket_change": 12.559859154929578,
-   "premarket_close": 3.1967,
-   "premarket_volume": 221333,
-   "average_volume_10d_calc": 208346.1,
-   "open": 2.91,
-   "VWAP": 2.8567,
-   "premarket_gap": 2.4647887323943762,
-   "symbol": "NASDAQ:VRXA",
-   "volRatio": 1.0623333002153628,
-   "stage": "early",
-   "bars": [
-    [
-     1797854400,
-     3.07,
-     3.35,
-     3.02,
-     3.2
-    ],
-    [
-     1797854700,
-     3.1003,
-     3.1997,
-     3.04,
-     3.15
-    ],
-    [
-     1797855000,
-     3.04,
-     3.2587,
-     3.04,
-     3.2
-    ],
-    [
-     1797855300,
-     3.2048,
-     3.21,
-     3.2,
-     3.2
-    ],
-    [
-     1797855600,
-     3.2,
-     3.2095,
-     3.2,
-     3.2002
-    ],
-    [
-     1797855900,
-     3.21,
-     3.4,
-     3.2,
-     3.36
-    ],
-    [
-     1797856200,
-     3.3983,
-     3.56,
-     3.1387,
-     3.1931
-    ],
-    [
-     1797856500,
-     3.19,
-     3.38,
-     3.18,
-     3.3149
-    ],
-    [
-     1797856800,
-     3.3505,
-     3.359,
-     3.26,
-     3.3
-    ],
-    [
-     1797857100,
-     3.27,
-     3.2841,
-     3.12,
-     3.1906
-    ],
-    [
-     1797857400,
-     3.22,
-     3.24,
-     3.17,
-     3.2097
-    ],
-    [
-     1797857700,
-     3.1894,
-     3.2,
-     3.17,
-     3.1806
-    ],
-    [
-     1797858000,
-     3.1994,
-     3.1994,
-     3.16,
-     3.1794
-    ],
-    [
-     1797858300,
-     3.1705,
-     3.1705,
-     3.17,
-     3.17
-    ],
-    [
-     1797858600,
-     3.19,
-     3.2,
-     3.18,
-     3.1967
-    ],
-    [
-     1797858900,
-     3.1666,
-     3.1666,
-     3.0906,
-     3.1206
-    ],
-    [
-     1797859200,
-     3.13,
-     3.13,
-     3.03,
-     3.0332
-    ],
-    [
-     1797859500,
-     3.0395,
-     3.04,
-     3.0,
-     3.0
-    ],
-    [
-     1797859781,
-     3.03,
-     3.03,
-     3.03,
-     3.03
-    ]
-   ],
-   "news": [
-    {
-     "title": "Veraxa Biotech Enters Up to $1.11 Billion T-Cell Engager Deal With Johnson & Johnson",
-     "publisher": "MT Newswires",
-     "time": 1797857732,
-     "link": "https://finance.yahoo.com/healthcare/articles/veraxa-biotech-enters-1-11-125532488.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    },
-    {
-     "title": "VERAXA Biotech Enters Into First Strategic T-Cell Engager Collaboration",
-     "publisher": "GlobeNewswire",
-     "time": 1797854400,
-     "link": "https://finance.yahoo.com/healthcare/articles/veraxa-biotech-enters-first-strategic-120000469.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    }
-   ],
-   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
-  },
-  {
    "name": "SERV",
    "description": "Serve Robotics Inc.",
-   "close": 2.4,
-   "change": 11.1111111111111,
-   "volume": 389076,
+   "close": 2.4321,
+   "change": 12.597222222222221,
+   "volume": 411256,
    "relative_volume_10d_calc": 1.7069864785760465,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.08,
    "Value.Traded": 22432848.48,
    "high": 2.235,
-   "premarket_change": 11.1111111111111,
-   "premarket_close": 2.4,
-   "premarket_volume": 389076,
+   "premarket_change": 12.597222222222221,
+   "premarket_close": 2.4321,
+   "premarket_volume": 411256,
    "average_volume_10d_calc": 6888384.6,
    "open": 2.105,
    "VWAP": 2.155,
    "premarket_gap": 5.092592592592586,
    "symbol": "NASDAQ:SERV",
-   "volRatio": 0.05648290892468461,
+   "volRatio": 0.059702822052067187,
    "stage": "early",
    "bars": [
     [
@@ -1496,9 +1341,16 @@
     [
      1797859800,
      2.4984,
-     2.4984,
-     2.4984,
-     2.4984
+     2.55,
+     2.495,
+     2.538
+    ],
+    [
+     1797860097,
+     2.53,
+     2.53,
+     2.53,
+     2.53
     ]
    ],
    "news": [],
@@ -1509,7 +1361,7 @@
    "description": "Red Cat Holdings, Inc.",
    "close": 2.78,
    "change": 10.756972111553786,
-   "volume": 463345,
+   "volume": 469119,
    "relative_volume_10d_calc": 2.365816492129191,
    "exchange": "NASDAQ",
    "price_52_week_high": 18.78,
@@ -1517,13 +1369,13 @@
    "high": 2.53,
    "premarket_change": 10.756972111553786,
    "premarket_close": 2.78,
-   "premarket_volume": 463345,
+   "premarket_volume": 469119,
    "average_volume_10d_calc": 6312069.3,
    "open": 2.18,
    "VWAP": 2.4,
    "premarket_gap": 10.756972111553786,
    "symbol": "NASDAQ:RCAT",
-   "volRatio": 0.0734061966018022,
+   "volRatio": 0.07432095208460401,
    "stage": "early",
    "bars": [
     [
@@ -1881,14 +1733,21 @@
      2.77,
      2.7741,
      2.75,
-     2.75
+     2.76
     ],
     [
-     1797859791,
-     2.76,
-     2.76,
-     2.76,
+     1797859800,
+     2.7751,
+     2.78,
+     2.75,
      2.76
+    ],
+    [
+     1797860058,
+     2.7793,
+     2.7793,
+     2.7793,
+     2.7793
     ]
    ],
    "news": [
