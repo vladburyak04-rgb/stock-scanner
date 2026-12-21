@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:35:06+00:00",
+ "at": "2026-12-21T14:40:08+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -26,9 +26,9 @@
    "price_52_week_high": 90.00023968,
    "Value.Traded": 380346905.6,
    "high": 4.59,
-   "premarket_change": -30,
-   "premarket_close": 2.24,
-   "premarket_volume": 4281521,
+   "premarket_change": -30.937500000000007,
+   "premarket_close": 2.21,
+   "premarket_volume": 4307877,
    "average_volume_10d_calc": 15930553.9,
    "open": 3.29,
    "VWAP": 3.473333333333333,
@@ -504,14 +504,21 @@
      2.14,
      2.3304,
      2.14,
-     2.27
+     2.2501
     ],
     [
-     1797863697,
+     1797863700,
      2.2501,
-     2.2501,
-     2.2501,
-     2.2501
+     2.2969,
+     2.08,
+     2.1402
+    ],
+    [
+     1797863999,
+     2.115,
+     2.115,
+     2.115,
+     2.115
     ]
    ],
    "news": [
@@ -561,9 +568,9 @@
    "price_52_week_high": 59.6,
    "Value.Traded": 2998070.7,
    "high": 3.98,
-   "premarket_change": 29.15601023017902,
-   "premarket_close": 5.05,
-   "premarket_volume": 55290,
+   "premarket_change": 27.8772378516624,
+   "premarket_close": 5,
+   "premarket_volume": 59597,
    "average_volume_10d_calc": 339477.3,
    "open": 2.33,
    "VWAP": 3.406666666666667,
@@ -780,14 +787,21 @@
      4.76,
      5.8,
      4.76,
-     5.41
+     5.4295
     ],
     [
-     1797863681,
-     5.4295,
-     5.4295,
-     5.4295,
-     5.4295
+     1797863700,
+     5.2622,
+     5.9,
+     5.06,
+     5.6298
+    ],
+    [
+     1797863989,
+     5.5425,
+     5.5425,
+     5.5425,
+     5.5425
     ]
    ],
    "news": [],
@@ -946,14 +960,21 @@
      3.57,
      3.7642,
      3.4,
-     3.44
+     3.495
     ],
     [
-     1797863688,
+     1797863700,
      3.495,
+     3.7093,
      3.495,
-     3.495,
-     3.495
+     3.6999
+    ],
+    [
+     1797863997,
+     3.7642,
+     3.7642,
+     3.7642,
+     3.7642
     ]
    ],
    "news": [
@@ -1312,14 +1333,21 @@
      3.77,
      4.2,
      3.6101,
-     4.1999
+     4.12
     ],
     [
-     1797863699,
-     4.12,
-     4.12,
-     4.12,
-     4.12
+     1797863700,
+     4.13,
+     4.2,
+     4.01,
+     4.0617
+    ],
+    [
+     1797863997,
+     4.0675,
+     4.0675,
+     4.0675,
+     4.0675
     ]
    ],
    "news": [],
@@ -1467,6 +1495,13 @@
      2.1668
     ],
     [
+     1797862200,
+     2.15,
+     2.15,
+     2.15,
+     2.15
+    ],
+    [
      1797862500,
      2.1332,
      2.1332,
@@ -1483,16 +1518,23 @@
     [
      1797863400,
      2.12,
-     2.2311,
+     2.25,
      2.12,
-     2.2311
+     2.25
     ],
     [
-     1797863626,
-     2.25,
-     2.25,
-     2.25,
-     2.25
+     1797863700,
+     2.2394,
+     2.2394,
+     2.2301,
+     2.2301
+    ],
+    [
+     1797863943,
+     2.2301,
+     2.2301,
+     2.2301,
+     2.2301
     ]
    ],
    "news": [
@@ -1518,9 +1560,9 @@
    "price_52_week_high": 96,
    "Value.Traded": 25949152.32,
    "high": 2.3776,
-   "premarket_change": -17.322115384615387,
-   "premarket_close": 1.7197,
-   "premarket_volume": 45522,
+   "premarket_change": -17.980769230769237,
+   "premarket_close": 1.706,
+   "premarket_volume": 47467,
    "average_volume_10d_calc": 2577733.7,
    "open": 1.92,
    "VWAP": 2.0692,
@@ -1789,7 +1831,14 @@
      1.82
     ],
     [
-     1797863668,
+     1797863700,
+     1.87,
+     1.89,
+     1.8,
+     1.8
+    ],
+    [
+     1797863914,
      1.82,
      1.82,
      1.82,
@@ -1810,9 +1859,9 @@
    "price_52_week_high": 44.54,
    "Value.Traded": 44382481.64,
    "high": 4.15,
-   "premarket_change": -1.0922330097087363,
-   "premarket_close": 4.075,
-   "premarket_volume": 49975,
+   "premarket_change": -0.24271844660193656,
+   "premarket_close": 4.11,
+   "premarket_volume": 75435,
    "average_volume_10d_calc": 3329493.8,
    "open": 2.95,
    "VWAP": 3.736666666666667,
@@ -2029,14 +2078,21 @@
      4.0,
      4.365,
      4.0,
-     4.316
+     4.321
     ],
     [
-     1797863695,
-     4.321,
-     4.321,
-     4.321,
-     4.321
+     1797863700,
+     4.34,
+     4.4,
+     4.27,
+     4.32
+    ],
+    [
+     1797863998,
+     4.29,
+     4.29,
+     4.29,
+     4.29
     ]
    ],
    "news": [
@@ -2155,14 +2211,21 @@
      2.2,
      2.24,
      2.14,
-     2.14
+     2.1698
     ],
     [
-     1797863697,
-     2.1698,
-     2.1698,
-     2.1698,
-     2.1698
+     1797863700,
+     2.1725,
+     2.19,
+     2.1725,
+     2.19
+    ],
+    [
+     1797863981,
+     2.25,
+     2.25,
+     2.25,
+     2.25
     ]
    ],
    "news": [],
@@ -2179,9 +2242,9 @@
    "price_52_week_high": 8.495,
    "Value.Traded": 19725289.11,
    "high": 2.775,
-   "premarket_change": -1.4440433212996402,
-   "premarket_close": 2.73,
-   "premarket_volume": 17444,
+   "premarket_change": -1.8050541516245424,
+   "premarket_close": 2.72,
+   "premarket_volume": 18580,
    "average_volume_10d_calc": 3931394,
    "open": 2.16,
    "VWAP": 2.561666666666667,
@@ -2352,11 +2415,18 @@
      2.615
     ],
     [
-     1797863698,
-     2.615,
-     2.615,
-     2.615,
-     2.615
+     1797863700,
+     2.61,
+     2.61,
+     2.52,
+     2.52
+    ],
+    [
+     1797864000,
+     2.53,
+     2.53,
+     2.53,
+     2.53
     ]
    ],
    "news": [],
@@ -2438,14 +2508,21 @@
      3.82,
      3.99,
      3.81,
-     3.99
+     3.92
     ],
     [
-     1797863649,
-     3.92,
-     3.92,
-     3.92,
-     3.92
+     1797863700,
+     3.91,
+     3.98,
+     3.872,
+     3.98
+    ],
+    [
+     1797863986,
+     4.0467,
+     4.0467,
+     4.0467,
+     4.0467
     ]
    ],
    "news": [],
@@ -2462,9 +2539,9 @@
    "price_52_week_high": 30.98,
    "Value.Traded": 93169273.86,
    "high": 21.3385,
-   "premarket_change": 0.8026440037771563,
-   "premarket_close": 21.35,
-   "premarket_volume": 32886,
+   "premarket_change": 0.7082152974504182,
+   "premarket_close": 21.33,
+   "premarket_volume": 33677,
    "average_volume_10d_calc": 1615556.8,
    "open": 16.06,
    "VWAP": 19.526166666666665,
@@ -2775,11 +2852,18 @@
      20.7
     ],
     [
-     1797863702,
-     20.44,
-     20.44,
-     20.44,
-     20.44
+     1797863700,
+     20.5,
+     21.82,
+     20.41,
+     21.82
+    ],
+    [
+     1797864001,
+     21.7,
+     21.7,
+     21.7,
+     21.7
     ]
    ],
    "news": [
@@ -2805,9 +2889,9 @@
    "price_52_week_high": 12,
    "Value.Traded": 39066437.919999994,
    "high": 2.86,
-   "premarket_change": 4.084507042253525,
-   "premarket_close": 2.956,
-   "premarket_volume": 256667,
+   "premarket_change": 4.2218309859155045,
+   "premarket_close": 2.9599,
+   "premarket_volume": 271385,
    "average_volume_10d_calc": 5358399.7,
    "open": 2.21,
    "VWAP": 2.6366666666666667,
@@ -3111,11 +3195,18 @@
      2.96
     ],
     [
-     1797863703,
+     1797863700,
      2.965,
      2.965,
-     2.965,
-     2.965
+     2.885,
+     2.9299
+    ],
+    [
+     1797864003,
+     2.92,
+     2.92,
+     2.92,
+     2.92
     ]
    ],
    "news": [
@@ -3151,7 +3242,36 @@
    "symbol": "NYSE:SIND",
    "volRatio": 5.928944582021762,
    "stage": "full",
-   "bars": [],
+   "bars": [
+    [
+     1797852000,
+     12.44,
+     12.44,
+     12.44,
+     12.44
+    ],
+    [
+     1797852300,
+     12.65,
+     12.65,
+     12.65,
+     12.65
+    ],
+    [
+     1797863700,
+     12.07,
+     12.07,
+     11.61,
+     11.84
+    ],
+    [
+     1797863949,
+     11.87,
+     11.87,
+     11.87,
+     11.87
+    ]
+   ],
    "news": [],
    "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
   },
@@ -3166,9 +3286,9 @@
    "price_52_week_high": 42,
    "Value.Traded": 34606062.6,
    "high": 4.67,
-   "premarket_change": -1.720430107526883,
-   "premarket_close": 4.57,
-   "premarket_volume": 77224,
+   "premarket_change": -0.4301075268817303,
+   "premarket_close": 4.63,
+   "premarket_volume": 85224,
    "average_volume_10d_calc": 4622599.5,
    "open": 3.72,
    "VWAP": 4.346666666666667,
@@ -3367,11 +3487,18 @@
      4.5698
     ],
     [
-     1797863701,
+     1797863700,
+     4.58,
      4.5895,
-     4.5895,
-     4.5895,
-     4.5895
+     4.35,
+     4.38
+    ],
+    [
+     1797864003,
+     4.39,
+     4.39,
+     4.39,
+     4.39
     ]
    ],
    "news": [],
@@ -3388,9 +3515,9 @@
    "price_52_week_high": 10.05,
    "Value.Traded": 34048244.980000004,
    "high": 2.24,
-   "premarket_change": 2.293577981651368,
-   "premarket_close": 2.23,
-   "premarket_volume": 171697,
+   "premarket_change": 2.5550458715596265,
+   "premarket_close": 2.2357,
+   "premarket_volume": 174434,
    "average_volume_10d_calc": 7847699.8,
    "open": 1.8,
    "VWAP": 2.0533333333333332,
@@ -3694,11 +3821,18 @@
      2.3671
     ],
     [
-     1797863702,
+     1797863700,
      2.365,
-     2.365,
-     2.365,
-     2.365
+     2.389,
+     2.31,
+     2.315
+    ],
+    [
+     1797864004,
+     2.325,
+     2.325,
+     2.325,
+     2.325
     ]
    ],
    "news": [
@@ -3734,7 +3868,43 @@
    "symbol": "AMEX:REED",
    "volRatio": 3.470132848533753,
    "stage": "early",
-   "bars": [],
+   "bars": [
+    [
+     1797854400,
+     5.69,
+     5.69,
+     5.4,
+     5.4
+    ],
+    [
+     1797854700,
+     5.4,
+     5.4,
+     5.3141,
+     5.3141
+    ],
+    [
+     1797857700,
+     5.21,
+     5.21,
+     5.21,
+     5.21
+    ],
+    [
+     1797863700,
+     5.86,
+     5.86,
+     5.86,
+     5.86
+    ],
+    [
+     1797863966,
+     6.12,
+     6.12,
+     6.12,
+     6.12
+    ]
+   ],
    "news": [],
    "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
   },
@@ -3824,18 +3994,32 @@
      23.2
     ],
     [
+     1797862200,
+     23.22,
+     23.22,
+     23.22,
+     23.22
+    ],
+    [
      1797863400,
      24.0,
      24.2799,
      23.6293,
-     24.057
+     23.895
     ],
     [
-     1797863680,
-     23.895,
-     23.895,
-     23.895,
-     23.895
+     1797863700,
+     23.8256,
+     24.05,
+     23.66,
+     23.7
+    ],
+    [
+     1797864004,
+     23.5901,
+     23.5901,
+     23.5901,
+     23.5901
     ]
    ],
    "news": [],
@@ -3852,9 +4036,9 @@
    "price_52_week_high": 28.06,
    "Value.Traded": 487120057.79,
    "high": 13.285,
-   "premarket_change": 0.9084027252081697,
-   "premarket_close": 13.33,
-   "premarket_volume": 733473,
+   "premarket_change": 1.2112036336108885,
+   "premarket_close": 13.37,
+   "premarket_volume": 764883,
    "average_volume_10d_calc": 22241485.2,
    "open": 11.01,
    "VWAP": 12.491666666666667,
@@ -4326,11 +4510,18 @@
      13.515
     ],
     [
-     1797863705,
-     13.46,
-     13.46,
-     13.46,
-     13.46
+     1797863700,
+     13.51,
+     13.51,
+     13.1536,
+     13.24
+    ],
+    [
+     1797864007,
+     13.185,
+     13.185,
+     13.185,
+     13.185
     ]
    ],
    "news": [
@@ -4497,11 +4688,18 @@
      5.925
     ],
     [
-     1797863704,
+     1797863700,
      5.925,
-     5.925,
-     5.925,
-     5.925
+     5.94,
+     5.85,
+     5.9
+    ],
+    [
+     1797864001,
+     5.905,
+     5.905,
+     5.905,
+     5.905
     ]
    ],
    "news": [],
@@ -4518,9 +4716,9 @@
    "price_52_week_high": 86.79,
    "Value.Traded": 439137539.40000004,
    "high": 68.31,
-   "premarket_change": 0.014918759231896936,
-   "premarket_close": 67.7101,
-   "premarket_volume": 82643,
+   "premarket_change": 0.43441654357459414,
+   "premarket_close": 67.9941,
+   "premarket_volume": 84078,
    "average_volume_10d_calc": 3734430.3,
    "open": 58.41,
    "VWAP": 64.80666666666667,
@@ -4852,11 +5050,18 @@
      64.805
     ],
     [
-     1797863706,
-     64.6001,
-     64.6001,
-     64.6001,
-     64.6001
+     1797863700,
+     64.9326,
+     65.78,
+     64.55,
+     64.6625
+    ],
+    [
+     1797864005,
+     64.68,
+     64.68,
+     64.68,
+     64.68
     ]
    ],
    "news": [
@@ -4972,9 +5177,9 @@
    "price_52_week_high": 22.29,
    "Value.Traded": 202883595.1,
    "high": 3.145,
-   "premarket_change": 8.37419354838709,
-   "premarket_close": 3.3596,
-   "premarket_volume": 2664844,
+   "premarket_change": 8.012903225806443,
+   "premarket_close": 3.3484,
+   "premarket_volume": 2738704,
    "average_volume_10d_calc": 33884608.5,
    "open": 2.59,
    "VWAP": 2.9416666666666664,
@@ -4994,9 +5199,9 @@
    "price_52_week_high": 46.75,
    "Value.Traded": 146083644.02,
    "high": 10.85,
-   "premarket_change": 4.34103512014787,
-   "premarket_close": 11.2897,
-   "premarket_volume": 359317,
+   "premarket_change": 3.7892791127541603,
+   "premarket_close": 11.23,
+   "premarket_volume": 374266,
    "average_volume_10d_calc": 8694641,
    "open": 9.165,
    "VWAP": 10.236666666666666,
@@ -5038,9 +5243,9 @@
    "price_52_week_high": 52.88,
    "Value.Traded": 36967894.35,
    "high": 18.55,
-   "premarket_change": 3.943814154511058,
-   "premarket_close": 19.24,
-   "premarket_volume": 14995,
+   "premarket_change": 4.592112371690966,
+   "premarket_close": 19.36,
+   "premarket_volume": 17828,
    "average_volume_10d_calc": 1255273.9,
    "open": 15.62,
    "VWAP": 17.55156666666667,
@@ -5082,9 +5287,9 @@
    "price_52_week_high": 18.8,
    "Value.Traded": 1719541.8,
    "high": 2.77,
-   "premarket_change": -0.3649635036496434,
-   "premarket_close": 2.73,
-   "premarket_volume": 156,
+   "premarket_change": 0.7299270072992544,
+   "premarket_close": 2.76,
+   "premarket_volume": 1156,
    "average_volume_10d_calc": 512443.7,
    "open": 2.33,
    "VWAP": 2.5973666666666664,
@@ -5104,9 +5309,9 @@
    "price_52_week_high": 3.5,
    "Value.Traded": 59264080.36,
    "high": 2.86,
-   "premarket_change": -4.580152671755729,
-   "premarket_close": 2.5,
-   "premarket_volume": 479485,
+   "premarket_change": -3.435114503816805,
+   "premarket_close": 2.53,
+   "premarket_volume": 483325,
    "average_volume_10d_calc": 23997972.2,
    "open": 2.1,
    "VWAP": 2.523333333333333,
@@ -5126,9 +5331,9 @@
    "price_52_week_high": 13.03,
    "Value.Traded": 32001529.639999997,
    "high": 12.03,
-   "premarket_change": -0.7588532883642484,
-   "premarket_close": 11.77,
-   "premarket_volume": 14791,
+   "premarket_change": 0,
+   "premarket_close": 11.86,
+   "premarket_volume": 15671,
    "average_volume_10d_calc": 1596559.2,
    "open": 10.16,
    "VWAP": 11.35,
@@ -5148,9 +5353,9 @@
    "price_52_week_high": 38.5,
    "Value.Traded": 46838636.03999999,
    "high": 8.075,
-   "premarket_change": 5.721393034825882,
-   "premarket_close": 8.5,
-   "premarket_volume": 214027,
+   "premarket_change": 5.41915422885573,
+   "premarket_close": 8.4757,
+   "premarket_volume": 225801,
    "average_volume_10d_calc": 2832254.3,
    "open": 6.84,
    "VWAP": 7.645,
@@ -5170,9 +5375,9 @@
    "price_52_week_high": 24.225,
    "Value.Traded": 75773263.41000001,
    "high": 8.735,
-   "premarket_change": 0.45924225028701654,
-   "premarket_close": 8.75,
-   "premarket_volume": 50157,
+   "premarket_change": 1.3777267508610702,
+   "premarket_close": 8.83,
+   "premarket_volume": 51985,
    "average_volume_10d_calc": 5057170.9,
    "open": 7.51,
    "VWAP": 8.318333333333333,
@@ -5280,9 +5485,9 @@
    "price_52_week_high": 7.7,
    "Value.Traded": 3107775.08,
    "high": 3.05,
-   "premarket_change": 1.0352112676056449,
-   "premarket_close": 2.8694,
-   "premarket_volume": 60756,
+   "premarket_change": 0.7042253521126767,
+   "premarket_close": 2.86,
+   "premarket_volume": 61279,
    "average_volume_10d_calc": 1386903.8,
    "open": 2.52,
    "VWAP": 2.7838999999999996,
@@ -5324,9 +5529,9 @@
    "price_52_week_high": 155.99,
    "Value.Traded": 87732045453.51,
    "high": 155.99,
-   "premarket_change": -2.3924679177145673,
-   "premarket_close": 151.36,
-   "premarket_volume": 5368337,
+   "premarket_change": -2.3054104597923444,
+   "premarket_close": 151.495,
+   "premarket_volume": 5523795,
    "average_volume_10d_calc": 167898385.3,
    "open": 137.655,
    "VWAP": 149.05,
@@ -5368,9 +5573,9 @@
    "price_52_week_high": 9.2,
    "Value.Traded": 43315522.8,
    "high": 2.57,
-   "premarket_change": 2.6086956521739157,
-   "premarket_close": 2.36,
-   "premarket_volume": 223914,
+   "premarket_change": 3.478260869565221,
+   "premarket_close": 2.38,
+   "premarket_volume": 275892,
    "average_volume_10d_calc": 4158189.6,
    "open": 2.34,
    "VWAP": 2.3633333333333333,
@@ -5434,9 +5639,9 @@
    "price_52_week_high": 16.585,
    "Value.Traded": 154736688.95999998,
    "high": 3.795,
-   "premarket_change": 1.32275132275133,
-   "premarket_close": 3.83,
-   "premarket_volume": 769582,
+   "premarket_change": 1.6005291005291065,
+   "premarket_close": 3.8405,
+   "premarket_volume": 793557,
    "average_volume_10d_calc": 23535517.4,
    "open": 3.29,
    "VWAP": 3.621666666666666,
@@ -5456,9 +5661,9 @@
    "price_52_week_high": 5.48,
    "Value.Traded": 381237172.67999995,
    "high": 3.525,
-   "premarket_change": 4.601226993865041,
-   "premarket_close": 3.41,
-   "premarket_volume": 3422187,
+   "premarket_change": 4.585889570552153,
+   "premarket_close": 3.4095,
+   "premarket_volume": 3502790,
    "average_volume_10d_calc": 63437187.6,
    "open": 2.96,
    "VWAP": 3.151666666666667,
@@ -5478,9 +5683,9 @@
    "price_52_week_high": 62.17,
    "Value.Traded": 99516523.28999999,
    "high": 21.35,
-   "premarket_change": 3.9699106723084165,
-   "premarket_close": 22.1144,
-   "premarket_volume": 63610,
+   "premarket_change": 2.726845322049844,
+   "premarket_close": 21.85,
+   "premarket_volume": 64524,
    "average_volume_10d_calc": 2758284.9,
    "open": 18.23,
    "VWAP": 20.26,
@@ -5500,9 +5705,9 @@
    "price_52_week_high": 20.72,
    "Value.Traded": 62538037.52,
    "high": 3.44,
-   "premarket_change": -2.9154518950437343,
-   "premarket_close": 3.33,
-   "premarket_volume": 166480,
+   "premarket_change": -3.498542274052481,
+   "premarket_close": 3.31,
+   "premarket_volume": 167246,
    "average_volume_10d_calc": 13395996.7,
    "open": 2.98,
    "VWAP": 3.266666666666667,
