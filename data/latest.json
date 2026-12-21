@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T10:05:00+00:00",
+ "at": "2026-12-21T10:06:44+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 8.5,
-   "change": 25.925925925925924,
-   "volume": 404098,
+   "close": 8.49,
+   "change": 25.777777777777782,
+   "volume": 405882,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 25.925925925925924,
-   "premarket_close": 8.5,
-   "premarket_volume": 404098,
+   "premarket_change": 25.777777777777782,
+   "premarket_close": 8.49,
+   "premarket_volume": 405882,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 33.33976865831725,
+   "volRatio": 33.48695609128261,
    "stage": "full",
    "bars": [
     [
@@ -124,18 +124,36 @@
     [
      1797847200,
      8.7017,
-     8.7105,
+     9.06,
      8.659,
-     8.6947
+     9.0227
     ],
     [
-     1797847494,
-     9.0227,
-     9.0227,
-     9.0227,
-     9.0227
+     1797847500,
+     8.9967,
+     8.9967,
+     8.87,
+     8.9095
+    ],
+    [
+     1797847602,
+     9.14,
+     9.14,
+     9.14,
+     9.14
     ]
-   ]
+   ],
+   "news": [
+    {
+     "title": "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen in a Deal Worth up to $880 Million",
+     "publisher": "ACCESS Newswire",
+     "time": 1797836400,
+     "link": "https://finance.yahoo.com/technology/ai/articles/champions-oncology-announces-corellia-ais-070000877.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    }
+   ],
+   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   }
  ]
 }
