@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:20:01+00:00",
+ "at": "2026-12-21T12:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 12.51,
-   "change": 85.33333333333333,
-   "volume": 2827131,
+   "close": 11.9379,
+   "change": 76.8577777777778,
+   "volume": 3006432,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 85.33333333333333,
-   "premarket_close": 12.51,
-   "premarket_volume": 2827131,
+   "premarket_change": 76.8577777777778,
+   "premarket_close": 11.9379,
+   "premarket_volume": 3006432,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 233.25008662937478,
+   "volRatio": 248.04316617989207,
    "stage": "full",
    "bars": [
     [
@@ -314,15 +314,22 @@
      1797855300,
      12.12,
      12.3,
-     12.03,
-     12.1101
+     11.95,
+     11.959
     ],
     [
-     1797855598,
-     11.95,
-     11.95,
-     11.95,
-     11.95
+     1797855600,
+     11.96,
+     11.96,
+     11.75,
+     11.77
+    ],
+    [
+     1797855894,
+     11.7594,
+     11.7594,
+     11.7594,
+     11.7594
     ]
    ],
    "news": [
@@ -348,23 +355,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 11.0151,
-   "change": 15.82649842271294,
-   "volume": 598486,
+   "close": 10.76,
+   "change": 13.144058885383808,
+   "volume": 639992,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 15.82649842271294,
-   "premarket_close": 11.0151,
-   "premarket_volume": 598486,
+   "premarket_change": 13.144058885383808,
+   "premarket_close": 10.76,
+   "premarket_volume": 639992,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.06427472396367363,
+   "volRatio": 0.06873228302576738,
    "stage": "early",
    "bars": [
     [
@@ -617,17 +624,32 @@
      10.65,
      10.7,
      10.57,
-     10.638
+     10.6301
     ],
     [
-     1797855595,
-     10.6301,
-     10.6301,
-     10.6301,
-     10.6301
+     1797855600,
+     10.6987,
+     10.7219,
+     10.62,
+     10.63
+    ],
+    [
+     1797855898,
+     10.56,
+     10.56,
+     10.56,
+     10.56
     ]
    ],
    "news": [
+    {
+     "title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
+     "publisher": "Stocktwits",
+     "time": 1797854808,
+     "link": "https://finance.yahoo.com/energy/articles/xe-stock-rockets-x-energy-120648072.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
      "publisher": "InvestorsHub",
@@ -651,335 +673,9 @@
      "link": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
-    },
-    {
-     "title": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
-     "publisher": "PR Newswire",
-     "time": 1797847200,
-     "link": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-partner-100000909.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
     }
    ],
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
-  },
-  {
-   "name": "MLYS",
-   "description": "Mineralys Therapeutics, Inc.",
-   "close": 14.362,
-   "change": 13.623417721518983,
-   "volume": 199351,
-   "relative_volume_10d_calc": 2.686081884676589,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 38.225,
-   "Value.Traded": 56892184.96,
-   "high": 13.32,
-   "premarket_change": 13.623417721518983,
-   "premarket_close": 14.362,
-   "premarket_volume": 199351,
-   "average_volume_10d_calc": 1988871.9,
-   "open": 13.06,
-   "VWAP": 12.86,
-   "premarket_gap": 13.924050632911388,
-   "symbol": "NASDAQ:MLYS",
-   "volRatio": 0.10023320255065196,
-   "stage": "early",
-   "bars": [
-    [
-     1797843600,
-     14.27,
-     14.27,
-     14.26,
-     14.26
-    ],
-    [
-     1797843900,
-     14.29,
-     14.29,
-     14.2703,
-     14.2703
-    ],
-    [
-     1797844200,
-     14.33,
-     14.35,
-     14.33,
-     14.33
-    ],
-    [
-     1797844800,
-     14.33,
-     14.33,
-     14.33,
-     14.33
-    ],
-    [
-     1797845100,
-     14.4206,
-     14.5857,
-     14.4206,
-     14.5857
-    ],
-    [
-     1797845400,
-     14.57,
-     14.64,
-     14.56,
-     14.6091
-    ],
-    [
-     1797845700,
-     14.61,
-     14.62,
-     14.61,
-     14.62
-    ],
-    [
-     1797846300,
-     14.65,
-     14.65,
-     14.61,
-     14.61
-    ],
-    [
-     1797847200,
-     14.75,
-     14.75,
-     14.75,
-     14.75
-    ],
-    [
-     1797847500,
-     14.9771,
-     14.9771,
-     14.9771,
-     14.9771
-    ],
-    [
-     1797847800,
-     14.95,
-     15.0,
-     14.5325,
-     15.0
-    ],
-    [
-     1797848100,
-     15.0,
-     15.08,
-     14.91,
-     15.08
-    ],
-    [
-     1797848400,
-     15.07,
-     15.2,
-     15.07,
-     15.2
-    ],
-    [
-     1797848700,
-     15.2,
-     15.22,
-     15.15,
-     15.22
-    ],
-    [
-     1797849000,
-     15.2,
-     15.2,
-     15.19,
-     15.19
-    ],
-    [
-     1797849300,
-     15.19,
-     15.23,
-     15.17,
-     15.23
-    ],
-    [
-     1797849600,
-     15.21,
-     15.22,
-     15.01,
-     15.01
-    ],
-    [
-     1797849900,
-     15.1,
-     15.1,
-     15.1,
-     15.1
-    ],
-    [
-     1797850200,
-     14.98,
-     15.01,
-     14.98,
-     15.01
-    ],
-    [
-     1797850500,
-     15.13,
-     15.2,
-     15.05,
-     15.05
-    ],
-    [
-     1797850800,
-     15.24,
-     15.2778,
-     15.2,
-     15.2778
-    ],
-    [
-     1797851100,
-     15.2,
-     15.28,
-     15.2,
-     15.28
-    ],
-    [
-     1797851400,
-     15.06,
-     15.1,
-     15.0238,
-     15.1
-    ],
-    [
-     1797851700,
-     15.3,
-     15.3,
-     15.22,
-     15.22
-    ],
-    [
-     1797852000,
-     15.2,
-     15.2,
-     15.2,
-     15.2
-    ],
-    [
-     1797852300,
-     15.2,
-     15.21,
-     15.13,
-     15.2
-    ],
-    [
-     1797852600,
-     15.15,
-     15.2008,
-     15.15,
-     15.2
-    ],
-    [
-     1797852900,
-     15.2,
-     15.2005,
-     15.2,
-     15.2005
-    ],
-    [
-     1797853200,
-     15.18,
-     15.19,
-     15.18,
-     15.19
-    ],
-    [
-     1797853500,
-     15.19,
-     15.2,
-     15.18,
-     15.2
-    ],
-    [
-     1797853800,
-     15.21,
-     15.21,
-     15.19,
-     15.2
-    ],
-    [
-     1797854100,
-     15.2,
-     15.2,
-     15.2,
-     15.2
-    ],
-    [
-     1797854400,
-     15.19,
-     15.4891,
-     14.362,
-     14.4588
-    ],
-    [
-     1797854700,
-     14.5,
-     14.81,
-     13.45,
-     13.71
-    ],
-    [
-     1797855000,
-     13.73,
-     14.07,
-     13.35,
-     14.0
-    ],
-    [
-     1797855300,
-     14.17,
-     14.33,
-     14.0,
-     14.2133
-    ],
-    [
-     1797855588,
-     14.1498,
-     14.1498,
-     14.1498,
-     14.1498
-    ]
-   ],
-   "news": [
-    {
-     "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
-     "publisher": "GlobeNewswire",
-     "time": 1797854400,
-     "link": "https://finance.yahoo.com/news/fda-approves-mineralys-therapeutics-lohypto-120000948.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    },
-    {
-     "title": "FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict",
-     "publisher": "Stocktwits",
-     "time": 1797854160,
-     "link": "https://finance.yahoo.com/healthcare/articles/fda-decision-watch-mineralys-eyes-115600395.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    },
-    {
-     "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
-     "publisher": "Stocktwits",
-     "time": 1797820154,
-     "link": "https://finance.yahoo.com/healthcare/articles/gilead-7-8b-cancer-bet-022914135.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    },
-    {
-     "title": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
-     "publisher": "Stocktwits",
-     "time": 1797634138,
-     "link": "https://finance.yahoo.com/healthcare/articles/mlys-stock-hits-fresh-52-224858979.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    }
-   ],
-   "catalyst": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות"
   }
  ]
 }
