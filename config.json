@@ -1,4 +1,4 @@
 {
-  "criteria": {"minChange": 20, "minRelVol": 0.3, "minPrice": 2, "maxPrice": 0, "minVolume": 500000, "minDollarVol": 1000000, "limit": 50, "minPreVolume": 50000, "notify": true},
+  "criteria": {"minChange": 20, "minChangeEarly": 10, "minRelVol": 0.3, "minPrice": 2, "maxPrice": 0, "minVolume": 500000, "minDollarVol": 1000000, "limit": 50, "minPreVolume": 50000, "notify": true},
   "schedule": {"every": 5, "pre": true, "reg": true, "post": false}
 }

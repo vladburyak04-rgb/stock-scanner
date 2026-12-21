@@ -52,12 +52,16 @@ def session(now):
     return None
 
 
+def early_min(crit):
+    return min(crit.get("minChangeEarly") or 10, crit["minChange"])
+
+
 def screen(crit, sess):
     chg = "premarket_change" if sess == "pre" else "change"
     flt = [
         {"left": "type", "operation": "equal", "right": "stock"},
         {"left": "exchange", "operation": "in_range", "right": ["NYSE", "NASDAQ", "AMEX"]},
-        {"left": chg, "operation": "egreater", "right": crit["minChange"]},
+        {"left": chg, "operation": "egreater", "right": early_min(crit)},
     ]
     price = "premarket_close" if sess == "pre" else "close"
     if crit.get("minPrice"):
@@ -82,6 +86,10 @@ def screen(crit, sess):
         avg = r.get("average_volume_10d_calc") or 0
         r["volRatio"] = (r["volume"] or 0) / avg if avg else None
         if sess != "pre" and crit.get("minRelVol") and (r["volRatio"] or 0) < crit["minRelVol"]:
+            continue
+        r["stage"] = "full" if (r["change"] or 0) >= crit["minChange"] else "early"
+        # an early alert needs stronger volume before the open
+        if sess == "pre" and r["stage"] == "early" and (r["volume"] or 0) < 2 * (crit.get("minPreVolume") or 50000):
             continue
         rows.append(r)
     return rows
@@ -208,26 +216,38 @@ def run_once(cfg, now):
     alerts = load("data/alerts.json", [])
     today = now.strftime("%Y%m%d")
     have = {a["id"] for a in alerts}
+    by_id = {a["id"]: a for a in alerts}
+    link = lambda r: f'https://www.tradingview.com/symbols/{r["symbol"].replace(":", "-")}/'
     for r in rows if sess else []:  # market closed (a manual test run): show results, but no alerts
         aid = f'{r["name"]}_{today}'
         if aid in have:
+            a = by_id[aid]
+            if a.get("stage") == "early" and r["stage"] == "full":  # an early alert has now crossed the main threshold
+                a.update(stage="full", fullAt=stamp, fullPrice=r["close"], tags=tier(r, now))
+                if crit.get("notify", True):
+                    since = (r["close"] / a["alertPrice"] - 1) * 100 if a.get("alertPrice") else 0
+                    lines = [f'🚀 <b>{r["name"]}</b> עברה {crit["minChange"]:.0f}%: +{r["change"]:.1f}% · ${r["close"]:.2f}',
+                             f'מאז ההתראה המוקדמת: {since:+.1f}%', *a["tags"], link(r)]
+                    telegram("\n".join(lines))
             continue
         a = {"id": aid, "symbol": r["name"], "tv": r["symbol"], "name": r.get("description"), "at": stamp,
-             "session": sess, "change": r.get("change"), "alertPrice": r["close"],
+             "stage": r["stage"], "session": sess, "change": r.get("change"), "alertPrice": r["close"],
              "relVol": r.get("volRatio"), "tags": tier(r, now),
              "peakPrice": r["close"], "peakAt": stamp, "lastPrice": r["close"], "lastAt": stamp}
         alerts.append(a)
         have.add(aid)
         if crit.get("notify", True):
             rv = f' · נפח פי {r["volRatio"]:.1f} מהממוצע' if r.get("volRatio") else ""
-            if sess == "pre":
+            if r["stage"] == "early":
+                head = f'⚡ <b>{r["name"]}</b> התראה מוקדמת{" בטרום" if sess == "pre" else ""} +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
+                note = f'עלתה {early_min(crit):.0f}%+ עם נפח. הסף המוקדם עוד לא נבדק במחקר, אז הסיכוי לא ידוע. תקבל הודעה נוספת אם תעבור {crit["minChange"]:.0f}%.'
+            elif sess == "pre":
                 head = f'🌅 <b>{r["name"]}</b> טרום מסחר +{r["change"]:.1f}% · ${r["close"]:.2f}'
                 note = "למעקב, לא המלצת קנייה. בטרום: קנייה בהתראה ומכירה בפתיחה הצליחה רק ב-40%, וב-55% מהמקרים השיא של הטרום היה השיא של כל היום."
             else:
                 head = f'👀 <b>{r["name"]}</b> +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
                 note = "למעקב, לא המלצת קנייה. בממוצע רק 41% נסגרו בירוק."
-            lines = [head, r.get("description") or "", note, *a["tags"],
-                     f'https://www.tradingview.com/symbols/{r["symbol"].replace(":", "-")}/']
+            lines = [head, r.get("description") or "", note, *a["tags"], link(r)]
             telegram("\n".join(l for l in lines if l))
 
     # follow prices after the alert
