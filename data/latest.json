@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:50:01+00:00",
+ "at": "2026-12-21T12:55:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 11.59,
-   "change": 71.70370370370371,
-   "volume": 3382478,
+   "close": 11.64,
+   "change": 72.44444444444446,
+   "volume": 3415267,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 71.70370370370371,
-   "premarket_close": 11.59,
-   "premarket_volume": 3382478,
+   "premarket_change": 72.44444444444446,
+   "premarket_close": 11.64,
+   "premarket_volume": 3415267,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 279.068527960662,
+   "volRatio": 281.77375707473226,
    "stage": "full",
    "bars": [
     [
@@ -355,16 +355,23 @@
     [
      1797857100,
      11.7401,
-     11.94,
+     12.0,
      11.7401,
-     11.84
+     12.0
     ],
     [
-     1797857396,
-     12.0,
-     12.0,
-     12.0,
-     12.0
+     1797857400,
+     11.95,
+     12.08,
+     11.87,
+     12.049
+    ],
+    [
+     1797857698,
+     12.1403,
+     12.1403,
+     12.1403,
+     12.1403
     ]
    ],
    "news": [
@@ -390,23 +397,23 @@
   {
    "name": "VRXA",
    "description": "Veraxa Biotech AG",
-   "close": 3.21,
-   "change": 13.028169014084511,
-   "volume": 138382,
+   "close": 3.35,
+   "change": 17.957746478873247,
+   "volume": 154527,
    "relative_volume_10d_calc": 0.8080169217994763,
    "exchange": "NASDAQ",
    "price_52_week_high": 27.36,
    "Value.Traded": 460423.63999999996,
    "high": 3,
-   "premarket_change": 13.028169014084511,
-   "premarket_close": 3.21,
-   "premarket_volume": 138382,
+   "premarket_change": 17.957746478873247,
+   "premarket_close": 3.35,
+   "premarket_volume": 154527,
    "average_volume_10d_calc": 208346.1,
    "open": 2.91,
    "VWAP": 2.8567,
    "premarket_gap": 2.4647887323943762,
    "symbol": "NASDAQ:VRXA",
-   "volRatio": 0.6641928982591947,
+   "volRatio": 0.7416841495953128,
    "stage": "early",
    "bars": [
     [
@@ -477,14 +484,21 @@
      3.27,
      3.2841,
      3.12,
-     3.1951
+     3.1906
     ],
     [
-     1797857381,
-     3.1906,
-     3.1906,
-     3.1906,
-     3.1906
+     1797857400,
+     3.22,
+     3.24,
+     3.17,
+     3.21
+    ],
+    [
+     1797857669,
+     3.2097,
+     3.2097,
+     3.2097,
+     3.2097
     ]
    ],
    "news": [
@@ -502,23 +516,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.53,
-   "change": 10.725552050473182,
-   "volume": 866457,
+   "close": 10.5619,
+   "change": 11.060988433228179,
+   "volume": 909157,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 10.725552050473182,
-   "premarket_close": 10.53,
-   "premarket_volume": 866457,
+   "premarket_change": 11.060988433228179,
+   "premarket_close": 10.5619,
+   "premarket_volume": 909157,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.09305361278524939,
+   "volRatio": 0.09763940211574144,
    "stage": "early",
    "bars": [
     [
@@ -813,14 +827,21 @@
      10.77,
      10.7799,
      10.71,
-     10.76
+     10.7679
     ],
     [
-     1797857395,
-     10.7679,
-     10.7679,
-     10.7679,
-     10.7679
+     1797857400,
+     10.77,
+     10.98,
+     10.77,
+     10.98
+    ],
+    [
+     1797857698,
+     11.09,
+     11.09,
+     11.09,
+     11.09
     ]
    ],
    "news": [
@@ -862,23 +883,23 @@
   {
    "name": "MLYS",
    "description": "Mineralys Therapeutics, Inc.",
-   "close": 13.98,
-   "change": 10.601265822784809,
-   "volume": 457113,
+   "close": 14,
+   "change": 10.759493670886071,
+   "volume": 495007,
    "relative_volume_10d_calc": 2.686081884676589,
    "exchange": "NASDAQ",
    "price_52_week_high": 38.225,
    "Value.Traded": 56892184.96,
    "high": 13.32,
-   "premarket_change": 10.601265822784809,
-   "premarket_close": 13.98,
-   "premarket_volume": 457113,
+   "premarket_change": 10.759493670886071,
+   "premarket_close": 14,
+   "premarket_volume": 495007,
    "average_volume_10d_calc": 1988871.9,
    "open": 13.06,
    "VWAP": 12.86,
    "premarket_gap": 13.924050632911388,
    "symbol": "NASDAQ:MLYS",
-   "volRatio": 0.22983531518545766,
+   "volRatio": 0.24888832709638062,
    "stage": "early",
    "bars": [
     [
@@ -1176,14 +1197,29 @@
      13.87
     ],
     [
-     1797857369,
+     1797857400,
+     13.8,
      13.87,
-     13.87,
-     13.87,
-     13.87
+     13.7995,
+     13.81
+    ],
+    [
+     1797857687,
+     13.79,
+     13.79,
+     13.79,
+     13.79
     ]
    ],
    "news": [
+    {
+     "title": "Mineralys Therapeutics Wins US FDA Approval for Hypertension Treatment",
+     "publisher": "MT Newswires",
+     "time": 1797857450,
+     "link": "https://finance.yahoo.com/healthcare/articles/mineralys-therapeutics-wins-us-fda-125050404.html",
+     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+     "level": "strong"
+    },
     {
      "title": "FDA Approves Mineralys Therapeutics' Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications",
      "publisher": "GlobeNewswire",
@@ -1205,14 +1241,6 @@
      "publisher": "Stocktwits",
      "time": 1797820154,
      "link": "https://finance.yahoo.com/healthcare/articles/gilead-7-8b-cancer-bet-022914135.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    },
-    {
-     "title": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug’s Soft Launch",
-     "publisher": "Stocktwits",
-     "time": 1797634138,
-     "link": "https://finance.yahoo.com/healthcare/articles/mlys-stock-hits-fresh-52-224858979.html",
      "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
      "level": "strong"
     }
