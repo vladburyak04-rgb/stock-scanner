@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T10:55:00+00:00",
+ "at": "2026-12-21T11:00:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "CSBR",
    "description": "Champions Oncology, Inc.",
-   "close": 12.1031,
-   "change": 79.30518518518518,
-   "volume": 1227425,
+   "close": 10.94,
+   "change": 62.07407407407407,
+   "volume": 1474942,
    "relative_volume_10d_calc": 0.8543872616683438,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.71,
    "Value.Traded": 64759.5,
    "high": 6.77,
-   "premarket_change": 79.30518518518518,
-   "premarket_close": 12.1031,
-   "premarket_volume": 1227425,
+   "premarket_change": 62.07407407407407,
+   "premarket_close": 10.94,
+   "premarket_volume": 1474942,
    "average_volume_10d_calc": 12120.6,
    "open": 6.49,
    "VWAP": 6.390899999999999,
    "premarket_gap": 40.74074074074074,
    "symbol": "NASDAQ:CSBR",
-   "volRatio": 101.26767651766414,
+   "volRatio": 121.68886028744451,
    "stage": "full",
    "bars": [
     [
@@ -196,14 +196,21 @@
      11.2296,
      11.78,
      11.2292,
-     11.68
+     11.7116
     ],
     [
-     1797850495,
-     11.7116,
-     11.7116,
-     11.7116,
-     11.7116
+     1797850500,
+     11.6568,
+     11.7379,
+     11.3,
+     11.44
+    ],
+    [
+     1797850798,
+     11.4457,
+     11.4457,
+     11.4457,
+     11.4457
     ]
    ],
    "news": [
@@ -221,23 +228,23 @@
   {
    "name": "XE",
    "description": "X-Energy, Inc.",
-   "close": 10.5551,
-   "change": 10.98948475289169,
-   "volume": 169490,
+   "close": 10.6019,
+   "change": 11.48159831756047,
+   "volume": 183625,
    "relative_volume_10d_calc": 2.1008360850512067,
    "exchange": "NASDAQ",
    "price_52_week_high": 37.1,
    "Value.Traded": 164609094.03,
    "high": 9.56,
-   "premarket_change": 10.98948475289169,
-   "premarket_close": 10.5551,
-   "premarket_volume": 169490,
+   "premarket_change": 11.48159831756047,
+   "premarket_close": 10.6019,
+   "premarket_volume": 183625,
    "average_volume_10d_calc": 9311374.1,
    "open": 8.52,
    "VWAP": 9.143333333333333,
    "premarket_gap": 3.154574132492121,
    "symbol": "NASDAQ:XE",
-   "volRatio": 0.018202469171547945,
+   "volRatio": 0.01972050505413589,
    "stage": "early",
    "bars": [
     [
@@ -371,14 +378,21 @@
      10.62,
      10.62,
      10.55,
-     10.56
+     10.5906
     ],
     [
-     1797850495,
-     10.5906,
-     10.5906,
-     10.5906,
-     10.5906
+     1797850500,
+     10.5979,
+     10.5979,
+     10.52,
+     10.57
+    ],
+    [
+     1797850798,
+     10.5,
+     10.5,
+     10.5,
+     10.5
     ]
    ],
    "news": [
