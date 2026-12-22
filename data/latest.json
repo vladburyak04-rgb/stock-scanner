@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T14:05:00+00:00",
+ "at": "2026-12-22T14:10:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "VBIO",
    "description": "Valion Bio, Inc.",
-   "close": 2.29,
-   "change": 57.931034482758626,
-   "volume": 24327149,
+   "close": 2.215,
+   "change": 52.758620689655174,
+   "volume": 24499976,
    "relative_volume_10d_calc": 1.925112171928764,
    "exchange": "NASDAQ",
    "price_52_week_high": 251,
    "Value.Traded": 15613488.35,
    "high": 2.1065,
-   "premarket_change": 57.931034482758626,
-   "premarket_close": 2.29,
-   "premarket_volume": 24327149,
+   "premarket_change": 58.558620689655186,
+   "premarket_close": 2.2991,
+   "premarket_volume": 24499976,
    "average_volume_10d_calc": 6652625.9,
    "open": 1.93,
    "VWAP": 1.6422,
    "premarket_gap": 13.103448275862064,
    "symbol": "NASDAQ:VBIO",
-   "volRatio": 3.6567739364391434,
+   "volRatio": 3.6827527007042433,
    "stage": "full",
    "bars": [
     [
@@ -462,14 +462,21 @@
      2.2203,
      2.3,
      2.22,
-     2.2702
+     2.29
     ],
     [
-     1797948299,
+     1797948300,
+     2.2898,
      2.29,
-     2.29,
-     2.29,
-     2.29
+     2.26,
+     2.2678
+    ],
+    [
+     1797948599,
+     2.215,
+     2.215,
+     2.215,
+     2.215
     ]
    ],
    "news": [
@@ -495,23 +502,23 @@
   {
    "name": "SIF",
    "description": "SIFCO Industries, Inc.",
-   "close": 31.84,
-   "change": 46.931241347484985,
-   "volume": 232441,
+   "close": 31.8001,
+   "change": 46.74711582833409,
+   "volume": 236860,
    "relative_volume_10d_calc": 0.6243938197812112,
    "exchange": "AMEX",
    "price_52_week_high": 28.995,
    "Value.Traded": 1679663.37,
    "high": 22.1899,
-   "premarket_change": 46.93124134748499,
-   "premarket_close": 31.84,
-   "premarket_volume": 232441,
+   "premarket_change": 46.70050761421318,
+   "premarket_close": 31.79,
+   "premarket_volume": 236860,
    "average_volume_10d_calc": 125379.5,
    "open": 21.64,
    "VWAP": 21.466633333333334,
    "premarket_gap": 1.2459621596677413,
    "symbol": "AMEX:SIF",
-   "volRatio": 1.8538995609330073,
+   "volRatio": 1.8891445571245697,
    "stage": "full",
    "bars": [
     [
@@ -608,16 +615,16 @@
     [
      1797948000,
      31.7901,
-     31.801,
+     31.84,
      31.7901,
-     31.801
+     31.84
     ],
     [
-     1797948236,
-     31.84,
-     31.84,
-     31.84,
-     31.84
+     1797948310,
+     31.8001,
+     31.8001,
+     31.8001,
+     31.8001
     ]
    ],
    "news": [
@@ -643,23 +650,23 @@
   {
    "name": "WYY",
    "description": "WidePoint Corporation",
-   "close": 11.6153,
-   "change": 32.746285714285705,
-   "volume": 1789532,
+   "close": 11.6897,
+   "change": 33.59657142857142,
+   "volume": 1900611,
    "relative_volume_10d_calc": 1.1925850439530157,
    "exchange": "AMEX",
    "price_52_week_high": 24.3,
    "Value.Traded": 1692652.5,
    "high": 9.19,
-   "premarket_change": 34.285714285714285,
-   "premarket_close": 11.75,
-   "premarket_volume": 1789532,
+   "premarket_change": 30.171428571428578,
+   "premarket_close": 11.39,
+   "premarket_volume": 1900611,
    "average_volume_10d_calc": 172626.1,
    "open": 8.87,
    "VWAP": 8.87,
    "premarket_gap": 29.085714285714285,
    "symbol": "AMEX:WYY",
-   "volRatio": 10.366520474018703,
+   "volRatio": 11.009986323041533,
    "stage": "full",
    "bars": [
     [
@@ -709,7 +716,7 @@
      12.222,
      12.27,
      11.52,
-     11.66
+     11.68
     ],
     [
      1797947400,
@@ -728,16 +735,23 @@
     [
      1797948000,
      11.4081,
-     11.62,
+     11.63,
      11.26,
-     11.5388
+     11.59
     ],
     [
-     1797948297,
-     11.6153,
-     11.6153,
-     11.6153,
-     11.6153
+     1797948300,
+     11.59,
+     11.67,
+     11.55,
+     11.65
+    ],
+    [
+     1797948598,
+     11.6897,
+     11.6897,
+     11.6897,
+     11.6897
     ]
    ],
    "news": [
@@ -755,23 +769,23 @@
   {
    "name": "PEPG",
    "description": "PepGen Inc.",
-   "close": 5.125,
-   "change": 17.009132420091323,
-   "volume": 250717,
+   "close": 5.16,
+   "change": 17.808219178082197,
+   "volume": 251809,
    "relative_volume_10d_calc": 1.101899239426847,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.8,
    "Value.Traded": 12497852.58,
    "high": 4.53,
-   "premarket_change": 15.753424657534257,
-   "premarket_close": 5.07,
-   "premarket_volume": 250717,
+   "premarket_change": 16.210045662100455,
+   "premarket_close": 5.09,
+   "premarket_volume": 251809,
    "average_volume_10d_calc": 2699671.4,
    "open": 4.53,
    "VWAP": 4.364999999999999,
    "premarket_gap": 14.383561643835616,
    "symbol": "NASDAQ:PEPG",
-   "volRatio": 0.09286945070425978,
+   "volRatio": 0.09327394437708234,
    "stage": "early",
    "bars": [
     [
@@ -1143,14 +1157,21 @@
      5.129,
      5.13,
      5.1,
-     5.1
+     5.125
     ],
     [
-     1797948201,
-     5.125,
-     5.125,
-     5.125,
-     5.125
+     1797948300,
+     5.13,
+     5.13,
+     5.09,
+     5.09
+    ],
+    [
+     1797948565,
+     5.16,
+     5.16,
+     5.16,
+     5.16
     ]
    ],
    "news": [
