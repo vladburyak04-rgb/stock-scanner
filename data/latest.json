@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T13:30:00+00:00",
+ "at": "2026-12-22T13:35:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "VBIO",
    "description": "Valion Bio, Inc.",
-   "close": 2.3195,
-   "change": 59.96551724137933,
-   "volume": 22488766,
+   "close": 2.2901,
+   "change": 57.937931034482745,
+   "volume": 22979786,
    "relative_volume_10d_calc": 1.925112171928764,
    "exchange": "NASDAQ",
    "price_52_week_high": 251,
    "Value.Traded": 15613488.35,
    "high": 2.1065,
-   "premarket_change": 66.89655172413794,
-   "premarket_close": 2.42,
-   "premarket_volume": 22488766,
+   "premarket_change": 61.4206896551724,
+   "premarket_close": 2.3406,
+   "premarket_volume": 22979786,
    "average_volume_10d_calc": 6652625.9,
    "open": 1.93,
    "VWAP": 1.6422,
    "premarket_gap": 13.103448275862064,
    "symbol": "NASDAQ:VBIO",
-   "volRatio": 3.380434483772791,
+   "volRatio": 3.4542429328545285,
    "stage": "full",
    "bars": [
     [
@@ -413,14 +413,21 @@
      2.33,
      2.33,
      2.28,
-     2.2907
+     2.3182
     ],
     [
-     1797946199,
-     2.3195,
-     2.3195,
-     2.3195,
-     2.3195
+     1797946200,
+     2.3183,
+     2.34,
+     2.29,
+     2.2901
+    ],
+    [
+     1797946492,
+     2.2901,
+     2.2901,
+     2.2901,
+     2.2901
     ]
    ],
    "news": [
@@ -444,25 +451,95 @@
    "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
   },
   {
+   "name": "WYY",
+   "description": "WidePoint Corporation",
+   "close": 12.2609,
+   "change": 40.12457142857142,
+   "volume": 373277,
+   "relative_volume_10d_calc": 1.1925850439530157,
+   "exchange": "AMEX",
+   "price_52_week_high": 24.3,
+   "Value.Traded": 1692652.5,
+   "high": 9.19,
+   "premarket_change": 50.28571428571429,
+   "premarket_close": 13.15,
+   "premarket_volume": 373277,
+   "average_volume_10d_calc": 172626.1,
+   "open": 8.87,
+   "VWAP": 8.87,
+   "premarket_gap": 29.085714285714285,
+   "symbol": "AMEX:WYY",
+   "volRatio": 2.1623439329278713,
+   "stage": "full",
+   "bars": [
+    [
+     1797945300,
+     11.295,
+     13.88,
+     10.53,
+     13.13
+    ],
+    [
+     1797945600,
+     13.12,
+     13.39,
+     12.24,
+     12.265
+    ],
+    [
+     1797945900,
+     12.269,
+     12.69,
+     11.82,
+     12.5166
+    ],
+    [
+     1797946200,
+     12.53,
+     12.66,
+     12.04,
+     12.14
+    ],
+    [
+     1797946496,
+     12.2609,
+     12.2609,
+     12.2609,
+     12.2609
+    ]
+   ],
+   "news": [
+    {
+     "title": "WidePoint Selected for Award of the $3.1 Billion DHS CWMS 3.0 Contract After Corrective Action Result and Decision",
+     "publisher": "GlobeNewswire",
+     "time": 1797940800,
+     "link": "https://finance.yahoo.com/technology/articles/widepoint-selected-award-3-1-120000141.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    }
+   ],
+   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
+  },
+  {
    "name": "SIF",
    "description": "SIFCO Industries, Inc.",
-   "close": 31.79,
-   "change": 46.70050761421318,
-   "volume": 112226,
+   "close": 31.7935,
+   "change": 46.716658975542224,
+   "volume": 139942,
    "relative_volume_10d_calc": 0.6243938197812112,
    "exchange": "AMEX",
    "price_52_week_high": 28.995,
    "Value.Traded": 1679663.37,
    "high": 22.1899,
-   "premarket_change": 45.82371942778033,
-   "premarket_close": 31.6,
-   "premarket_volume": 112226,
+   "premarket_change": 46.239040147669584,
+   "premarket_close": 31.69,
+   "premarket_volume": 139942,
    "average_volume_10d_calc": 125379.5,
    "open": 21.64,
    "VWAP": 21.466633333333334,
    "premarket_gap": 1.2459621596677413,
    "symbol": "AMEX:SIF",
-   "volRatio": 0.8950905052261334,
+   "volRatio": 1.1161473765647494,
    "stage": "full",
    "bars": [
     [
@@ -510,19 +587,34 @@
     [
      1797945900,
      31.7565,
+     31.79,
      31.7565,
-     31.7565,
-     31.7565
+     31.79
     ],
     [
-     1797946191,
-     31.79,
-     31.79,
-     31.79,
-     31.79
+     1797946200,
+     31.8,
+     31.84,
+     31.7732,
+     31.7967
+    ],
+    [
+     1797946467,
+     31.7935,
+     31.7935,
+     31.7935,
+     31.7935
     ]
    ],
    "news": [
+    {
+     "title": "SIFCO Industries Stock Soars Over 45% on $230 Million Arcline Acquisition Deal",
+     "publisher": "MT Newswires",
+     "time": 1797945700,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sifco-industries-stock-soars-over-132140513.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    },
     {
      "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
      "publisher": "Business Wire",
@@ -537,23 +629,23 @@
   {
    "name": "PEPG",
    "description": "PepGen Inc.",
-   "close": 5.09,
-   "change": 16.21004566210045,
-   "volume": 206666,
+   "close": 5.1004,
+   "change": 16.44748858447489,
+   "volume": 227641,
    "relative_volume_10d_calc": 1.101899239426847,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.8,
    "Value.Traded": 12497852.58,
    "high": 4.53,
-   "premarket_change": 16.93150684931507,
-   "premarket_close": 5.1216,
-   "premarket_volume": 206666,
+   "premarket_change": 17.123287671232877,
+   "premarket_close": 5.13,
+   "premarket_volume": 227641,
    "average_volume_10d_calc": 2699671.4,
    "open": 4.53,
    "VWAP": 4.364999999999999,
    "premarket_gap": 14.383561643835616,
    "symbol": "NASDAQ:PEPG",
-   "volRatio": 0.07655227965892442,
+   "volRatio": 0.08432174374999861,
    "stage": "early",
    "bars": [
     [
@@ -876,14 +968,21 @@
      5.159,
      5.159,
      5.0632,
-     5.1
+     5.09
     ],
     [
-     1797946136,
+     1797946200,
      5.09,
      5.09,
      5.09,
      5.09
+    ],
+    [
+     1797946480,
+     5.1004,
+     5.1004,
+     5.1004,
+     5.1004
     ]
    ],
    "news": [
