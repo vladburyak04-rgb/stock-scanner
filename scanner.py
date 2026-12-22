@@ -247,20 +247,31 @@ def tier_early(r, now, sess):
     return tags
 
 
-def strong(r, now, sess):
-    """Whether a stock that just crossed the main threshold goes to Telegram, not only to the site.
+# Telegram gets two kinds of stocks, half of the daily limit each. Rules and numbers are from the study
+# (57 trading days, Sep 30 to Dec 18 2026). The site's log keeps the kind, to compare them on live alerts.
+KINDS = {
+    "run": "🔥 זינוק גדול: תנודתית מאוד. במחקר 51% עלו עוד 10% ו-47% ירדו 10%",
+    "calm": "🌊 רגועה יותר: במחקר רק 14% ירדו 10%, אבל גם רק 20% עלו עוד 10%",
+}
 
-    Rules from the study (57 trading days, Sep 30 to Dec 18 2026): about 10 stocks a day, 55% of all the
-    stocks that went on to +50%. They are volatile: 51% rose another 10% and 47% fell 10%."""
-    if r["stage"] != "full":
-        return False
-    chg = r.get("change") or 0
-    if sess == "pre":
-        return chg < 50
-    if sess != "reg" or now.hour >= 11:
-        return False
-    gap = (r["open"] / (r["close"] / (1 + chg / 100)) - 1) * 100 if r.get("open") else None
-    return (r.get("volRatio") or 0) < 1 and (gap is None or gap < 40)
+
+def kinds(r, now, sess):
+    """The Telegram kinds a stock fits right now, preferred first. Empty = site only."""
+    chg, m = r.get("change") or 0, now.hour * 60 + now.minute
+    prev = r["close"] / (1 + chg / 100)
+    gap = (r["open"] / prev - 1) * 100 if r.get("open") else 0
+    vol = r.get("volRatio") or 0
+    near_high = prev / r["price_52_week_high"] if r.get("price_52_week_high") else 0
+    full, out = r["stage"] == "full", []
+    # the study's time limits, plus 15 minutes because stocks are found that much later
+    if full and (sess == "pre" and chg < 50 or sess == "reg" and m < 11 * 60 + 15 and vol < 1 and gap < 40):
+        out.append("run")
+    if not full and (sess == "pre" and near_high >= 0.7 and chg < 15 or
+                     sess == "reg" and m < 10 * 60 + 15 and r["close"] >= 5):
+        out.append("calm")
+    if full and sess == "reg" and m >= 9 * 60 + 45 and gap < 40 and chg < 30 and vol < 2 and near_high >= 0.3:
+        out.append("calm")
+    return out
 
 
 def tier(r, now):
@@ -351,19 +362,20 @@ def run_once(cfg, now):
     today = now.strftime("%Y%m%d")
     have = {a["id"] for a in alerts}
     by_id = {a["id"]: a for a in alerts}
-    limit = crit.get("maxTelegram", 10)
-    sent_today = sum(1 for a in alerts if a["id"].endswith("_" + today) and a.get("sent"))
+    limit = int(crit.get("maxTelegram", 10))
+    quota = {"run": (limit + 1) // 2, "calm": limit // 2}
+    for a in alerts:
+        if a["id"].endswith("_" + today) and a.get("sent"):
+            quota[a["sent"]] -= 1
 
     def send(a, r, lines):
-        """Telegram gets the strong stocks up to the daily limit; every alert is saved for the site."""
-        nonlocal sent_today
-        if not crit.get("notify", True) or sent_today >= limit or not strong(r, now, sess):
+        """Telegram gets a stock once, while its kind has room today. Every alert is saved for the site."""
+        kind = next((k for k in kinds(r, now, sess) if quota[k] > 0), None)
+        if not kind or a.get("sent") or not crit.get("notify", True):
             return
-        a["sent"] = True
-        sent_today += 1
-        if sent_today == limit:
-            lines = [*lines, f"זו ההודעה ה-{limit} והאחרונה להיום. שאר ההתראות מופיעות באתר."]
-        telegram("\n".join(l for l in lines if l))
+        a["sent"] = kind
+        quota[kind] -= 1
+        telegram("\n".join(l for l in [lines[0], KINDS[kind], *lines[1:]] if l))
 
     link = lambda r: f'https://www.tradingview.com/symbols/{r["symbol"].replace(":", "-")}/'
     for r in rows if sess else []:  # market closed (a manual test run): show results, but no alerts
@@ -387,7 +399,10 @@ def run_once(cfg, now):
         alerts.append(a)
         have.add(aid)
         rv = f' · נפח פי {r["volRatio"]:.1f} מהממוצע' if r.get("volRatio") else ""
-        if sess == "pre":
+        if r["stage"] == "early":
+            head = f'⚡ <b>{r["name"]}</b>{" טרום מסחר" if sess == "pre" else ""} +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
+            note = "למעקב, לא המלצת קנייה."
+        elif sess == "pre":
             head = f'🌅 <b>{r["name"]}</b> טרום מסחר +{r["change"]:.1f}% · ${r["close"]:.2f}'
             note = "למעקב, לא המלצת קנייה. בטרום: קנייה בהתראה ומכירה בפתיחה הצליחה רק ב-40%, וב-55% מהמקרים השיא של הטרום היה השיא של כל היום."
         else:

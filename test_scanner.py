@@ -58,33 +58,41 @@ class TelegramSelection(unittest.TestCase):
             scanner.run_once({"criteria": {**CRIT, **crit}}, now)
         return sent, saved["data/alerts.json"]
 
-    def row(self, name, change, opening=10.5, vol=0.5):
+    def row(self, name, change, opening=10.5, vol=0.5, high=100):
         return {"name": name, "symbol": "NASDAQ:" + name, "close": 10 * (1 + change / 100), "change": change,
-                "open": opening, "volRatio": vol, "stage": "full" if change >= 20 else "early"}
+                "open": opening, "volRatio": vol, "price_52_week_high": high, "stage": "full" if change >= 20 else "early"}
 
     def test_only_strong_stocks_are_sent_and_all_are_saved(self):
         rows = [self.row("GOOD", 25), self.row("EARLY", 12), self.row("GAP", 45, opening=14.5), self.row("BUSY", 25, vol=3)]
-        sent, alerts = self.scan(rows, at(10, 0))
+        sent, alerts = self.scan(rows, at(10, 30))
         self.assertEqual(len(sent), 1)
         self.assertIn("GOOD", sent[0])
-        self.assertEqual({a["symbol"]: a.get("sent", False) for a in alerts},
-                         {"GOOD": True, "EARLY": False, "GAP": False, "BUSY": False})
+        self.assertEqual({a["symbol"]: a.get("sent") for a in alerts},
+                         {"GOOD": "run", "EARLY": None, "GAP": None, "BUSY": None})
 
     def test_early_stock_is_sent_once_when_it_crosses(self):
-        _, alerts = self.scan([self.row("X", 12)], at(10, 0))
-        sent, alerts = self.scan([self.row("X", 22)], at(10, 5), alerts)
+        _, alerts = self.scan([self.row("X", 12)], at(10, 30))
+        sent, alerts = self.scan([self.row("X", 22)], at(10, 35), alerts)
         self.assertEqual(len(sent), 1)
-        self.assertEqual(self.scan([self.row("X", 24)], at(10, 10), alerts)[0], [])
+        self.assertEqual(self.scan([self.row("X", 24)], at(10, 40), alerts)[0], [])
 
     def test_premarket_and_late_morning(self):
         self.assertEqual(len(self.scan([self.row("A", 30), self.row("B", 70)], at(8, 0))[0]), 1)
-        self.assertEqual(self.scan([self.row("A", 30)], at(11, 5))[0], [])
+        self.assertEqual(self.scan([self.row("A", 30)], at(11, 20))[0], [])
 
-    def test_daily_limit(self):
-        sent, alerts = self.scan([self.row(f"S{i}", 25) for i in range(5)], at(10, 0), maxTelegram=3)
-        self.assertEqual((len(sent), len(alerts)), (3, 5))
-        self.assertIn("האחרונה להיום", sent[-1])
-        self.assertEqual(self.scan([self.row("NEW", 25)], at(10, 5), alerts, maxTelegram=3)[0], [])
+    def test_calm_rules(self):
+        kind = lambda r, now: [a.get("sent") for a in self.scan([r], now)[1]]
+        self.assertEqual(kind(self.row("PRE", 12, high=12), at(8, 0)), ["calm"])
+        self.assertEqual(kind(self.row("PRE", 12, high=50), at(8, 0)), [None])
+        self.assertEqual(kind(self.row("OPEN", 12), at(9, 50)), ["calm"])
+        self.assertEqual(kind(self.row("LATE", 22, high=20), at(14, 0)), ["calm"])
+
+    def test_each_kind_has_its_own_daily_limit(self):
+        rows = [self.row(f"R{i}", 25) for i in range(5)] + [self.row(f"C{i}", 12) for i in range(5)]
+        sent, alerts = self.scan(rows, at(10, 0), maxTelegram=4)
+        self.assertEqual(len(alerts), 10)
+        self.assertEqual(sorted(a["sent"] for a in alerts if a.get("sent")), ["calm", "calm", "run", "run"])
+        self.assertEqual(self.scan([self.row("NEW", 25)], at(10, 5), alerts, maxTelegram=4)[0], [])
 
     def test_notify_off(self):
         self.assertEqual(self.scan([self.row("A", 25)], at(10, 0), notify=False)[0], [])
