@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T09:20:00+00:00",
+ "at": "2026-12-22T09:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,24 +18,24 @@
   {
    "name": "VBIO",
    "description": "Valion Bio, Inc.",
-   "close": 2.0,
-   "change": 19.047619047619047,
-   "volume": 832198,
+   "close": 2.09,
+   "change": 24.404761904761905,
+   "volume": 1782440,
    "relative_volume_10d_calc": 1.9240339945733331,
    "exchange": "NASDAQ",
    "price_52_week_high": 251,
    "Value.Traded": 15604476.6,
    "high": 2.1065,
-   "premarket_change": 42.41379310344828,
-   "premarket_close": 2.065,
-   "premarket_volume": 832198,
+   "premarket_change": 50.11724137931034,
+   "premarket_close": 2.1767,
+   "premarket_volume": 1782440,
    "average_volume_10d_calc": 6651908.6,
    "open": 1.93,
    "VWAP": 1.6421999999999999,
    "premarket_gap": 13.103448275862064,
    "symbol": "NASDAQ:VBIO",
-   "volRatio": 0.12510664984182135,
-   "stage": "early",
+   "volRatio": 0.26795918392504675,
+   "stage": "full",
    "bars": [
     [
      1797930000,
@@ -62,15 +62,22 @@
      1797930900,
      2.15,
      2.2899,
-     1.99,
-     2.04
+     1.97,
+     2.0
     ],
     [
-     1797931198,
-     2.0,
-     2.0,
-     2.0,
-     2.0
+     1797931200,
+     1.9998,
+     2.16,
+     1.99,
+     2.0506
+    ],
+    [
+     1797931499,
+     2.09,
+     2.09,
+     2.09,
+     2.09
     ]
    ],
    "news": [
