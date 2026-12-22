@@ -16,8 +16,8 @@
   ],
   "peakPrice": 18.03,
   "peakAt": "2026-12-21T14:50:00+00:00",
-  "lastPrice": 13.1,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 11.14,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "RCAT_20261221",
@@ -37,8 +37,8 @@
   ],
   "peakPrice": 2.9195,
   "peakAt": "2026-12-21T14:33:00+00:00",
-  "lastPrice": 2.5,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 2.465,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "XE_20261221",
@@ -77,8 +77,8 @@
   ],
   "peakPrice": 11.42,
   "peakAt": "2026-12-21T13:25:00+00:00",
-  "lastPrice": 10.39,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 9.84,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "MLYS_20261221",
@@ -116,8 +116,8 @@
   ],
   "peakPrice": 15.4891,
   "peakAt": "2026-12-21T12:00:00+00:00",
-  "lastPrice": 13.68,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 14.01,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "AZI_20261221",
@@ -147,8 +147,8 @@
   ],
   "peakPrice": 4.65,
   "peakAt": "2026-12-21T12:35:01+00:00",
-  "lastPrice": 2.88,
-  "lastAt": "2026-12-22T07:20:52+00:00",
+  "lastPrice": 2.7037,
+  "lastAt": "2026-12-22T14:55:00+00:00",
   "fullAt": "2026-12-21T12:40:01+00:00",
   "fullPrice": 4.8702
  },
@@ -181,8 +181,8 @@
   ],
   "peakPrice": 3.2399,
   "peakAt": "2026-12-21T12:51:00+00:00",
-  "lastPrice": 2.23,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 2.2599,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "VBIO_20261221",
@@ -209,10 +209,10 @@
     "level": "strong"
    }
   ],
-  "peakPrice": 2.2196,
-  "peakAt": "2026-12-21T13:05:02+00:00",
-  "lastPrice": 1.45,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 2.45,
+  "peakAt": "2026-12-22T11:45:00+00:00",
+  "lastPrice": 2.2298,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "CARS_20261221",
@@ -249,8 +249,8 @@
   ],
   "peakPrice": 17.12,
   "peakAt": "2026-12-21T14:41:00+00:00",
-  "lastPrice": 16.93,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 16.975,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "SERV_20261221",
@@ -272,8 +272,8 @@
   "news": [],
   "peakPrice": 2.55,
   "peakAt": "2026-12-21T13:33:00+00:00",
-  "lastPrice": 2.33,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 2.2001,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "SANA_20261221",
@@ -308,10 +308,10 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 3.065,
-  "peakAt": "2026-12-21T18:35:00+00:00",
-  "lastPrice": 2.98,
-  "lastAt": "2026-12-22T07:20:52+00:00",
+  "peakPrice": 3.1213,
+  "peakAt": "2026-12-22T14:50:00+00:00",
+  "lastPrice": 3.104,
+  "lastAt": "2026-12-22T14:55:00+00:00",
   "fullAt": "2026-12-21T14:55:03+00:00",
   "fullPrice": 2.83
  },
@@ -351,8 +351,8 @@
   ],
   "peakPrice": 35.4595,
   "peakAt": "2026-12-21T15:14:00+00:00",
-  "lastPrice": 32.83,
-  "lastAt": "2026-12-22T07:20:52+00:00",
+  "lastPrice": 31.095,
+  "lastAt": "2026-12-22T14:55:00+00:00",
   "fullAt": "2026-12-21T14:50:03+00:00",
   "fullPrice": 34.651
  },
@@ -374,8 +374,8 @@
   "news": [],
   "peakPrice": 2.0205,
   "peakAt": "2026-12-21T14:25:03+00:00",
-  "lastPrice": 1.56,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 1.51,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "ONDS_20261221",
@@ -412,8 +412,8 @@
   ],
   "peakPrice": 5.4,
   "peakAt": "2026-12-21T14:47:00+00:00",
-  "lastPrice": 5.15,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 4.9293,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "AGLT_20261221",
@@ -451,8 +451,8 @@
   ],
   "peakPrice": 17.29,
   "peakAt": "2026-12-21T22:23:00+00:00",
-  "lastPrice": 16.17,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 16.05,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "BYND_20261221",
@@ -490,8 +490,8 @@
   ],
   "peakPrice": 8.099,
   "peakAt": "2026-12-21T16:00:00+00:00",
-  "lastPrice": 7.52,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 7.798,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "TVGN_20261221",
@@ -514,8 +514,8 @@
   "news": [],
   "peakPrice": 3.5875,
   "peakAt": "2026-12-21T15:10:02+00:00",
-  "lastPrice": 1.68,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 1.4702,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "MOBX_20261221",
@@ -537,8 +537,8 @@
   "news": [],
   "peakPrice": 2.14,
   "peakAt": "2026-12-21T15:56:00+00:00",
-  "lastPrice": 1.64,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 1.4549,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "JAGX_20261221",
@@ -570,8 +570,8 @@
   ],
   "peakPrice": 9.1,
   "peakAt": "2026-12-21T15:45:02+00:00",
-  "lastPrice": 7.07,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 6.8787,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "NTHI_20261221",
@@ -608,8 +608,8 @@
   ],
   "peakPrice": 4.4,
   "peakAt": "2026-12-21T15:55:00+00:00",
-  "lastPrice": 3.09,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 3.12,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "INVZ_20261221",
@@ -628,10 +628,10 @@
    "➖ מעל VWAP"
   ],
   "news": [],
-  "peakPrice": 2.6,
-  "peakAt": "2026-12-22T00:48:06+00:00",
-  "lastPrice": 2.59,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 2.64,
+  "peakAt": "2026-12-22T13:20:00+00:00",
+  "lastPrice": 2.63,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "BUUU_20261221",
@@ -650,10 +650,10 @@
    "➖ מעל VWAP"
   ],
   "news": [],
-  "peakPrice": 3.5497,
-  "peakAt": "2026-12-21T23:14:54+00:00",
-  "lastPrice": 3.43,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 3.64,
+  "peakAt": "2026-12-22T14:45:00+00:00",
+  "lastPrice": 3.42,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "NRXP_20261221",
@@ -682,8 +682,8 @@
   ],
   "peakPrice": 2.66,
   "peakAt": "2026-12-21T20:38:00+00:00",
-  "lastPrice": 2.52,
-  "lastAt": "2026-12-22T07:20:52+00:00",
+  "lastPrice": 2.441,
+  "lastAt": "2026-12-22T14:55:00+00:00",
   "fullAt": "2026-12-21T20:10:06+00:00",
   "fullPrice": 2.61
  },
@@ -722,10 +722,10 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 11.97,
-  "peakAt": "2026-12-21T22:15:00+00:00",
+  "peakPrice": 12,
+  "peakAt": "2026-12-22T11:45:00+00:00",
   "lastPrice": 11.86,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "NAVI_20261221",
@@ -762,8 +762,8 @@
   ],
   "peakPrice": 6.57,
   "peakAt": "2026-12-21T20:35:00+00:00",
-  "lastPrice": 6.45,
-  "lastAt": "2026-12-22T07:20:52+00:00",
+  "lastPrice": 6.415,
+  "lastAt": "2026-12-22T14:55:00+00:00",
   "fullAt": "2026-12-21T20:50:05+00:00",
   "fullPrice": 6.565
  },
@@ -785,10 +785,10 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 3.79,
-  "peakAt": "2026-12-21T19:41:00+00:00",
-  "lastPrice": 3.6,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 3.82,
+  "peakAt": "2026-12-22T14:50:00+00:00",
+  "lastPrice": 3.705,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "SSTK_20261221",
@@ -810,8 +810,8 @@
   "news": [],
   "peakPrice": 3.24,
   "peakAt": "2026-12-21T22:31:00+00:00",
-  "lastPrice": 3.14,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 3.185,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "HAWK_20261221",
@@ -849,8 +849,8 @@
   ],
   "peakPrice": 23.45,
   "peakAt": "2026-12-21T21:03:00+00:00",
-  "lastPrice": 23,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 22.08,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "AGNT_20261221",
@@ -870,10 +870,10 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 2.715,
-  "peakAt": "2026-12-21T20:55:00+00:00",
-  "lastPrice": 2.66,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 2.7352,
+  "peakAt": "2026-12-22T14:10:00+00:00",
+  "lastPrice": 2.62,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "RXST_20261221",
@@ -892,10 +892,10 @@
    "➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך"
   ],
   "news": [],
-  "peakPrice": 7.82,
-  "peakAt": "2026-12-21T20:11:00+00:00",
-  "lastPrice": 7.59,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 8,
+  "peakAt": "2026-12-22T12:30:00+00:00",
+  "lastPrice": 7.7248,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "LYNX_20261221",
@@ -915,10 +915,10 @@
    "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
   ],
   "news": [],
-  "peakPrice": 17.55,
-  "peakAt": "2026-12-21T20:59:00+00:00",
-  "lastPrice": 17.49,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 17.71,
+  "peakAt": "2026-12-22T12:40:00+00:00",
+  "lastPrice": 17.345,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "EBS_20261221",
@@ -937,10 +937,10 @@
    "➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך"
   ],
   "news": [],
-  "peakPrice": 5.645,
-  "peakAt": "2026-12-21T20:58:00+00:00",
-  "lastPrice": 5.61,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 5.7,
+  "peakAt": "2026-12-22T14:50:00+00:00",
+  "lastPrice": 5.63,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "PAYS_20261221",
@@ -960,10 +960,10 @@
    "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
   ],
   "news": [],
-  "peakPrice": 16.77,
-  "peakAt": "2026-12-21T21:05:00+00:00",
-  "lastPrice": 16.55,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 16.9367,
+  "peakAt": "2026-12-22T12:15:00+00:00",
+  "lastPrice": 16.92,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "XTND_20261221",
@@ -983,10 +983,10 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 2.95,
-  "peakAt": "2026-12-21T20:33:00+00:00",
-  "lastPrice": 2.92,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 3.0468,
+  "peakAt": "2026-12-22T14:55:00+00:00",
+  "lastPrice": 3.0468,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "ANGX_20261221",
@@ -1008,8 +1008,8 @@
   "news": [],
   "peakPrice": 5.4597,
   "peakAt": "2026-12-21T21:53:00+00:00",
-  "lastPrice": 5.36,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 5.4237,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "REAX_20261221",
@@ -1029,10 +1029,10 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 9.9,
-  "peakAt": "2026-12-21T20:59:00+00:00",
-  "lastPrice": 9.88,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 9.9225,
+  "peakAt": "2026-12-22T14:55:00+00:00",
+  "lastPrice": 9.9225,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "DGNX_20261221",
@@ -1055,8 +1055,8 @@
   "news": [],
   "peakPrice": 12.67,
   "peakAt": "2026-12-21T20:10:06+00:00",
-  "lastPrice": 9.53,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 7.3999,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "XHLD_20261221",
@@ -1076,10 +1076,10 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 2.1975,
-  "peakAt": "2026-12-22T00:08:00+00:00",
-  "lastPrice": 2.14,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 2.335,
+  "peakAt": "2026-12-22T14:50:00+00:00",
+  "lastPrice": 2.2985,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "LFMD_20261221",
@@ -1100,8 +1100,8 @@
   "news": [],
   "peakPrice": 2.11,
   "peakAt": "2026-12-21T20:39:00+00:00",
-  "lastPrice": 2.03,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 2.0395,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "ALTI_20261221",
@@ -1131,8 +1131,8 @@
   ],
   "peakPrice": 2.67,
   "peakAt": "2026-12-21T23:35:00+00:00",
-  "lastPrice": 2.28,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 2.2296,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "SDGR_20261221",
@@ -1154,8 +1154,8 @@
   "news": [],
   "peakPrice": 27.03,
   "peakAt": "2026-12-21T20:26:00+00:00",
-  "lastPrice": 26.72,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 25.81,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "ASPI_20261221",
@@ -1193,8 +1193,8 @@
   ],
   "peakPrice": 3.295,
   "peakAt": "2026-12-21T20:32:00+00:00",
-  "lastPrice": 3.24,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 3.11,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "SMWB_20261221",
@@ -1214,10 +1214,10 @@
    "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
   ],
   "news": [],
-  "peakPrice": 8.96,
-  "peakAt": "2026-12-21T20:57:00+00:00",
-  "lastPrice": 8.72,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "peakPrice": 8.99,
+  "peakAt": "2026-12-22T14:55:00+00:00",
+  "lastPrice": 8.99,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "RBLX_20261221",
@@ -1239,8 +1239,8 @@
   "news": [],
   "peakPrice": 79.13,
   "peakAt": "2026-12-21T20:40:05+00:00",
-  "lastPrice": 78.08,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 76.885,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "GYRE_20261221",
@@ -1278,8 +1278,8 @@
   ],
   "peakPrice": 3.985,
   "peakAt": "2026-12-21T20:59:00+00:00",
-  "lastPrice": 3.98,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 3.88,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "FTH_20261221",
@@ -1301,8 +1301,8 @@
   "news": [],
   "peakPrice": 7.8,
   "peakAt": "2026-12-21T20:58:00+00:00",
-  "lastPrice": 7.7,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 7.44,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "AMSF_20261221",
@@ -1323,8 +1323,8 @@
   "news": [],
   "peakPrice": 19.646,
   "peakAt": "2026-12-21T21:09:44+00:00",
-  "lastPrice": 19.38,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 18.845,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "PDYN_20261221",
@@ -1345,8 +1345,8 @@
   "news": [],
   "peakPrice": 3.22,
   "peakAt": "2026-12-21T21:10:00+00:00",
-  "lastPrice": 3.2,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 3.15,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "RIVN_20261221",
@@ -1367,8 +1367,8 @@
   "news": [],
   "peakPrice": 13.955,
   "peakAt": "2026-12-21T20:55:00+00:00",
-  "lastPrice": 13.86,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 13.715,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "SSP_20261221",
@@ -1390,8 +1390,8 @@
   "news": [],
   "peakPrice": 4.5,
   "peakAt": "2026-12-22T00:08:29+00:00",
-  "lastPrice": 4.43,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 4.475,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  },
  {
   "id": "NRGV_20261221",
@@ -1412,7 +1412,193 @@
   "news": [],
   "peakPrice": 3.46,
   "peakAt": "2026-12-21T20:59:00+00:00",
-  "lastPrice": 3.44,
-  "lastAt": "2026-12-22T07:20:52+00:00"
+  "lastPrice": 3.36,
+  "lastAt": "2026-12-22T14:55:00+00:00"
+ },
+ {
+  "id": "VBIO_20261222",
+  "symbol": "VBIO",
+  "tv": "NASDAQ:VBIO",
+  "name": "Valion Bio, Inc.",
+  "at": "2026-12-22T09:20:00+00:00",
+  "stage": "full",
+  "session": "pre",
+  "change": 19.047619047619047,
+  "alertPrice": 2.0,
+  "relVol": 0.12510664984182135,
+  "tags": [
+   "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+   "➖ עלייה של 20-30%: כמעט הטלת מטבע, 45% הרוויחו עד הפתיחה",
+   "⚠️ לפני 7:00 בניו יורק: התראות מוקדמות הצליחו פחות",
+   "⚠️ 70%+ מתחת לשיא השנתי"
+  ],
+  "news": [
+   {
+    "title": "Valion Bio Advances Divestiture of Velocity Bioworks CDMO Unit; Schedules January 2027 On-Site Due Diligence with Strategic Acquirer",
+    "publisher": "ACCESS Newswire",
+    "time": 1797857100,
+    "link": "https://finance.yahoo.com/healthcare/articles/valion-bio-advances-divestiture-velocity-124500808.html",
+    "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+    "level": "strong"
+   }
+  ],
+  "peakPrice": 2.45,
+  "peakAt": "2026-12-22T11:45:00+00:00",
+  "lastPrice": 2.2298,
+  "lastAt": "2026-12-22T14:55:00+00:00",
+  "fullAt": "2026-12-22T09:25:00+00:00",
+  "fullPrice": 2.09
+ },
+ {
+  "id": "PEPG_20261222",
+  "symbol": "PEPG",
+  "tv": "NASDAQ:PEPG",
+  "name": "PepGen Inc.",
+  "at": "2026-12-22T12:50:00+00:00",
+  "stage": "early",
+  "session": "pre",
+  "change": 17.35159817351597,
+  "alertPrice": 5.14,
+  "relVol": 0.04034528054043911,
+  "tags": [
+   "📰 ידיעה כללית",
+   "מתוך התראות 10% דומות בטרום: 56% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
+   "⚠️ קפיצה חדה בבת אחת: רק 34% נסגרו בירוק"
+  ],
+  "news": [
+   {
+    "title": "Top Premarket Gainers",
+    "publisher": "MT Newswires",
+    "time": 1797941820,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-121700009.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   },
+   {
+    "title": "Cell Penetrating Peptide-PMO Conjugate Market Forecast to Grow from $18.77 Million (2026) to $34.01 Million by 2032, Profiling Sarepta Therapeutics, PepGen, Avidity Biosciences & Other Key Players",
+    "publisher": "GlobeNewswire",
+    "time": 1797885000,
+    "link": "https://finance.yahoo.com/healthcare/articles/cell-penetrating-peptide-pmo-conjugate-203000434.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   }
+  ],
+  "peakPrice": 5.22,
+  "peakAt": "2026-12-22T14:45:00+00:00",
+  "lastPrice": 5.105,
+  "lastAt": "2026-12-22T14:55:00+00:00"
+ },
+ {
+  "id": "UAMY_20261222",
+  "symbol": "UAMY",
+  "tv": "NYSE:UAMY",
+  "name": "United States Antimony Corporation",
+  "at": "2026-12-22T12:50:00+00:00",
+  "stage": "early",
+  "session": "pre",
+  "change": 14.527522935779814,
+  "alertPrice": 2.4967,
+  "relVol": 0.04052485345410576,
+  "tags": [
+   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
+   "מתוך התראות 10% דומות בטרום: 65% הגיעו ל-20%, רק 37% נסגרו מעל הכניסה",
+   "⚠️ מתחת ל-$5: 54% ירדו 10% מתחת לכניסה",
+   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
+  ],
+  "news": [],
+  "peakPrice": 2.4967,
+  "peakAt": "2026-12-22T12:50:00+00:00",
+  "lastPrice": 2.43,
+  "lastAt": "2026-12-22T14:55:00+00:00"
+ },
+ {
+  "id": "SIF_20261222",
+  "symbol": "SIF",
+  "tv": "AMEX:SIF",
+  "name": "SIFCO Industries, Inc.",
+  "at": "2026-12-22T13:20:00+00:00",
+  "stage": "full",
+  "session": "pre",
+  "change": 46.28518689432393,
+  "alertPrice": 31.7,
+  "relVol": 0.5085600118041625,
+  "tags": [
+   "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+   "➖ קרוב לשיא השנתי: בערך 50/50"
+  ],
+  "news": [
+   {
+    "title": "SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million",
+    "publisher": "Business Wire",
+    "time": 1797944400,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sifco-acquired-arcline-investment-management-130000351.html",
+    "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+    "level": "strong"
+   }
+  ],
+  "peakPrice": 31.84,
+  "peakAt": "2026-12-22T14:05:00+00:00",
+  "lastPrice": 31.77,
+  "lastAt": "2026-12-22T14:55:00+00:00"
+ },
+ {
+  "id": "WYY_20261222",
+  "symbol": "WYY",
+  "tv": "AMEX:WYY",
+  "name": "WidePoint Corporation",
+  "at": "2026-12-22T13:35:00+00:00",
+  "stage": "full",
+  "session": "pre",
+  "change": 40.12457142857142,
+  "alertPrice": 12.2609,
+  "relVol": 2.1623439329278713,
+  "tags": [
+   "🤝 עסקה / חוזה / שיתוף פעולה"
+  ],
+  "news": [
+   {
+    "title": "WidePoint Selected for Award of the $3.1 Billion DHS CWMS 3.0 Contract After Corrective Action Result and Decision",
+    "publisher": "GlobeNewswire",
+    "time": 1797940800,
+    "link": "https://finance.yahoo.com/technology/articles/widepoint-selected-award-3-1-120000141.html",
+    "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+    "level": "medium"
+   }
+  ],
+  "peakPrice": 13.15,
+  "peakAt": "2026-12-22T13:35:00+00:00",
+  "lastPrice": 11.195,
+  "lastAt": "2026-12-22T14:55:00+00:00"
+ },
+ {
+  "id": "PMAX_20261222",
+  "symbol": "PMAX",
+  "tv": "NASDAQ:PMAX",
+  "name": "Powell Max Limited",
+  "at": "2026-12-22T14:15:00+00:00",
+  "stage": "full",
+  "session": "pre",
+  "change": 80.92727272727271,
+  "alertPrice": 1.9902,
+  "relVol": 18.34165462622518,
+  "tags": [
+   "📰 ידיעה כללית",
+   "⚠️ כבר עלתה 50%+ בטרום: רק 24% הרוויחו עד הפתיחה, חציון ‎-15%",
+   "⚠️ 70%+ מתחת לשיא השנתי"
+  ],
+  "news": [
+   {
+    "title": "Remington: From an American Icon to an American Opportunity",
+    "publisher": "GlobeNewswire",
+    "time": 1797946200,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/remington-american-icon-american-opportunity-133000581.html",
+    "cat": "📰 ידיעה כללית",
+    "level": "weak"
+   }
+  ],
+  "peakPrice": 2.54,
+  "peakAt": "2026-12-22T14:55:00+00:00",
+  "lastPrice": 2.54,
+  "lastAt": "2026-12-22T14:55:00+00:00"
  }
 ]

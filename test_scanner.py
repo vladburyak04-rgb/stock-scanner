@@ -31,6 +31,15 @@ class LiveData(unittest.TestCase):
         self.assertTrue(scanner.apply_live(r, live, CRIT, True))
         self.assertEqual((r["close"], r["stage"]), (12.5, "full"))
 
+    def test_premarket_change_is_from_yesterdays_close(self):
+        # CSBR on Dec 22: closed at 6.75 on Friday and 13.10 on Monday
+        meta = {"chartPreviousClose": 6.75, "regularMarketPrice": 13.1, "regularMarketTime": at(16, 0).timestamp()}
+        now = at(4, 30, day=22)
+        self.assertAlmostEqual(scanner.live_quote(candles(now, 12.68), meta, now)["change"], -3.2, 1)
+        meta = {"chartPreviousClose": 13.1, "regularMarketPrice": 14.41, "regularMarketTime": at(9, 40, day=22).timestamp()}
+        now = at(9, 40, day=22)
+        self.assertAlmostEqual(scanner.live_quote(candles(now, 14.41), meta, now)["change"], 10, 1)
+
     def test_candles_from_an_earlier_day_are_not_live(self):
         now = at(9, 47)
         self.assertIsNone(scanner.live_quote(candles(now - timedelta(days=3), 5), {"chartPreviousClose": 4}, now))

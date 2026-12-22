@@ -136,6 +136,10 @@ def bars(ticker, now):
 def live_quote(candles, meta, now):
     """Price, change from the previous close and today's opening price, from Yahoo's candles."""
     prev = meta.get("chartPreviousClose")
+    traded = meta.get("regularMarketTime")
+    if traded and datetime.fromtimestamp(traded, NY).date() < now.date():
+        # until today's open, Yahoo's "previous close" is one day too old and the last close is the market price
+        prev = meta.get("regularMarketPrice")
     if not candles or not prev or datetime.fromtimestamp(candles[-1][0], NY).date() != now.date():
         return None
     start = now.replace(hour=9, minute=30, second=0, microsecond=0).timestamp()
