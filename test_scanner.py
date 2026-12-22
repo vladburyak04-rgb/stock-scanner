@@ -124,3 +124,30 @@ class SessionByDataTime(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ResultsLog(unittest.TestCase):
+    def hist(self, day=21):
+        start = int(at(9, 30, day).timestamp()) // 300 * 300
+        return [(start + i * 300, 10 + i * 0.1) for i in range(78)]  # 9:30 to 15:55
+
+    def test_fills_price_at_alert_30_minutes_and_close(self):
+        a = {"at": at(10, 0).isoformat()}
+        out = scanner.outcome(a, self.hist(), at(17, 0))
+        self.assertEqual(out["refPrice"], 10.6)
+        self.assertEqual(out["p30"], 11.2)
+        self.assertEqual(out["closePrice"], 17.7)
+
+    def test_no_close_before_the_session_ends(self):
+        out = scanner.outcome({"at": at(10, 0).isoformat()}, self.hist(), at(12, 0))
+        self.assertNotIn("closePrice", out)
+
+    def test_alert_near_the_close_has_no_p30(self):
+        out = scanner.outcome({"at": at(15, 40).isoformat()}, self.hist(), at(17, 0))
+        self.assertNotIn("p30", out)
+        self.assertIn("closePrice", out)
+
+    def test_ignores_candles_from_another_day(self):
+        h = self.hist(21) + [(t + 86400, 99) for t, _ in self.hist(21)]
+        out = scanner.outcome({"at": at(10, 0).isoformat()}, h, at(17, 0, 22))
+        self.assertEqual(out["closePrice"], 17.7)
