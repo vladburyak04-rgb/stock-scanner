@@ -20,6 +20,9 @@ SCAN_URL = "https://scanner.tradingview.com/america/scan"
 COLS = ["name", "description", "close", "change", "volume", "relative_volume_10d_calc",
         "exchange", "price_52_week_high", "Value.Traded", "high",
         "premarket_change", "premarket_close", "premarket_volume", "average_volume_10d_calc", "open", "VWAP", "premarket_gap"]
+# TradingView's public data runs about 15 minutes behind (measured on 2026-12-21). For the first
+# minutes of a session its fields still describe the previous one, so the session is picked by data time.
+DATA_DELAY = timedelta(minutes=17)
 TRACK_DAYS = 30  # keep updating price after an alert for this many days
 
 
@@ -98,19 +101,22 @@ def screen(crit, sess):
     return rows
 
 
-def quotes(symbols):
+def quotes(symbols, sess):
+    """Last price of each symbol, from the field that belongs to the session the data describes."""
     if not symbols:
         return {}
     body = {"symbols": {"tickers": symbols}, "columns": ["close", "high", "premarket_close", "postmarket_close"]}
     out = {}
     for item in post(SCAN_URL, body).get("data", []):
         close, high, pre, post_ = item["d"]
-        out[item["s"]] = {"close": close, "high": high, "last": post_ or pre or close}
+        last = {"pre": pre, "post": post_}.get(sess) or close
+        out[item["s"]] = {"close": close, "high": high, "last": last}
     return out
 
 
-def bars(ticker):
-    """Today's 5-minute candles from Yahoo Finance: [[unix, open, high, low, close], ...]."""
+def bars(ticker, now):
+    """Today's 5-minute candles from Yahoo Finance, [[unix, open, high, low, close], ...], and the
+    live quote taken from them (None when the stock has not traded today)."""
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?interval=5m&range=1d&includePrePost=true"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -121,10 +127,33 @@ def bars(ticker):
         for t, o, h, l, c in zip(res["timestamp"], q["open"], q["high"], q["low"], q["close"]):
             if None not in (o, h, l, c):
                 out.append([t, round(o, 4), round(h, 4), round(l, 4), round(c, 4)])
-        return out[-120:]
+        return out[-120:], live_quote(out, res["meta"], now)
     except Exception as e:
         print("bars error", ticker, type(e).__name__)
-        return []
+        return [], None
+
+
+def live_quote(candles, meta, now):
+    """Price, change from the previous close and today's opening price, from Yahoo's candles."""
+    prev = meta.get("chartPreviousClose")
+    if not candles or not prev or datetime.fromtimestamp(candles[-1][0], NY).date() != now.date():
+        return None
+    start = now.replace(hour=9, minute=30, second=0, microsecond=0).timestamp()
+    price = candles[-1][4]
+    return {"price": price, "change": (price / prev - 1) * 100,
+            "open": next((c[1] for c in candles if c[0] >= start), None)}
+
+
+def apply_live(r, live, crit, same_session):
+    """Replace the delayed price with the live one. False = the stock no longer meets the threshold."""
+    if not same_session:  # these fields still belong to the previous session
+        r["open"], r["VWAP"] = None, None
+    if live:
+        r["close"], r["change"] = live["price"], live["change"]
+        r["open"] = live["open"] or r.get("open")
+        r["stage"] = "full" if live["change"] >= crit["minChange"] else "early"
+        return live["change"] >= early_min(crit)
+    return True
 
 
 def tier_pre(r, now):
@@ -284,15 +313,21 @@ def telegram(text):
 
 def run_once(cfg, now):
     crit, sess = cfg["criteria"], session(now)
-    rows = screen(crit, sess or "reg")
+    data_sess = session(now - DATA_DELAY)
+    if sess and not data_sess:  # the data still shows the previous trading day
+        print("waiting for today's data:", now.isoformat(timespec="minutes"))
+        return
+    rows = screen(crit, data_sess or "reg")
     now_ts = time.time()
     def enrich(r):  # every stock on the board gets its candles and news, fetched a few at a time
         y = r["name"].replace(".", "-")
-        r["bars"] = bars(y)
+        r["bars"], live = bars(y, now)
+        r["ok"] = not sess or apply_live(r, live, crit, sess == data_sess)
         r["news"], top = news(y, now_ts)
         r["catalyst"] = news_tag(top)
     with ThreadPoolExecutor(max_workers=6) as pool:
         list(pool.map(enrich, rows))
+    rows = [r for r in rows if r.pop("ok")]
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     save("data/latest.json", {"at": stamp, "source": "scheduled", "session": sess, "criteria": crit, "rows": rows})
 
@@ -339,7 +374,7 @@ def run_once(cfg, now):
     # follow prices after the alert
     cutoff = (datetime.now(timezone.utc) - timedelta(days=TRACK_DAYS)).isoformat()
     live = [a for a in alerts if a["at"] >= cutoff]
-    q = quotes(sorted({a["tv"] for a in live}))
+    q = quotes(sorted({a["tv"] for a in live}), data_sess)
     for a in live:
         p = q.get(a["tv"])
         if not p or not p["last"]:
