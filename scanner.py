@@ -247,6 +247,22 @@ def tier_early(r, now, sess):
     return tags
 
 
+def strong(r, now, sess):
+    """Whether a stock that just crossed the main threshold goes to Telegram, not only to the site.
+
+    Rules from the study (57 trading days, Sep 30 to Dec 18 2026): about 10 stocks a day, 55% of all the
+    stocks that went on to +50%. They are volatile: 51% rose another 10% and 47% fell 10%."""
+    if r["stage"] != "full":
+        return False
+    chg = r.get("change") or 0
+    if sess == "pre":
+        return chg < 50
+    if sess != "reg" or now.hour >= 11:
+        return False
+    gap = (r["open"] / (r["close"] / (1 + chg / 100)) - 1) * 100 if r.get("open") else None
+    return (r.get("volRatio") or 0) < 1 and (gap is None or gap < 40)
+
+
 def tier(r, now):
     """Risk tags from the 5-minute-bar study (1,245 alerts, Oct-Dec 2026)."""
     if now.hour * 60 + now.minute < 9 * 60 + 30:
@@ -335,6 +351,20 @@ def run_once(cfg, now):
     today = now.strftime("%Y%m%d")
     have = {a["id"] for a in alerts}
     by_id = {a["id"]: a for a in alerts}
+    limit = crit.get("maxTelegram", 10)
+    sent_today = sum(1 for a in alerts if a["id"].endswith("_" + today) and a.get("sent"))
+
+    def send(a, r, lines):
+        """Telegram gets the strong stocks up to the daily limit; every alert is saved for the site."""
+        nonlocal sent_today
+        if not crit.get("notify", True) or sent_today >= limit or not strong(r, now, sess):
+            return
+        a["sent"] = True
+        sent_today += 1
+        if sent_today == limit:
+            lines = [*lines, f"זו ההודעה ה-{limit} והאחרונה להיום. שאר ההתראות מופיעות באתר."]
+        telegram("\n".join(l for l in lines if l))
+
     link = lambda r: f'https://www.tradingview.com/symbols/{r["symbol"].replace(":", "-")}/'
     for r in rows if sess else []:  # market closed (a manual test run): show results, but no alerts
         aid = f'{r["name"]}_{today}'
@@ -342,11 +372,11 @@ def run_once(cfg, now):
             a = by_id[aid]
             if a.get("stage") == "early" and r["stage"] == "full":  # an early alert has now crossed the main threshold
                 a.update(stage="full", fullAt=stamp, fullPrice=r["close"], tags=[r.get("catalyst") or news_tag(None)] + tier(r, now))
-                if crit.get("notify", True):
-                    since = (r["close"] / a["alertPrice"] - 1) * 100 if a.get("alertPrice") else 0
-                    lines = [f'🚀 <b>{r["name"]}</b> עברה {crit["minChange"]:.0f}%: +{r["change"]:.1f}% · ${r["close"]:.2f}',
-                             f'מאז ההתראה המוקדמת: {since:+.1f}%', *a["tags"], link(r)]
-                    telegram("\n".join(lines))
+                since = (r["close"] / a["alertPrice"] - 1) * 100 if a.get("alertPrice") else 0
+                heads = [f'📰 {html.escape(n["title"] or "")} ({html.escape(n["publisher"] or "")})' for n in a.get("news") or []]
+                send(a, r, [f'🚀 <b>{r["name"]}</b> עברה {crit["minChange"]:.0f}%: +{r["change"]:.1f}% · ${r["close"]:.2f}',
+                            html.escape(r.get("description") or ""),
+                            f'מאז שהופיעה באתר ב-{early_min(crit):.0f}%: {since:+.1f}%', *a["tags"], *heads, link(r)])
             continue
         a = {"id": aid, "symbol": r["name"], "tv": r["symbol"], "name": r.get("description"), "at": stamp,
              "stage": r["stage"], "session": sess, "change": r.get("change"), "alertPrice": r["close"],
@@ -356,20 +386,15 @@ def run_once(cfg, now):
              "peakPrice": r["close"], "peakAt": stamp, "lastPrice": r["close"], "lastAt": stamp}
         alerts.append(a)
         have.add(aid)
-        if crit.get("notify", True):
-            rv = f' · נפח פי {r["volRatio"]:.1f} מהממוצע' if r.get("volRatio") else ""
-            if r["stage"] == "early":
-                head = f'⚡ <b>{r["name"]}</b> התראה מוקדמת{" בטרום" if sess == "pre" else ""} +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
-                note = f'עלתה {early_min(crit):.0f}%+ עם נפח. תקבל הודעה נוספת אם תעבור {crit["minChange"]:.0f}%.'
-            elif sess == "pre":
-                head = f'🌅 <b>{r["name"]}</b> טרום מסחר +{r["change"]:.1f}% · ${r["close"]:.2f}'
-                note = "למעקב, לא המלצת קנייה. בטרום: קנייה בהתראה ומכירה בפתיחה הצליחה רק ב-40%, וב-55% מהמקרים השיא של הטרום היה השיא של כל היום."
-            else:
-                head = f'👀 <b>{r["name"]}</b> +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
-                note = "למעקב, לא המלצת קנייה. בממוצע רק 41% נסגרו בירוק."
-            heads = [f'📰 {html.escape(n["title"] or "")} ({html.escape(n["publisher"] or "")})' for n in a["news"]]
-            lines = [head, html.escape(r.get("description") or ""), note, *a["tags"], *heads, link(r)]
-            telegram("\n".join(l for l in lines if l))
+        rv = f' · נפח פי {r["volRatio"]:.1f} מהממוצע' if r.get("volRatio") else ""
+        if sess == "pre":
+            head = f'🌅 <b>{r["name"]}</b> טרום מסחר +{r["change"]:.1f}% · ${r["close"]:.2f}'
+            note = "למעקב, לא המלצת קנייה. בטרום: קנייה בהתראה ומכירה בפתיחה הצליחה רק ב-40%, וב-55% מהמקרים השיא של הטרום היה השיא של כל היום."
+        else:
+            head = f'👀 <b>{r["name"]}</b> +{r["change"]:.1f}% · ${r["close"]:.2f}{rv}'
+            note = "למעקב, לא המלצת קנייה. בממוצע רק 41% נסגרו בירוק."
+        heads = [f'📰 {html.escape(n["title"] or "")} ({html.escape(n["publisher"] or "")})' for n in a["news"]]
+        send(a, r, [head, html.escape(r.get("description") or ""), note, *a["tags"], *heads, link(r)])
 
     # follow prices after the alert
     cutoff = (datetime.now(timezone.utc) - timedelta(days=TRACK_DAYS)).isoformat()
