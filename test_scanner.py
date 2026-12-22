@@ -51,6 +51,63 @@ class LiveData(unittest.TestCase):
             self.assertEqual(scanner.quotes(["X"], "pre")["X"]["last"], 12.2)
 
 
+class TelegramSelection(unittest.TestCase):
+    def scan(self, rows, now, alerts=(), **crit):
+        """Runs one scan over the given rows; returns the messages sent and the saved alerts."""
+        saved, sent = {}, []
+        files = {"data/alerts.json": list(alerts)}
+        by_name = {r["name"]: r for r in rows}
+
+        def bars(ticker, _):
+            r = by_name[ticker]
+            return [], {"price": r["close"], "change": r["change"], "open": r["open"]}
+        with mock.patch.multiple(scanner, screen=lambda *_: [dict(r) for r in rows], bars=bars,
+                                 news=lambda *_: ([], None), quotes=lambda *_: {}, telegram=sent.append,
+                                 load=lambda p, d: files.get(p, d), save=saved.__setitem__):
+            scanner.run_once({"criteria": {**CRIT, **crit}}, now)
+        return sent, saved["data/alerts.json"]
+
+    def row(self, name, change, opening=10.5, vol=0.5, high=100):
+        return {"name": name, "symbol": "NASDAQ:" + name, "close": 10 * (1 + change / 100), "change": change,
+                "open": opening, "volRatio": vol, "price_52_week_high": high, "stage": "full" if change >= 20 else "early"}
+
+    def test_only_strong_stocks_are_sent_and_all_are_saved(self):
+        rows = [self.row("GOOD", 25), self.row("EARLY", 12), self.row("GAP", 45, opening=14.5), self.row("BUSY", 25, vol=3)]
+        sent, alerts = self.scan(rows, at(10, 30))
+        self.assertEqual(len(sent), 1)
+        self.assertIn("GOOD", sent[0])
+        self.assertEqual({a["symbol"]: a.get("sent") for a in alerts},
+                         {"GOOD": "run", "EARLY": None, "GAP": None, "BUSY": None})
+
+    def test_early_stock_is_sent_once_when_it_crosses(self):
+        _, alerts = self.scan([self.row("X", 12)], at(10, 30))
+        sent, alerts = self.scan([self.row("X", 22)], at(10, 35), alerts)
+        self.assertEqual(len(sent), 1)
+        self.assertEqual(self.scan([self.row("X", 24)], at(10, 40), alerts)[0], [])
+
+    def test_premarket_and_late_morning(self):
+        self.assertEqual(len(self.scan([self.row("A", 30), self.row("B", 70)], at(8, 0))[0]), 1)
+        self.assertEqual(self.scan([self.row("A", 30)], at(11, 20))[0], [])
+
+    def test_calm_rules(self):
+        kind = lambda r, now: [a.get("sent") for a in self.scan([r], now)[1]]
+        self.assertEqual(kind(self.row("PRE", 12, high=12), at(8, 0)), ["calm"])
+        self.assertEqual(kind(self.row("PRE", 12, high=50), at(8, 0)), [None])
+        self.assertEqual(kind(self.row("OPEN", 12), at(9, 50)), ["calm"])
+        self.assertEqual(kind(self.row("LATE", 22, high=20), at(14, 0)), ["calm"])
+
+    def test_each_kind_has_its_own_daily_limit(self):
+        rows = [self.row(f"R{i}", 25) for i in range(5)] + [self.row(f"C{i}", 12) for i in range(5)]
+        sent, alerts = self.scan(rows, at(10, 0), maxTelegram=4)
+        self.assertEqual(len(alerts), 10)
+        self.assertEqual(sorted(a["sent"] for a in alerts if a.get("sent")), ["calm", "calm", "run", "run"])
+        sent, alerts = self.scan([self.row("NEW", 25)], at(10, 5), alerts, maxTelegram=4)
+        self.assertEqual((sent, alerts[-1]["fits"], alerts[-1].get("sent")), ([], ["run"], None))
+
+    def test_notify_off(self):
+        self.assertEqual(self.scan([self.row("A", 25)], at(10, 0), notify=False)[0], [])
+
+
 class SessionByDataTime(unittest.TestCase):
     def run_at(self, now):
         with mock.patch.object(scanner, "screen", return_value=[]) as scr, mock.patch.object(scanner, "save"), \

@@ -7,7 +7,7 @@ from pathlib import Path
 ALLOWED = {
     "criteria": {"minChangeEarly": (1, 200), "minChange": (1, 500), "minRelVol": (0, 50), "minPrice": (0, 1000),
                  "maxPrice": (0, 100000), "minVolume": (0, 1e10), "minDollarVol": (0, 1e12),
-                 "minPreVolume": (0, 1e10), "limit": (1, 200), "notify": None},
+                 "minPreVolume": (0, 1e10), "limit": (1, 200), "maxTelegram": (0, 200), "notify": None},
     "schedule": {"every": (1, 60), "pre": None, "reg": None, "post": None},
 }
 
