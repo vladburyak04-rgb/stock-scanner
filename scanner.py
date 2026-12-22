@@ -375,12 +375,30 @@ def main():
             except Exception as e:  # a bad scan must not stop the loop
                 print("scan error:", type(e).__name__, e)
             commit_push()
-        elif now.weekday() >= 5 or now.hour >= 20 or (not sess and now.hour >= 16 and not sch.get("post")):
+        elif now.weekday() >= 5 or now.hour >= 20 or (now.hour >= 16 and not sch.get("post")):
             print("market closed for today:", now.isoformat(timespec="minutes"))
             return
         # sleep to the next multiple of `every` minutes
         nxt = (int(time.time() // 60) // every + 1) * every * 60
         time.sleep(max(5, nxt - time.time()))
+    # Time is up but the trading day is not over: start the next loop now, so there is no gap
+    # waiting for GitHub's cron (it queues behind this run and starts as soon as this one ends).
+    relaunch()
+
+
+def relaunch():
+    repo, token = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not (repo and token):
+        return
+    req = urllib.request.Request(
+        f"https://api.github.com/repos/{repo}/actions/workflows/scan.yml/dispatches",
+        data=json.dumps({"ref": "main"}).encode(), method="POST",
+        headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            print("next loop started:", r.status)
+    except Exception as e:
+        print("relaunch failed:", e)
 
 
 def git(*args):
