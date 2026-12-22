@@ -275,6 +275,48 @@ def tier(r, now):
     return tags
 
 
+def history(ticker):
+    """The last 5 days of 5-minute closes from Yahoo Finance: [(unix, close), ...]."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?interval=5m&range=5d&includePrePost=true"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            res = json.loads(r.read())["chart"]["result"][0]
+        return [(t, c) for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]) if c]
+    except Exception as e:
+        print("history error", ticker, type(e).__name__)
+        return []
+
+
+def outcome(a, hist, now):
+    """What happened after an alert, for the results log: refPrice (the market price when it was sent),
+    p30 (30 minutes later, same day, before the close) and closePrice (that day's 16:00 close)."""
+    at = datetime.fromisoformat(a["at"]).timestamp()
+    day = datetime.fromtimestamp(at, NY).date()
+    close_ts = datetime.combine(day, datetime.min.time(), NY).replace(hour=16).timestamp()
+    same_day = [(t, c) for t, c in hist if datetime.fromtimestamp(t, NY).date() == day]
+    before = [c for t, c in same_day if t <= at]
+    out = {}
+    if before and "refPrice" not in a:
+        out["refPrice"] = round(before[-1], 4)
+    later = [c for t, c in same_day if at < t <= at + 1800]
+    if later and at + 1800 < close_ts and "p30" not in a:
+        out["p30"] = round(later[-1], 4)
+    regular = [c for t, c in same_day if close_ts - 6.5 * 3600 <= t < close_ts]
+    if regular and now.timestamp() >= close_ts + 600 and "closePrice" not in a:
+        out["closePrice"] = round(regular[-1], 4)
+    return out
+
+
+def fill_outcomes(alerts, now):
+    """Fill the results-log fields of recent alerts that still miss them."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=5)).isoformat()
+    todo = [a for a in alerts if a["at"] >= cutoff and not ("refPrice" in a and "p30" in a and "closePrice" in a)
+            and now.timestamp() - datetime.fromisoformat(a["at"]).timestamp() >= 1800]
+    for a in todo:
+        a.update(outcome(a, history(a["symbol"].replace(".", "-")), now))
+
+
 def chat_id(token):
     """TELEGRAM_CHAT_ID if set, else the chat that last messaged the bot (saved in data/telegram.json)."""
     if os.environ.get("TELEGRAM_CHAT_ID"):
@@ -382,6 +424,7 @@ def run_once(cfg, now):
         a["lastPrice"], a["lastAt"] = p["last"], stamp
         if p["last"] > (a.get("peakPrice") or 0):
             a["peakPrice"], a["peakAt"] = p["last"], stamp
+    fill_outcomes(alerts, now)
     save("data/alerts.json", alerts)
     print(f"{stamp} session={sess} hits={len(rows)} alerts={len(alerts)}")
 
@@ -415,6 +458,10 @@ def main():
             commit_push()
         elif now.weekday() >= 5 or now.hour >= 20 or (now.hour >= 16 and not sch.get("post")):
             print("market closed for today:", now.isoformat(timespec="minutes"))
+            alerts = load("data/alerts.json", [])
+            fill_outcomes(alerts, now)  # today's closes, for the results log
+            save("data/alerts.json", alerts)
+            commit_push()
             return
         # sleep to the next multiple of `every` minutes
         nxt = (int(time.time() // 60) // every + 1) * every * 60
