@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:45:01+00:00",
+ "at": "2026-12-22T16:50:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SIF",
    "description": "SIFCO Industries, Inc.",
-   "close": 31.845,
-   "change": 46.95431472081217,
-   "volume": 1070945,
-   "relative_volume_10d_calc": 8.541627618550082,
+   "close": 31.825,
+   "change": 46.86202122750345,
+   "volume": 1103222,
+   "relative_volume_10d_calc": 8.799062047623416,
    "exchange": "AMEX",
    "price_52_week_high": 31.98,
-   "Value.Traded": 34088179.35,
+   "Value.Traded": 35159685.14,
    "high": 31.98,
    "premarket_change": 46.74665436086755,
    "premarket_close": 31.8,
    "premarket_volume": 286664,
-   "average_volume_10d_calc": 227349.3,
+   "average_volume_10d_calc": 230577,
    "open": 31.79,
-   "VWAP": 31.853333333333335,
+   "VWAP": 31.866666666666667,
    "premarket_gap": 1.2459621596677413,
    "symbol": "AMEX:SIF",
-   "volRatio": 4.710570914447505,
+   "volRatio": 4.784614250337198,
    "stage": "full",
    "bars": [
     [
@@ -315,8 +315,8 @@
      1797956700,
      31.8532,
      31.87,
-     31.82,
-     31.83
+     31.81,
+     31.85
     ],
     [
      1797957000,
@@ -337,14 +337,21 @@
      31.845,
      31.845,
      31.83,
+     31.845
+    ],
+    [
+     1797957900,
+     31.845,
+     31.845,
+     31.82,
      31.83
     ],
     [
-     1797957856,
-     31.845,
-     31.845,
-     31.845,
-     31.845
+     1797958187,
+     31.825,
+     31.825,
+     31.825,
+     31.825
     ]
    ],
    "news": [
@@ -378,23 +385,23 @@
   {
    "name": "VBIO",
    "description": "Valion Bio, Inc.",
-   "close": 2.035,
-   "change": 40.34482758620692,
-   "volume": 38528032,
-   "relative_volume_10d_calc": 5.791402158958014,
+   "close": 2.0499,
+   "change": 41.372413793103455,
+   "volume": 38572773,
+   "relative_volume_10d_calc": 5.7981274732433095,
    "exchange": "NASDAQ",
    "price_52_week_high": 198,
-   "Value.Traded": 78208052.1568,
+   "Value.Traded": 78495593.055,
    "high": 2.38,
    "premarket_change": 55.86206896551723,
    "premarket_close": 2.26,
    "premarket_volume": 25405588,
-   "average_volume_10d_calc": 10498478.2,
+   "average_volume_10d_calc": 10502952.3,
    "open": 2.28,
-   "VWAP": 2.0899666666666668,
+   "VWAP": 2.091666666666667,
    "premarket_gap": 13.103448275862064,
    "symbol": "NASDAQ:VBIO",
-   "volRatio": 3.6698682671932397,
+   "volRatio": 3.6725648082777638,
    "stage": "full",
    "bars": [
     [
@@ -1046,14 +1053,21 @@
      2.035,
      2.04,
      2.02,
-     2.0397
+     2.035
     ],
     [
-     1797957890,
-     2.035,
-     2.035,
-     2.035,
-     2.035
+     1797957900,
+     2.0301,
+     2.04,
+     2.0301,
+     2.0301
+    ],
+    [
+     1797958198,
+     2.0499,
+     2.0499,
+     2.0499,
+     2.0499
     ]
    ],
    "news": [
@@ -1087,23 +1101,23 @@
   {
    "name": "JUNS",
    "description": "Jupiter Neurosciences, Inc.",
-   "close": 2.94,
-   "change": 36.74418604651164,
-   "volume": 34832355,
-   "relative_volume_10d_calc": 2.0786953626904805,
+   "close": 2.9001,
+   "change": 34.888372093023264,
+   "volume": 35000670,
+   "relative_volume_10d_calc": 2.088739920687528,
    "exchange": "NASDAQ",
    "price_52_week_high": 90.00023968,
-   "Value.Traded": 93002387.85,
+   "Value.Traded": 95551829.1,
    "high": 3.82,
    "premarket_change": -4.651162790697678,
    "premarket_close": 2.05,
    "premarket_volume": 452269,
-   "average_volume_10d_calc": 20212734.6,
+   "average_volume_10d_calc": 20229566.1,
    "open": 2.09,
-   "VWAP": 2.8470666666666666,
+   "VWAP": 2.8670666666666667,
    "premarket_gap": -13.488372093023248,
    "symbol": "NASDAQ:JUNS",
-   "volRatio": 1.723287605032918,
+   "volRatio": 1.7301740347263304,
    "stage": "full",
    "bars": [
     [
@@ -1657,14 +1671,21 @@
      2.925,
      2.99,
      2.9,
-     2.925
+     2.94
     ],
     [
-     1797957898,
+     1797957900,
      2.94,
-     2.94,
-     2.94,
-     2.94
+     2.96,
+     2.82,
+     2.9099
+    ],
+    [
+     1797958200,
+     2.9001,
+     2.9001,
+     2.9001,
+     2.9001
     ]
    ],
    "news": [
@@ -1690,23 +1711,23 @@
   {
    "name": "WYY",
    "description": "WidePoint Corporation",
-   "close": 10.8143,
-   "change": 23.59199999999999,
-   "volume": 7153161,
-   "relative_volume_10d_calc": 41.43730872678002,
+   "close": 10.63,
+   "change": 21.485714285714288,
+   "volume": 7179813,
+   "relative_volume_10d_calc": 41.591700212192706,
    "exchange": "AMEX",
    "price_52_week_high": 24.3,
-   "Value.Traded": 77333538.8871,
+   "Value.Traded": 77977795.0491,
    "high": 12.26,
    "premarket_change": 37.142857142857146,
    "premarket_close": 12,
    "premarket_volume": 2491397,
-   "average_volume_10d_calc": 881786.6,
+   "average_volume_10d_calc": 884451.8,
    "open": 11.94,
-   "VWAP": 11.109866666666667,
+   "VWAP": 11.126399999999999,
    "premarket_gap": 29.085714285714285,
    "symbol": "AMEX:WYY",
-   "volRatio": 8.11212259292668,
+   "volRatio": 8.117811507648014,
    "stage": "full",
    "bars": [
     [
@@ -1963,7 +1984,7 @@
     ],
     [
      1797957000,
-     10.8101,
+     10.81,
      10.9399,
      10.72,
      10.8607
@@ -1980,14 +2001,21 @@
      10.81,
      10.8488,
      10.72,
-     10.7595
+     10.8143
     ],
     [
-     1797957883,
-     10.8143,
-     10.8143,
-     10.8143,
-     10.8143
+     1797957900,
+     10.75,
+     10.78,
+     10.59,
+     10.6606
+    ],
+    [
+     1797958196,
+     10.63,
+     10.63,
+     10.63,
+     10.63
     ]
    ],
    "news": [
@@ -2021,23 +2049,23 @@
   {
    "name": "UAMY",
    "description": "United States Antimony Corporation",
-   "close": 2.565,
-   "change": 17.660550458715598,
-   "volume": 11033454,
-   "relative_volume_10d_calc": 1.800790614599579,
+   "close": 2.551,
+   "change": 17.018348623853207,
+   "volume": 11595440,
+   "relative_volume_10d_calc": 1.8889937343780743,
    "exchange": "NYSE",
    "price_52_week_high": 12.64,
-   "Value.Traded": 29040050.928000003,
+   "Value.Traded": 29974212.4,
    "high": 2.82,
    "premarket_change": 9.17431192660549,
    "premarket_close": 2.38,
    "premarket_volume": 795299,
-   "average_volume_10d_calc": 6605020.2,
+   "average_volume_10d_calc": 6661218.8,
    "open": 2.35,
-   "VWAP": 2.5973333333333333,
+   "VWAP": 2.5816666666666666,
    "premarket_gap": -0.9174311926605512,
    "symbol": "NYSE:UAMY",
-   "volRatio": 1.6704648382453091,
+   "volRatio": 1.7407384966847208,
    "stage": "early",
    "bars": [
     [
@@ -2506,7 +2534,7 @@
      1797957000,
      2.635,
      2.64,
-     2.5615,
+     2.56,
      2.595
     ],
     [
@@ -2520,15 +2548,22 @@
      1797957600,
      2.59,
      2.59,
-     2.5667,
-     2.5667
+     2.56,
+     2.565
     ],
     [
-     1797957895,
-     2.565,
-     2.565,
-     2.565,
-     2.565
+     1797957900,
+     2.5613,
+     2.57,
+     2.545,
+     2.545
+    ],
+    [
+     1797958198,
+     2.551,
+     2.551,
+     2.551,
+     2.551
     ]
    ],
    "news": [
@@ -2546,24 +2581,24 @@
   {
    "name": "FLO",
    "description": "Flowers Foods, Inc.",
-   "close": 5.47,
-   "change": 19.956140350877206,
-   "volume": 9768660,
-   "relative_volume_10d_calc": 0.9424029462418789,
+   "close": 5.477,
+   "change": 20.10964912280704,
+   "volume": 9960190,
+   "relative_volume_10d_calc": 0.9608802436699507,
    "exchange": "NYSE",
    "price_52_week_high": 12.135,
-   "Value.Traded": 52657961.730000004,
+   "Value.Traded": 53834826.95,
    "high": 5.43,
    "premarket_change": 9.649122807017553,
    "premarket_close": 5,
    "premarket_volume": 312699,
-   "average_volume_10d_calc": 10259983,
+   "average_volume_10d_calc": 10279136,
    "open": 5.0,
-   "VWAP": 5.236833333333333,
+   "VWAP": 5.241666666666667,
    "premarket_gap": 0.8771929824561412,
    "symbol": "NYSE:FLO",
-   "volRatio": 0.9521126886857415,
-   "stage": "early",
+   "volRatio": 0.9689715166722184,
+   "stage": "full",
    "bars": [
     [
      1797940800,
@@ -2906,17 +2941,32 @@
      5.4314,
      5.4886,
      5.43,
-     5.4877
+     5.4714
     ],
     [
      1797957900,
      5.47,
-     5.47,
-     5.47,
+     5.475,
+     5.44,
      5.47
+    ],
+    [
+     1797958199,
+     5.477,
+     5.477,
+     5.477,
+     5.477
     ]
    ],
    "news": [
+    {
+     "title": "Activist investor pushes for overhaul at Flowers Foods",
+     "publisher": "Food Dive",
+     "time": 1797955200,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/activist-investor-pushes-overhaul-flowers-160000530.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "Update: Flowers Foods Shareholder Calls for Board, Strategic Changes; Shares Rise",
      "publisher": "MT Newswires",
@@ -2940,14 +2990,6 @@
      "link": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-shares-climb-activist-142852929.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
-    },
-    {
-     "title": "FLOWERS FOODS HIGHLIGHTS COMMITMENT TO LONG-TERM VALUE CREATION",
-     "publisher": "PR Newswire",
-     "time": 1797949140,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/flowers-foods-highlights-commitment-long-141900742.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
     }
    ],
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
@@ -2955,23 +2997,23 @@
   {
    "name": "BNC",
    "description": "BNB Standard Corporation",
-   "close": 2.7298,
-   "change": 11.420408163265305,
-   "volume": 1069251,
-   "relative_volume_10d_calc": 0.7889536702193714,
+   "close": 2.725,
+   "change": 11.22448979591837,
+   "volume": 1225875,
+   "relative_volume_10d_calc": 0.8967522735015188,
    "exchange": "NASDAQ",
    "price_52_week_high": 6.94,
-   "Value.Traded": 2961825.27,
+   "Value.Traded": 3344637.6959999995,
    "high": 2.8599,
    "premarket_change": 1.2244897959183594,
    "premarket_close": 2.48,
    "premarket_volume": 24063,
-   "average_volume_10d_calc": 1392988.7,
+   "average_volume_10d_calc": 1407598.4,
    "open": 2.46,
-   "VWAP": 2.6949666666666663,
+   "VWAP": 2.688966666666667,
    "premarket_gap": 1.632653061224491,
    "symbol": "NASDAQ:BNC",
-   "volRatio": 0.767594884294467,
+   "volRatio": 0.8708982618906075,
    "stage": "early",
    "bars": [
     [
@@ -3241,11 +3283,18 @@
      2.7298
     ],
     [
-     1797957842,
-     2.7298,
-     2.7298,
-     2.7298,
-     2.7298
+     1797957900,
+     2.7269,
+     2.73,
+     2.7269,
+     2.73
+    ],
+    [
+     1797958184,
+     2.725,
+     2.725,
+     2.725,
+     2.725
     ]
    ],
    "news": [],
@@ -3254,23 +3303,23 @@
   {
    "name": "PEPG",
    "description": "PepGen Inc.",
-   "close": 4.91,
-   "change": 12.100456621004563,
-   "volume": 2287203,
-   "relative_volume_10d_calc": 0.8472153314658962,
+   "close": 4.955,
+   "change": 13.12785388127855,
+   "volume": 2301427,
+   "relative_volume_10d_calc": 0.8524841208452258,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.8,
-   "Value.Traded": 11264474.775,
+   "Value.Traded": 11311513.705,
    "high": 5.35,
    "premarket_change": 19.40639269406394,
    "premarket_close": 5.23,
    "premarket_volume": 296932,
-   "average_volume_10d_calc": 2762735.9,
+   "average_volume_10d_calc": 2764158.3,
    "open": 5.25,
-   "VWAP": 5.0249999999999995,
+   "VWAP": 5.021666666666666,
    "premarket_gap": 14.383561643835616,
    "symbol": "NASDAQ:PEPG",
-   "volRatio": 0.8278760919565276,
+   "volRatio": 0.832595947923822,
    "stage": "early",
    "bars": [
     [
@@ -3864,16 +3913,23 @@
     [
      1797957600,
      4.8755,
-     4.88,
+     4.91,
      4.86,
-     4.88
+     4.91
     ],
     [
-     1797957877,
-     4.91,
-     4.91,
-     4.91,
-     4.91
+     1797957900,
+     4.92,
+     4.98,
+     4.895,
+     4.945
+    ],
+    [
+     1797958179,
+     4.955,
+     4.955,
+     4.955,
+     4.955
     ]
    ],
    "news": [
@@ -3899,23 +3955,23 @@
   {
    "name": "MP",
    "description": "MP Materials Corp.",
-   "close": 39.89,
-   "change": 11.331286631314551,
-   "volume": 16332763,
-   "relative_volume_10d_calc": 2.2238235672594664,
+   "close": 39.67,
+   "change": 10.717276025676824,
+   "volume": 16560079,
+   "relative_volume_10d_calc": 2.2547742813557377,
    "exchange": "NYSE",
    "price_52_week_high": 76.8,
-   "Value.Traded": 655946627.9482,
+   "Value.Traded": 663231163.9499999,
    "high": 41.69,
    "premarket_change": 7.340217694669279,
    "premarket_close": 38.46,
    "premarket_volume": 788149,
-   "average_volume_10d_calc": 8494070.7,
+   "average_volume_10d_calc": 8516802.3,
    "open": 38.34,
-   "VWAP": 39.8038,
+   "VWAP": 39.766666666666666,
    "premarket_gap": 0.5302818866871473,
    "symbol": "NYSE:MP",
-   "volRatio": 1.9228428367096122,
+   "volRatio": 1.9444010106938843,
    "stage": "early",
    "bars": [
     [
@@ -4539,14 +4595,21 @@
      39.985,
      40.0,
      39.82,
-     39.8999
+     39.89
     ],
     [
-     1797957899,
-     39.89,
-     39.89,
-     39.89,
-     39.89
+     1797957900,
+     39.8983,
+     39.9199,
+     39.64,
+     39.68
+    ],
+    [
+     1797958200,
+     39.67,
+     39.67,
+     39.67,
+     39.67
     ]
    ],
    "news": [
@@ -4579,391 +4642,6 @@
      "publisher": "Trefis",
      "time": 1797937221,
      "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-jumps-china-mineral-110021552.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    }
-   ],
-   "catalyst": "📰 ידיעה כללית"
-  },
-  {
-   "name": "NB",
-   "description": "NioCorp Developments Ltd.",
-   "close": 2.395,
-   "change": 10.36866359447004,
-   "volume": 2832911,
-   "relative_volume_10d_calc": 1.3997974899305792,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 8.18,
-   "Value.Traded": 6798986.399999999,
-   "high": 2.6,
-   "premarket_change": 2.7649769585253483,
-   "premarket_close": 2.23,
-   "premarket_volume": 70847,
-   "average_volume_10d_calc": 2073584.6,
-   "open": 2.25,
-   "VWAP": 2.4066666666666667,
-   "premarket_gap": -1.382488479262664,
-   "symbol": "NASDAQ:NB",
-   "volRatio": 1.3661902195839994,
-   "stage": "early",
-   "bars": [
-    [
-     1797938100,
-     2.15,
-     2.15,
-     2.15,
-     2.15
-    ],
-    [
-     1797939600,
-     2.13,
-     2.13,
-     2.13,
-     2.13
-    ],
-    [
-     1797940500,
-     2.17,
-     2.17,
-     2.17,
-     2.17
-    ],
-    [
-     1797940800,
-     2.15,
-     2.15,
-     2.15,
-     2.15
-    ],
-    [
-     1797941400,
-     2.16,
-     2.16,
-     2.13,
-     2.14
-    ],
-    [
-     1797942300,
-     2.17,
-     2.17,
-     2.15,
-     2.15
-    ],
-    [
-     1797942600,
-     2.15,
-     2.1651,
-     2.15,
-     2.1651
-    ],
-    [
-     1797942900,
-     2.17,
-     2.17,
-     2.17,
-     2.17
-    ],
-    [
-     1797943200,
-     2.14,
-     2.14,
-     2.14,
-     2.14
-    ],
-    [
-     1797943500,
-     2.15,
-     2.15,
-     2.15,
-     2.15
-    ],
-    [
-     1797944400,
-     2.1679,
-     2.1679,
-     2.1679,
-     2.1679
-    ],
-    [
-     1797944700,
-     2.1678,
-     2.1678,
-     2.1678,
-     2.1678
-    ],
-    [
-     1797946200,
-     2.1695,
-     2.1695,
-     2.1679,
-     2.1679
-    ],
-    [
-     1797946500,
-     2.1699,
-     2.1699,
-     2.1698,
-     2.1698
-    ],
-    [
-     1797946800,
-     2.1699,
-     2.1699,
-     2.1691,
-     2.1691
-    ],
-    [
-     1797947100,
-     2.1699,
-     2.1699,
-     2.1678,
-     2.1678
-    ],
-    [
-     1797947400,
-     2.17,
-     2.17,
-     2.1533,
-     2.1533
-    ],
-    [
-     1797947700,
-     2.16,
-     2.17,
-     2.16,
-     2.17
-    ],
-    [
-     1797948600,
-     2.22,
-     2.22,
-     2.22,
-     2.22
-    ],
-    [
-     1797948900,
-     2.24,
-     2.24,
-     2.23,
-     2.23
-    ],
-    [
-     1797949200,
-     2.23,
-     2.24,
-     2.23,
-     2.24
-    ],
-    [
-     1797949500,
-     2.23,
-     2.23,
-     2.23,
-     2.23
-    ],
-    [
-     1797949800,
-     2.25,
-     2.29,
-     2.22,
-     2.255
-    ],
-    [
-     1797950100,
-     2.27,
-     2.32,
-     2.25,
-     2.305
-    ],
-    [
-     1797950400,
-     2.3,
-     2.306,
-     2.27,
-     2.305
-    ],
-    [
-     1797950700,
-     2.31,
-     2.33,
-     2.2982,
-     2.306
-    ],
-    [
-     1797951000,
-     2.305,
-     2.35,
-     2.305,
-     2.325
-    ],
-    [
-     1797951300,
-     2.33,
-     2.36,
-     2.3212,
-     2.36
-    ],
-    [
-     1797951600,
-     2.36,
-     2.38,
-     2.345,
-     2.345
-    ],
-    [
-     1797951900,
-     2.345,
-     2.45,
-     2.345,
-     2.4401
-    ],
-    [
-     1797952200,
-     2.4488,
-     2.4699,
-     2.42,
-     2.455
-    ],
-    [
-     1797952500,
-     2.46,
-     2.575,
-     2.46,
-     2.565
-    ],
-    [
-     1797952800,
-     2.565,
-     2.6,
-     2.55,
-     2.575
-    ],
-    [
-     1797953100,
-     2.575,
-     2.5998,
-     2.5609,
-     2.58
-    ],
-    [
-     1797953400,
-     2.58,
-     2.59,
-     2.53,
-     2.5301
-    ],
-    [
-     1797953700,
-     2.5377,
-     2.54,
-     2.47,
-     2.475
-    ],
-    [
-     1797954000,
-     2.48,
-     2.4985,
-     2.47,
-     2.475
-    ],
-    [
-     1797954300,
-     2.485,
-     2.485,
-     2.4508,
-     2.455
-    ],
-    [
-     1797954600,
-     2.452,
-     2.47,
-     2.445,
-     2.46
-    ],
-    [
-     1797954900,
-     2.45,
-     2.455,
-     2.445,
-     2.455
-    ],
-    [
-     1797955200,
-     2.455,
-     2.47,
-     2.455,
-     2.4685
-    ],
-    [
-     1797955500,
-     2.47,
-     2.48,
-     2.4609,
-     2.4612
-    ],
-    [
-     1797955800,
-     2.451,
-     2.46,
-     2.41,
-     2.415
-    ],
-    [
-     1797956100,
-     2.41,
-     2.4101,
-     2.392,
-     2.4
-    ],
-    [
-     1797956400,
-     2.395,
-     2.41,
-     2.395,
-     2.405
-    ],
-    [
-     1797956700,
-     2.41,
-     2.415,
-     2.4,
-     2.401
-    ],
-    [
-     1797957000,
-     2.4,
-     2.405,
-     2.3901,
-     2.3974
-    ],
-    [
-     1797957300,
-     2.395,
-     2.415,
-     2.395,
-     2.415
-    ],
-    [
-     1797957600,
-     2.415,
-     2.415,
-     2.3907,
-     2.395
-    ],
-    [
-     1797957895,
-     2.395,
-     2.395,
-     2.395,
-     2.395
-    ]
-   ],
-   "news": [
-    {
-     "title": "NioCorp Developments (NB) Stock Sees Fair Value Cut As Analysts Turn More Cautious",
-     "publisher": "Simply Wall St.",
-     "time": 1797739903,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/niocorp-developments-nb-stock-sees-041143565.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
     }
