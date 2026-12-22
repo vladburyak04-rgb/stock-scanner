@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T17:20:00+00:00",
+ "at": "2026-12-22T17:25:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SIF",
    "description": "SIFCO Industries, Inc.",
-   "close": 31.83,
-   "change": 46.88509460083061,
-   "volume": 1161363,
-   "relative_volume_10d_calc": 9.262782193261259,
+   "close": 31.84,
+   "change": 46.931241347484985,
+   "volume": 1166878,
+   "relative_volume_10d_calc": 9.306768650377455,
    "exchange": "AMEX",
    "price_52_week_high": 31.98,
-   "Value.Traded": 36948763.845,
+   "Value.Traded": 37124223.57,
    "high": 31.98,
    "premarket_change": 46.74665436086755,
    "premarket_close": 31.8,
    "premarket_volume": 286664,
-   "average_volume_10d_calc": 236391.1,
+   "average_volume_10d_calc": 236942.6,
    "open": 31.79,
-   "VWAP": 31.848333333333333,
+   "VWAP": 31.84833333333333,
    "premarket_gap": 1.2459621596677413,
    "symbol": "AMEX:SIF",
-   "volRatio": 4.912888006358953,
+   "volRatio": 4.924728605155848,
    "stage": "full",
    "bars": [
     [
@@ -384,16 +384,23 @@
     [
      1797959700,
      31.82,
+     31.83,
      31.82,
-     31.82,
-     31.82
+     31.83
     ],
     [
-     1797959982,
+     1797960000,
      31.83,
      31.83,
      31.83,
      31.83
+    ],
+    [
+     1797960199,
+     31.84,
+     31.84,
+     31.84,
+     31.84
     ]
    ],
    "news": [
@@ -427,23 +434,23 @@
   {
    "name": "VBIO",
    "description": "Valion Bio, Inc.",
-   "close": 2.0801,
-   "change": 43.455172413793086,
-   "volume": 39243058,
-   "relative_volume_10d_calc": 5.8988824247580185,
+   "close": 2.0939,
+   "change": 44.40689655172414,
+   "volume": 39276553,
+   "relative_volume_10d_calc": 5.903917278739512,
    "exchange": "NASDAQ",
    "price_52_week_high": 198,
-   "Value.Traded": 82379027.35360001,
+   "Value.Traded": 82476833.64469999,
    "high": 2.38,
    "premarket_change": 55.86206896551723,
    "premarket_close": 2.26,
    "premarket_volume": 25405588,
-   "average_volume_10d_calc": 10569980.8,
+   "average_volume_10d_calc": 10573330.3,
    "open": 2.28,
-   "VWAP": 2.1130666666666666,
+   "VWAP": 2.1133,
    "premarket_gap": 13.103448275862064,
    "symbol": "NASDAQ:VBIO",
-   "volRatio": 3.7126896200227724,
+   "volRatio": 3.714681362030277,
    "stage": "full",
    "bars": [
     [
@@ -1144,14 +1151,21 @@
      2.06,
      2.0849,
      2.05,
-     2.0697
+     2.0801
     ],
     [
-     1797959997,
-     2.0801,
-     2.0801,
-     2.0801,
-     2.0801
+     1797960000,
+     2.0899,
+     2.0999,
+     2.08,
+     2.0902
+    ],
+    [
+     1797960293,
+     2.0939,
+     2.0939,
+     2.0939,
+     2.0939
     ]
    ],
    "news": [
@@ -1185,23 +1199,23 @@
   {
    "name": "JUNS",
    "description": "Jupiter Neurosciences, Inc.",
-   "close": 2.8899,
-   "change": 34.41395348837209,
-   "volume": 36799633,
-   "relative_volume_10d_calc": 2.196096889395264,
+   "close": 2.935,
+   "change": 36.51162790697675,
+   "volume": 36962175,
+   "relative_volume_10d_calc": 2.2057969312569883,
    "exchange": "NASDAQ",
    "price_52_week_high": 90.00023968,
-   "Value.Traded": 106350939.37,
+   "Value.Traded": 106451064,
    "high": 3.82,
    "premarket_change": -4.651162790697678,
    "premarket_close": 2.05,
    "premarket_volume": 452269,
-   "average_volume_10d_calc": 20409462.4,
+   "average_volume_10d_calc": 20425716.6,
    "open": 2.09,
-   "VWAP": 2.9204000000000003,
+   "VWAP": 2.917066666666667,
    "premarket_gap": -13.488372093023248,
    "symbol": "NASDAQ:JUNS",
-   "volRatio": 1.803067238066986,
+   "volRatio": 1.809590122287313,
    "stage": "full",
    "bars": [
     [
@@ -1804,14 +1818,21 @@
      2.905,
      2.905,
      2.82,
-     2.89
+     2.8899
     ],
     [
-     1797959977,
+     1797960000,
      2.8899,
-     2.8899,
-     2.8899,
-     2.8899
+     2.96,
+     2.8601,
+     2.953
+    ],
+    [
+     1797960298,
+     2.935,
+     2.935,
+     2.935,
+     2.935
     ]
    ],
    "news": [
@@ -1837,23 +1858,23 @@
   {
    "name": "WYY",
    "description": "WidePoint Corporation",
-   "close": 10.8837,
-   "change": 24.38514285714284,
-   "volume": 7309362,
-   "relative_volume_10d_calc": 42.342160310636686,
+   "close": 10.85,
+   "change": 24.0,
+   "volume": 7327063,
+   "relative_volume_10d_calc": 42.44469984550424,
    "exchange": "AMEX",
    "price_52_week_high": 24.3,
-   "Value.Traded": 78466001.07,
+   "Value.Traded": 78399574.1,
    "high": 12.26,
    "premarket_change": 37.142857142857146,
    "premarket_close": 12,
    "premarket_volume": 2491397,
-   "average_volume_10d_calc": 897406.7,
+   "average_volume_10d_calc": 899176.8,
    "open": 11.94,
-   "VWAP": 11.0845,
+   "VWAP": 11.072833333333334,
    "premarket_gap": 29.085714285714285,
    "symbol": "AMEX:WYY",
-   "volRatio": 8.144982648335477,
+   "volRatio": 8.14863439537141,
    "stage": "full",
    "bars": [
     [
@@ -2155,11 +2176,11 @@
      10.6999,
      10.78,
      10.65,
-     10.715
+     10.72
     ],
     [
      1797959100,
-     10.8,
+     10.73,
      10.81,
      10.665,
      10.7
@@ -2176,17 +2197,32 @@
      10.798,
      11.0934,
      10.79,
-     11.0
+     10.8837
     ],
     [
-     1797959983,
-     10.8837,
-     10.8837,
-     10.8837,
-     10.8837
+     1797960000,
+     10.935,
+     10.935,
+     10.85,
+     10.8826
+    ],
+    [
+     1797960236,
+     10.85,
+     10.85,
+     10.85,
+     10.85
     ]
    ],
    "news": [
+    {
+     "title": "WidePoint shares surge 22% after renewed selection for $3.1 billion homeland security contract",
+     "publisher": "Proactive",
+     "time": 1797959040,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/widepoint-shares-surge-22-renewed-170400871.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    },
     {
      "title": "WidePoint Selected for DHS Wireless Services Contract After Government Re-Evaluation; Shares Jump",
      "publisher": "MT Newswires",
@@ -2217,23 +2253,23 @@
   {
    "name": "FLO",
    "description": "Flowers Foods, Inc.",
-   "close": 5.405,
-   "change": 18.53070175438598,
-   "volume": 12946712,
-   "relative_volume_10d_calc": 1.2489962321285712,
+   "close": 5.385,
+   "change": 18.092105263157897,
+   "volume": 13471240,
+   "relative_volume_10d_calc": 1.2995985391580267,
    "exchange": "NYSE",
    "price_52_week_high": 12.135,
-   "Value.Traded": 70106445.48,
+   "Value.Traded": 72812052.2,
    "high": 5.49,
    "premarket_change": 9.649122807017553,
    "premarket_close": 5,
    "premarket_volume": 312699,
-   "average_volume_10d_calc": 10577788.2,
+   "average_volume_10d_calc": 10630241,
    "open": 5.0,
-   "VWAP": 5.265,
+   "VWAP": 5.261666666666667,
    "premarket_gap": 0.8771929824561412,
    "symbol": "NYSE:FLO",
-   "volRatio": 1.2239526595928627,
+   "volRatio": 1.267256311498488,
    "stage": "early",
    "bars": [
     [
@@ -2629,11 +2665,18 @@
      5.405
     ],
     [
-     1797959996,
-     5.405,
-     5.405,
-     5.405,
-     5.405
+     1797960000,
+     5.41,
+     5.435,
+     5.38,
+     5.385
+    ],
+    [
+     1797960299,
+     5.385,
+     5.385,
+     5.385,
+     5.385
     ]
    ],
    "news": [
@@ -2675,23 +2718,23 @@
   {
    "name": "UAMY",
    "description": "United States Antimony Corporation",
-   "close": 2.58,
-   "change": 18.34862385321101,
-   "volume": 12576988,
-   "relative_volume_10d_calc": 2.0527136788109623,
+   "close": 2.5601,
+   "change": 17.43577981651374,
+   "volume": 12683001,
+   "relative_volume_10d_calc": 2.0700162583500212,
    "exchange": "NYSE",
    "price_52_week_high": 12.64,
-   "Value.Traded": 32134204.340000004,
+   "Value.Traded": 32658727.575000003,
    "high": 2.82,
    "premarket_change": 9.17431192660549,
    "premarket_close": 2.38,
    "premarket_volume": 795299,
-   "average_volume_10d_calc": 6759373.6,
+   "average_volume_10d_calc": 6769974.9,
    "open": 2.35,
-   "VWAP": 2.5716666666666668,
+   "VWAP": 2.5783333333333336,
    "premarket_gap": -0.9174311926605512,
    "symbol": "NYSE:UAMY",
-   "volRatio": 1.8606735985121463,
+   "volRatio": 1.8734192057344259,
    "stage": "early",
    "bars": [
     [
@@ -3224,14 +3267,21 @@
      2.58,
      2.5899,
      2.575,
-     2.585
+     2.58
     ],
     [
-     1797959990,
-     2.58,
-     2.58,
-     2.58,
-     2.58
+     1797960000,
+     2.585,
+     2.585,
+     2.555,
+     2.5601
+    ],
+    [
+     1797960297,
+     2.5601,
+     2.5601,
+     2.5601,
+     2.5601
     ]
    ],
    "news": [
@@ -3249,23 +3299,23 @@
   {
    "name": "PEPG",
    "description": "PepGen Inc.",
-   "close": 4.93,
-   "change": 12.557077625570766,
-   "volume": 2528301,
-   "relative_volume_10d_calc": 0.9365217559440753,
+   "close": 4.92,
+   "change": 12.328767123287676,
+   "volume": 2598134,
+   "relative_volume_10d_calc": 0.962388978154897,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.8,
-   "Value.Traded": 12401316.405000001,
+   "Value.Traded": 12730856.600000001,
    "high": 5.35,
    "premarket_change": 19.40639269406394,
    "premarket_close": 5.23,
    "premarket_volume": 296932,
-   "average_volume_10d_calc": 2786845.7,
+   "average_volume_10d_calc": 2793829,
    "open": 5.25,
-   "VWAP": 5.0183333333333335,
+   "VWAP": 5.016666666666667,
    "premarket_gap": 14.383561643835616,
    "symbol": "NASDAQ:PEPG",
-   "volRatio": 0.9072267617830437,
+   "volRatio": 0.9299545534103912,
    "stage": "early",
    "bars": [
     [
@@ -3913,11 +3963,18 @@
      4.93
     ],
     [
-     1797959997,
-     4.93,
-     4.93,
-     4.93,
-     4.93
+     1797960000,
+     4.94,
+     4.94,
+     4.935,
+     4.935
+    ],
+    [
+     1797960233,
+     4.92,
+     4.92,
+     4.92,
+     4.92
     ]
    ],
    "news": [
@@ -3943,23 +4000,23 @@
   {
    "name": "BNC",
    "description": "BNB Standard Corporation",
-   "close": 2.725,
-   "change": 11.22448979591837,
-   "volume": 1330849,
-   "relative_volume_10d_calc": 0.9819754230370419,
+   "close": 2.74,
+   "change": 11.83673469387756,
+   "volume": 1336555,
+   "relative_volume_10d_calc": 0.9861856315309051,
    "exchange": "NASDAQ",
    "price_52_week_high": 6.94,
-   "Value.Traded": 3626563.525,
+   "Value.Traded": 3642112.375,
    "high": 2.8599,
    "premarket_change": 1.2244897959183594,
    "premarket_close": 2.48,
    "premarket_volume": 24063,
-   "average_volume_10d_calc": 1419148.5,
+   "average_volume_10d_calc": 1419719.1,
    "open": 2.46,
    "VWAP": 2.6799666666666666,
    "premarket_gap": 1.632653061224491,
    "symbol": "NASDAQ:BNC",
-   "volRatio": 0.9377799433956348,
+   "volRatio": 0.9414221447045404,
    "stage": "early",
    "bars": [
     [
@@ -4278,11 +4335,18 @@
      2.725
     ],
     [
-     1797959915,
+     1797960000,
      2.725,
+     2.74,
      2.725,
-     2.725,
-     2.725
+     2.74
+    ],
+    [
+     1797960253,
+     2.74,
+     2.74,
+     2.74,
+     2.74
     ]
    ],
    "news": [],
@@ -4291,23 +4355,23 @@
   {
    "name": "MP",
    "description": "MP Materials Corp.",
-   "close": 39.9,
-   "change": 11.359196204298083,
-   "volume": 17846238,
-   "relative_volume_10d_calc": 2.4298941123018465,
+   "close": 39.81,
+   "change": 11.108010047446282,
+   "volume": 18253242,
+   "relative_volume_10d_calc": 2.4853106445302804,
    "exchange": "NYSE",
    "price_52_week_high": 76.8,
-   "Value.Traded": 706175637.66,
+   "Value.Traded": 725475103.29,
    "high": 41.69,
    "premarket_change": 7.340217694669279,
    "premarket_close": 38.46,
    "premarket_volume": 788149,
-   "average_volume_10d_calc": 8645418.2,
+   "average_volume_10d_calc": 8686118.6,
    "open": 38.34,
-   "VWAP": 39.60666666666666,
+   "VWAP": 39.665,
    "premarket_gap": 0.5302818866871473,
    "symbol": "NYSE:MP",
-   "volRatio": 2.064242305826224,
+   "volRatio": 2.1014267523356174,
    "stage": "early",
    "bars": [
     [
@@ -4963,7 +5027,7 @@
     ],
     [
      1797959100,
-     39.78,
+     39.79,
      40.04,
      39.6463,
      39.76
@@ -4980,17 +5044,32 @@
      39.95,
      40.0,
      39.8114,
-     39.87
+     39.9
     ],
     [
-     1797959995,
-     39.9,
-     39.9,
-     39.9,
-     39.9
+     1797960000,
+     39.8901,
+     39.94,
+     39.8,
+     39.81
+    ],
+    [
+     1797960296,
+     39.81,
+     39.81,
+     39.81,
+     39.81
     ]
    ],
    "news": [
+    {
+     "title": "MP Materials (MP) Stock Looks Above Fair Value Following Its 78% Run",
+     "publisher": "Simply Wall St.",
+     "time": 1797959292,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-stock-looks-170812562.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "Why MP Materials Stock is Jumping Today",
      "publisher": "GuruFocus.com",
@@ -5012,14 +5091,6 @@
      "publisher": "Zacks",
      "time": 1797955200,
      "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-magnet-push-gm-160000931.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Should You Buy MP Materials While It's Below $35?",
-     "publisher": "Motley Fool",
-     "time": 1797953701,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/buy-mp-materials-while-below-153501629.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
     }
