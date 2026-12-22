@@ -9,6 +9,7 @@ import os
 import subprocess
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -285,11 +286,13 @@ def run_once(cfg, now):
     crit, sess = cfg["criteria"], session(now)
     rows = screen(crit, sess or "reg")
     now_ts = time.time()
-    for r in rows[:20]:
+    def enrich(r):  # every stock on the board gets its candles and news, fetched a few at a time
         y = r["name"].replace(".", "-")
         r["bars"] = bars(y)
         r["news"], top = news(y, now_ts)
         r["catalyst"] = news_tag(top)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        list(pool.map(enrich, rows))
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     save("data/latest.json", {"at": stamp, "source": "scheduled", "session": sess, "criteria": crit, "rows": rows})
 
