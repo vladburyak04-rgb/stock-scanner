@@ -14,8 +14,8 @@
    "⚠️ לפני 7:00 בניו יורק: התראות מוקדמות הצליחו פחות",
    "➖ קרוב לשיא השנתי: בערך 50/50"
   ],
-  "peakPrice": 12.5286,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 18.03,
+  "peakAt": "2026-12-21T14:50:00+00:00",
   "lastPrice": 12.5286,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -35,8 +35,8 @@
    "⚠️ לפני 7:00 בניו יורק: התראות מוקדמות הצליחו פחות",
    "⚠️ 70%+ מתחת לשיא השנתי"
   ],
-  "peakPrice": 2.79,
-  "peakAt": "2026-12-21T13:20:01+00:00",
+  "peakPrice": 2.9195,
+  "peakAt": "2026-12-21T14:33:00+00:00",
   "lastPrice": 2.5216,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -75,8 +75,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 11.265,
-  "peakAt": "2026-12-21T13:40:02+00:00",
+  "peakPrice": 11.42,
+  "peakAt": "2026-12-21T13:25:00+00:00",
   "lastPrice": 10.3637,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -114,8 +114,8 @@
     "level": "strong"
    }
   ],
-  "peakPrice": 15.28,
-  "peakAt": "2026-12-21T11:25:01+00:00",
+  "peakPrice": 15.4891,
+  "peakAt": "2026-12-21T12:00:00+00:00",
   "lastPrice": 13.6971,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -145,8 +145,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 4.8702,
-  "peakAt": "2026-12-21T12:40:01+00:00",
+  "peakPrice": 4.65,
+  "peakAt": "2026-12-21T12:35:01+00:00",
   "lastPrice": 2.875,
   "lastAt": "2026-12-22T07:00:20+00:00",
   "fullAt": "2026-12-21T12:40:01+00:00",
@@ -179,8 +179,8 @@
     "level": "medium"
    }
   ],
-  "peakPrice": 3.35,
-  "peakAt": "2026-12-21T12:55:01+00:00",
+  "peakPrice": 3.2399,
+  "peakAt": "2026-12-21T12:51:00+00:00",
   "lastPrice": 2.16,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -247,8 +247,8 @@
     "level": "strong"
    }
   ],
-  "peakPrice": 16.98,
-  "peakAt": "2026-12-21T14:45:08+00:00",
+  "peakPrice": 17.12,
+  "peakAt": "2026-12-21T14:41:00+00:00",
   "lastPrice": 16.9699,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -270,8 +270,8 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 2.53,
-  "peakAt": "2026-12-21T13:50:02+00:00",
+  "peakPrice": 2.55,
+  "peakAt": "2026-12-21T13:33:00+00:00",
   "lastPrice": 2.3402,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -308,8 +308,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 2.96,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 3.065,
+  "peakAt": "2026-12-21T18:35:00+00:00",
   "lastPrice": 2.96,
   "lastAt": "2026-12-22T07:00:20+00:00",
   "fullAt": "2026-12-21T14:55:03+00:00",
@@ -349,8 +349,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 33.14,
-  "peakAt": "2026-12-21T14:35:06+00:00",
+  "peakPrice": 35.4595,
+  "peakAt": "2026-12-21T15:14:00+00:00",
   "lastPrice": 32.75,
   "lastAt": "2026-12-22T07:00:20+00:00",
   "fullAt": "2026-12-21T14:50:03+00:00",
@@ -410,1214 +410,9 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 5.2,
-  "peakAt": "2026-12-21T14:40:08+00:00",
+  "peakPrice": 5.4,
+  "peakAt": "2026-12-21T14:47:00+00:00",
   "lastPrice": 5.16,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "JUNS_20261221",
-  "symbol": "JUNS",
-  "tv": "NASDAQ:JUNS",
-  "name": "Jupiter Neurosciences, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 219.68031968031974,
-  "alertPrice": 3.2,
-  "relVol": 7.461034233090916,
-  "tags": [
-   "⚠️ הנפקה / דילול מניות: בדרך כלל לוחץ את המחיר למטה",
-   "⚠️ פער פתיחה 40%+: רק 27% נסגרו בירוק, חציון ‎-13%",
-   "⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום"
-  ],
-  "news": [
-   {
-    "title": "Top Premarket Decliners",
-    "publisher": "MT Newswires",
-    "time": 1797855950,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-decliners-122550927.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   },
-   {
-    "title": "PharmAla Announces Termination of License Agreement with Jupiter Neurosciences and Return of U.S. Rights to ALA-002",
-    "publisher": "GlobeNewswire",
-    "time": 1797632880,
-    "link": "https://finance.yahoo.com/healthcare/articles/pharmala-announces-termination-license-agreement-222800245.html",
-    "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-    "level": "medium"
-   }
-  ],
-  "peakPrice": 3.2,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 2.0004,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "EUDA_20261221",
-  "symbol": "EUDA",
-  "tv": "NASDAQ:EUDA",
-  "name": "Euda Health Holdings Limited",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 69.26406926406926,
-  "alertPrice": 3.91,
-  "relVol": 2.258678268031471,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום",
-   "➖ מעל VWAP"
-  ],
-  "news": [],
-  "peakPrice": 5.77,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 5.77,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "NWCL_20261221",
-  "symbol": "NWCL",
-  "tv": "NASDAQ:NWCL",
-  "name": "newcleo plc",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 61.363636363636346,
-  "alertPrice": 3.55,
-  "relVol": 3.555162432141096,
-  "tags": [
-   "📰 ידיעה כללית",
-   "⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "➖ מעל VWAP"
-  ],
-  "news": [
-   {
-    "title": "Newcleo, Exodys to Assess Usage of Recycled Nuclear Materials for MOX Fuel Fabrication",
-    "publisher": "MT Newswires",
-    "time": 1797860380,
-    "link": "https://finance.yahoo.com/energy/articles/newcleo-exodys-assess-usage-recycled-133940629.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   },
-   {
-    "title": "newcleo and Exodys partner on Recycled Nuclear Materials for MOX Fuel Fabrication",
-    "publisher": "GlobeNewswire",
-    "time": 1797858000,
-    "link": "https://finance.yahoo.com/energy/articles/newcleo-exodys-partner-recycled-nuclear-130000754.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   }
-  ],
-  "peakPrice": 3.55,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 3.17,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "CABO_20261221",
-  "symbol": "CABO",
-  "tv": "NYSE:CABO",
-  "name": "Cable One, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 50.59760956175299,
-  "alertPrice": 3.78,
-  "relVol": 1.0745870269739994,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום",
-   "➖ מעל VWAP"
-  ],
-  "news": [],
-  "peakPrice": 3.8483,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 3.28,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "ZDGE_20261221",
-  "symbol": "ZDGE",
-  "tv": "AMEX:ZDGE",
-  "name": "Zedge, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 46.82926829268293,
-  "alertPrice": 3.01,
-  "relVol": 8.503242771083443,
-  "tags": [
-   "📰 ידיעה כללית",
-   "⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "➖ מעל VWAP"
-  ],
-  "news": [
-   {
-    "title": "Top Premarket Decliners",
-    "publisher": "MT Newswires",
-    "time": 1797855950,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-decliners-122550927.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   }
-  ],
-  "peakPrice": 3.01,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 2.03,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "CGTL_20261221",
-  "symbol": "CGTL",
-  "tv": "NASDAQ:CGTL",
-  "name": "Creative Global Technology Holdings Limited",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 42.46575342465754,
-  "alertPrice": 2.08,
-  "relVol": 4.839737324301575,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום",
-   "➖ מעל VWAP"
-  ],
-  "news": [],
-  "peakPrice": 2.08,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 1.84,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "YSS_20261221",
-  "symbol": "YSS",
-  "tv": "NYSE:YSS",
-  "name": "York Space Systems Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 36.87707641196015,
-  "alertPrice": 4.12,
-  "relVol": 3.235460897989959,
-  "tags": [
-   "📰 ידיעה כללית",
-   "⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום",
-   "➖ מעל VWAP"
-  ],
-  "news": [
-   {
-    "title": "3 Key Takeaways Investors Should Know About York Space Systems Stock",
-    "publisher": "Motley Fool",
-    "time": 1797721941,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-key-takeaways-investors-know-231221422.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   }
-  ],
-  "peakPrice": 4.45,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 4.45,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "PARA_20261221",
-  "symbol": "PARA",
-  "tv": "NASDAQ:PARA",
-  "name": "Parabolic Technologies, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 35.32934131736526,
-  "alertPrice": 2.26,
-  "relVol": 2.756292612516353,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "⚠️ כבר עלתה 30%+ ברגע ההתראה: רק 31% נסגרו בירוק",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום",
-   "➖ מעל VWAP"
-  ],
-  "news": [],
-  "peakPrice": 2.49,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 2.49,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "IEP_20261221",
-  "symbol": "IEP",
-  "tv": "NASDAQ:IEP",
-  "name": "Icahn Enterprises L.P.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 29.43925233644859,
-  "alertPrice": 2.77,
-  "relVol": 1.8113277376930421,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "➖ מעל VWAP"
-  ],
-  "news": [],
-  "peakPrice": 2.77,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 2.4066,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "FEAM_20261221",
-  "symbol": "FEAM",
-  "tv": "NASDAQ:FEAM",
-  "name": "5E Advanced Materials, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 26.2987012987013,
-  "alertPrice": 3.89,
-  "relVol": 3.3851395030442166,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "➖ קרוב לשיא השנתי: 49% בירוק, ירידה חציונית ‎-4%",
-   "➖ מעל VWAP"
-  ],
-  "news": [],
-  "peakPrice": 3.972,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 3.71,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "ARQQ_20261221",
-  "symbol": "ARQQ",
-  "tv": "NASDAQ:ARQQ",
-  "name": "Arqit Quantum Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 25.548310610551265,
-  "alertPrice": 21.18,
-  "relVol": 2.722855055297344,
-  "tags": [
-   "📰 ידיעה כללית",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "➖ מעל VWAP"
-  ],
-  "news": [
-   {
-    "title": "3 Things to Know About Arqit's Fiscal 2026",
-    "publisher": "Motley Fool",
-    "time": 1797674913,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-things-know-arqits-fiscal-100833599.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   }
-  ],
-  "peakPrice": 21.35,
-  "peakAt": "2026-12-21T14:35:06+00:00",
-  "lastPrice": 20.3,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "SATL_20261221",
-  "symbol": "SATL",
-  "tv": "NASDAQ:SATL",
-  "name": "Satellogic Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 23.478260869565222,
-  "alertPrice": 2.84,
-  "relVol": 2.5671448137771433,
-  "tags": [
-   "📰 ידיעה כללית",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום",
-   "➖ מעל VWAP"
-  ],
-  "news": [
-   {
-    "title": "3 Stocks to Watch From the Satellite and Communication Industry",
-    "publisher": "Zacks",
-    "time": 1797856020,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-watch-satellite-communication-122700933.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   }
-  ],
-  "peakPrice": 3.14,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 3.14,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "SIND_20261221",
-  "symbol": "SIND",
-  "tv": "NYSE:SIND",
-  "name": "Sinda Ltd.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 21.595330739299616,
-  "alertPrice": 12.5,
-  "relVol": 5.928944582021762,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "⚠️ הנפח כבר פי 2+ מהממוצע היומי: רק 33% נסגרו בירוק",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "➖ מעל VWAP"
-  ],
-  "news": [],
-  "peakPrice": 12.65,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 11.13,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "BRUN_20261221",
-  "symbol": "BRUN",
-  "tv": "NASDAQ:BRUN",
-  "name": "Boost Run Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "full",
-  "session": "reg",
-  "change": 20.779220779220786,
-  "alertPrice": 4.65,
-  "relVol": 1.609952149218205,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "⚠️ 15 הדקות הראשונות: 52% ירדו 10% מתחת למחיר הכניסה",
-   "⚠️ 70%+ מתחת לשיא השנתי: חציון ‎-40% אחרי 20 יום",
-   "➖ מעל VWAP"
-  ],
-  "news": [],
-  "peakPrice": 4.65,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 4.4,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "TMC_20261221",
-  "symbol": "TMC",
-  "tv": "NASDAQ:TMC",
-  "name": "TMC the metals company Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 19.780219780219785,
-  "alertPrice": 2.18,
-  "relVol": 1.9901960317085523,
-  "tags": [
-   "📰 ידיעה כללית",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [
-   {
-    "title": "TMC Is One Step Closer to Deep-Sea Mining—What Could It Mean for the Stock?",
-    "publisher": "MarketBeat",
-    "time": 1797684300,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tmc-one-step-closer-deep-124500980.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   }
-  ],
-  "peakPrice": 2.2357,
-  "peakAt": "2026-12-21T14:40:08+00:00",
-  "lastPrice": 2,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "REED_20261221",
-  "symbol": "REED",
-  "tv": "AMEX:REED",
-  "name": "Reed's, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 19.375000000000014,
-  "alertPrice": 5.73,
-  "relVol": 3.470132848533753,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 5.73,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 5.7,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "VOYG_20261221",
-  "symbol": "VOYG",
-  "tv": "NYSE:VOYG",
-  "name": "Voyager Technologies, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 19.126819126819143,
-  "alertPrice": 22.92,
-  "relVol": 2.3409903420937437,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 25.19,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 25.19,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "RGTI_20261221",
-  "symbol": "RGTI",
-  "tv": "NASDAQ:RGTI",
-  "name": "Rigetti Computing, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 17.42222222222223,
-  "alertPrice": 13.21,
-  "relVol": 1.6579422942493067,
-  "tags": [
-   "📰 ידיעה כללית",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [
-   {
-    "title": "Why Is Rigetti Stock Going Up?",
-    "publisher": "Trefis",
-    "time": 1797851407,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-rigetti-stock-going-111007423.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   },
-   {
-    "title": "Quantum Computing Inc. Is Down 57% From Its May High and Trades Near Its Cash. Time to Buy?",
-    "publisher": "TIKR",
-    "time": 1797699994,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-inc-down-57-170634386.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   }
-  ],
-  "peakPrice": 13.42,
-  "peakAt": "2026-12-21T14:50:03+00:00",
-  "lastPrice": 12.82,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "TSSI_20261221",
-  "symbol": "TSSI",
-  "tv": "NASDAQ:TSSI",
-  "name": "TSS, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 16.700610997963345,
-  "alertPrice": 5.73,
-  "relVol": 1.6153693426768656,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 5.8778,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 5.8778,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "QNT_20261221",
-  "symbol": "QNT",
-  "tv": "NASDAQ:QNT",
-  "name": "Quantinuum Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 16.24313186813187,
-  "alertPrice": 67.7,
-  "relVol": 1.7369508811022663,
-  "tags": [
-   "🤝 עסקה / חוזה / שיתוף פעולה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [
-   {
-    "title": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-    "publisher": "Zacks",
-    "time": 1797853260,
-    "link": "https://finance.yahoo.com/technology/ai/articles/ionq-expands-quantum-computing-push-114100908.html",
-    "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-    "level": "medium"
-   },
-   {
-    "title": "QNT Stock: The $40 Million Bet Behind Quantinuum’s Laser Plan",
-    "publisher": "Barchart",
-    "time": 1797786618,
-    "link": "https://finance.yahoo.com/markets/stocks/articles/qnt-stock-40-million-bet-171018833.html",
-    "cat": "📰 ידיעה כללית",
-    "level": "weak"
-   }
-  ],
-  "peakPrice": 67.9941,
-  "peakAt": "2026-12-21T14:40:08+00:00",
-  "lastPrice": 66.7,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "BGIN_20261221",
-  "symbol": "BGIN",
-  "tv": "NASDAQ:BGIN",
-  "name": "Bgin Blockchain Limited",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 16.08040201005025,
-  "alertPrice": 6.93,
-  "relVol": 1.5887950800882809,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 6.93,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 6.26,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "SPIR_20261221",
-  "symbol": "SPIR",
-  "tv": "NYSE:SPIR",
-  "name": "Spire Global, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 15.899581589958167,
-  "alertPrice": 8.31,
-  "relVol": 2.1953408490132764,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 8.8,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 8.8,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "PLAY_20261221",
-  "symbol": "PLAY",
-  "tv": "NASDAQ:PLAY",
-  "name": "Dave & Buster's Entertainment, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 15.689149560117293,
-  "alertPrice": 7.89,
-  "relVol": 1.3063394328608402,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 7.9015,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 7.79,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "SMR_20261221",
-  "symbol": "SMR",
-  "tv": "NYSE:SMR",
-  "name": "NuScale Power Corporation",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 15.671641791044772,
-  "alertPrice": 3.1,
-  "relVol": 1.9314468691588984,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 3.3596,
-  "peakAt": "2026-12-21T14:35:06+00:00",
-  "lastPrice": 3.0016,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "LUNR_20261221",
-  "symbol": "LUNR",
-  "tv": "NASDAQ:LUNR",
-  "name": "Intuitive Machines, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 15.47491995731058,
-  "alertPrice": 10.82,
-  "relVol": 1.5528255853231894,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 11.3,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 11.17,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "JACK_20261221",
-  "symbol": "JACK",
-  "tv": "NASDAQ:JACK",
-  "name": "Jack In The Box Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 15.443686006825926,
-  "alertPrice": 13.53,
-  "relVol": 1.2520153311942985,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 14.13,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 14.13,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "BKSY_20261221",
-  "symbol": "BKSY",
-  "tv": "NYSE:BKSY",
-  "name": "BlackSky Technology Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 15.255292652552946,
-  "alertPrice": 18.51,
-  "relVol": 1.5910352314343508,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 19.99,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 19.99,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "PRLD_20261221",
-  "symbol": "PRLD",
-  "tv": "NASDAQ:PRLD",
-  "name": "Prelude Therapeutics Incorporated",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 14.832535885167466,
-  "alertPrice": 4.8,
-  "relVol": 3.5423050787096897,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 4.98,
-  "peakAt": "2026-12-21T20:40:05+00:00",
-  "lastPrice": 4.9212,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "ZSQR_20261221",
-  "symbol": "ZSQR",
-  "tv": "NASDAQ:ZSQR",
-  "name": "Z Squared Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 14.644351464435148,
-  "alertPrice": 2.74,
-  "relVol": 1.2246613627994645,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 2.76,
-  "peakAt": "2026-12-21T14:40:08+00:00",
-  "lastPrice": 2.75,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "WIMI_20261221",
-  "symbol": "WIMI",
-  "tv": "NASDAQ:WIMI",
-  "name": "WiMi Hologram Cloud Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 14.410480349344981,
-  "alertPrice": 2.62,
-  "relVol": 0.9425745563618914,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 2.62,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 2.18,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "CHPT_20261221",
-  "symbol": "CHPT",
-  "tv": "NYSE:CHPT",
-  "name": "ChargePoint Holdings, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 14.258188824662799,
-  "alertPrice": 11.86,
-  "relVol": 1.690055714814709,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 12.75,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 12.75,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "NNE_20261221",
-  "symbol": "NNE",
-  "tv": "NASDAQ:NNE",
-  "name": "Nano Nuclear Energy Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 14.204545454545443,
-  "alertPrice": 8.04,
-  "relVol": 2.0569131098150333,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 8.6,
-  "peakAt": "2026-12-21T14:45:08+00:00",
-  "lastPrice": 7.84,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "AMPX_20261221",
-  "symbol": "AMPX",
-  "tv": "NYSE:AMPX",
-  "name": "Amprius Technologies, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 13.856209150326803,
-  "alertPrice": 8.71,
-  "relVol": 1.7202446134458298,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 8.8496,
-  "peakAt": "2026-12-21T14:45:08+00:00",
-  "lastPrice": 8.77,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "BOOM_20261221",
-  "symbol": "BOOM",
-  "tv": "NASDAQ:BOOM",
-  "name": "DMC Global Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 13.503649635036489,
-  "alertPrice": 9.33,
-  "relVol": 0.8702542873629624,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 9.5,
-  "peakAt": "2026-12-21T15:05:03+00:00",
-  "lastPrice": 8.79,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "MX_20261221",
-  "symbol": "MX",
-  "tv": "NYSE:MX",
-  "name": "Magnachip Semiconductor Corporation",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 13.385826771653536,
-  "alertPrice": 2.88,
-  "relVol": 2.1147707136936464,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 2.91,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 2.7698,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "AMRO_20261221",
-  "symbol": "AMRO",
-  "tv": "NASDAQ:AMRO",
-  "name": "Amaero Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 13.106796116504862,
-  "alertPrice": 6.99,
-  "relVol": 3.7789060207174257,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 6.99,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 6.52,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "FBYD_20261221",
-  "symbol": "FBYD",
-  "tv": "NASDAQ:FBYD",
-  "name": "Falcon's Beyond Global, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 13.063063063063066,
-  "alertPrice": 7.53,
-  "relVol": 1.2125561116840538,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 7.75,
-  "peakAt": "2026-12-21T20:30:05+00:00",
-  "lastPrice": 7.17,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "QXL_20261221",
-  "symbol": "QXL",
-  "tv": "NASDAQ:QXL",
-  "name": "Quantum X Labs Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.922465208747505,
-  "alertPrice": 2.84,
-  "relVol": 0.7890143498056607,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 3.19,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 3.19,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "SWRD_20261221",
-  "symbol": "SWRD",
-  "tv": "NASDAQ:SWRD",
-  "name": "Stewards Inc",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.888888888888891,
-  "alertPrice": 2.54,
-  "relVol": 2.6538715947857563,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 2.67,
-  "peakAt": "2026-12-21T15:50:04+00:00",
-  "lastPrice": 2.44,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "ANT_20261221",
-  "symbol": "ANT",
-  "tv": "NASDAQ:ANT",
-  "name": "Anthropic, PBC Class A",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.778181818181814,
-  "alertPrice": 155.07,
-  "relVol": 3.369643442306529,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 155.07,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 146.2095,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "REAL_20261221",
-  "symbol": "REAL",
-  "tv": "NASDAQ:REAL",
-  "name": "The RealReal, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.753858651502844,
-  "alertPrice": 13.88,
-  "relVol": 1.8488360450138397,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 14,
-  "peakAt": "2026-12-21T14:45:08+00:00",
-  "lastPrice": 13.48,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "DGXX_20261221",
-  "symbol": "DGXX",
-  "tv": "NASDAQ:DGXX",
-  "name": "Digi Power X Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.745098039215675,
-  "alertPrice": 2.3,
-  "relVol": 4.529095065794979,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 2.39,
-  "peakAt": "2026-12-21T14:45:08+00:00",
-  "lastPrice": 2.1405,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "ATER_20261221",
-  "symbol": "ATER",
-  "tv": "NASDAQ:ATER",
-  "name": "Aterian, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.681159420289859,
-  "alertPrice": 3.11,
-  "relVol": 5.248063105454931,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
-  ],
-  "news": [],
-  "peakPrice": 3.3,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 3.3,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "CCOI_20261221",
-  "symbol": "CCOI",
-  "tv": "NASDAQ:CCOI",
-  "name": "Cogent Communications Holdings, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.500000000000016,
-  "alertPrice": 4.23,
-  "relVol": 1.6181939333375606,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 4.23,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 4.17,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "JOBY_20261221",
-  "symbol": "JOBY",
-  "tv": "NYSE:JOBY",
-  "name": "Joby Aviation, Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.499999999999998,
-  "alertPrice": 3.78,
-  "relVol": 1.7393130265324017,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 3.85,
-  "peakAt": "2026-12-21T14:45:08+00:00",
-  "lastPrice": 3.8295,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "LAES_20261221",
-  "symbol": "LAES",
-  "tv": "NASDAQ:LAES",
-  "name": "SEALSQ Corp",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.413793103448272,
-  "alertPrice": 3.26,
-  "relVol": 1.8434600023157395,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 3.41,
-  "peakAt": "2026-12-21T14:35:06+00:00",
-  "lastPrice": 2.96,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "FLY_20261221",
-  "symbol": "FLY",
-  "tv": "NASDAQ:FLY",
-  "name": "Firefly Aerospace Inc.",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.24274406332454,
-  "alertPrice": 21.27,
-  "relVol": 1.6962450108036338,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 22.22,
-  "peakAt": "2026-12-21T14:45:08+00:00",
-  "lastPrice": 22.05,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "BTDR_20261221",
-  "symbol": "BTDR",
-  "tv": "NASDAQ:BTDR",
-  "name": "Bitdeer Technologies Group",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.09150326797386,
-  "alertPrice": 3.43,
-  "relVol": 1.361053186882317,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה",
-   "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
-  ],
-  "news": [],
-  "peakPrice": 3.43,
-  "peakAt": "2026-12-21T14:30:07+00:00",
-  "lastPrice": 3.13,
-  "lastAt": "2026-12-22T07:00:20+00:00"
- },
- {
-  "id": "KOPN_20261221",
-  "symbol": "KOPN",
-  "tv": "NASDAQ:KOPN",
-  "name": "Kopin Corporation",
-  "at": "2026-12-21T14:30:07+00:00",
-  "stage": "early",
-  "session": "reg",
-  "change": 12.048192771084329,
-  "alertPrice": 2.79,
-  "relVol": 1.9151878646301408,
-  "tags": [
-   "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה",
-   "מתוך התראות 10% דומות: 44% הגיעו ל-20%, 47% נסגרו מעל הכניסה"
-  ],
-  "news": [],
-  "peakPrice": 2.93,
-  "peakAt": "2026-12-22T07:00:20+00:00",
-  "lastPrice": 2.93,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
  {
@@ -1654,8 +449,8 @@
     "level": "medium"
    }
   ],
-  "peakPrice": 16.4,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 17.29,
+  "peakAt": "2026-12-21T22:23:00+00:00",
   "lastPrice": 16.4,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -1693,8 +488,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 7.6778,
-  "peakAt": "2026-12-21T15:05:03+00:00",
+  "peakPrice": 8.099,
+  "peakAt": "2026-12-21T16:00:00+00:00",
   "lastPrice": 7.61,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -1740,8 +535,8 @@
    "➖ מעל VWAP"
   ],
   "news": [],
-  "peakPrice": 2.1,
-  "peakAt": "2026-12-21T15:30:05+00:00",
+  "peakPrice": 2.14,
+  "peakAt": "2026-12-21T15:56:00+00:00",
   "lastPrice": 1.5445,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -1811,8 +606,8 @@
     "level": "strong"
    }
   ],
-  "peakPrice": 4.1402,
-  "peakAt": "2026-12-21T15:50:04+00:00",
+  "peakPrice": 4.4,
+  "peakAt": "2026-12-21T15:55:00+00:00",
   "lastPrice": 3.1201,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -1834,7 +629,7 @@
   ],
   "news": [],
   "peakPrice": 2.6,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakAt": "2026-12-22T00:48:06+00:00",
   "lastPrice": 2.6,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -1855,8 +650,8 @@
    "➖ מעל VWAP"
   ],
   "news": [],
-  "peakPrice": 3.55,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 3.5497,
+  "peakAt": "2026-12-21T23:14:54+00:00",
   "lastPrice": 3.55,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -1885,8 +680,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 2.5951,
-  "peakAt": "2026-12-21T19:41:00+00:00",
+  "peakPrice": 2.66,
+  "peakAt": "2026-12-21T20:38:00+00:00",
   "lastPrice": 2.53,
   "lastAt": "2026-12-22T07:00:20+00:00",
   "fullAt": "2026-12-21T20:10:06+00:00",
@@ -1927,8 +722,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 11.865,
-  "peakAt": "2026-12-21T19:41:00+00:00",
+  "peakPrice": 11.97,
+  "peakAt": "2026-12-21T22:15:00+00:00",
   "lastPrice": 11.86,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -1965,8 +760,8 @@
     "level": "strong"
    }
   ],
-  "peakPrice": 6.365,
-  "peakAt": "2026-12-21T19:41:00+00:00",
+  "peakPrice": 6.57,
+  "peakAt": "2026-12-21T20:35:00+00:00",
   "lastPrice": 6.25,
   "lastAt": "2026-12-22T07:00:20+00:00",
   "fullAt": "2026-12-21T20:50:05+00:00",
@@ -2013,8 +808,8 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 3.175,
-  "peakAt": "2026-12-21T20:40:05+00:00",
+  "peakPrice": 3.24,
+  "peakAt": "2026-12-21T22:31:00+00:00",
   "lastPrice": 3.15,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2052,8 +847,8 @@
     "level": "medium"
    }
   ],
-  "peakPrice": 22.9018,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 23.45,
+  "peakAt": "2026-12-21T21:03:00+00:00",
   "lastPrice": 22.9018,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2075,8 +870,8 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 2.6742,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 2.715,
+  "peakAt": "2026-12-21T20:55:00+00:00",
   "lastPrice": 2.6742,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2097,8 +892,8 @@
    "➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך"
   ],
   "news": [],
-  "peakPrice": 7.8,
-  "peakAt": "2026-12-21T20:25:04+00:00",
+  "peakPrice": 7.82,
+  "peakAt": "2026-12-21T20:11:00+00:00",
   "lastPrice": 7.59,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2120,8 +915,8 @@
    "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
   ],
   "news": [],
-  "peakPrice": 17.48,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 17.55,
+  "peakAt": "2026-12-21T20:59:00+00:00",
   "lastPrice": 17.48,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2142,8 +937,8 @@
    "➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך"
   ],
   "news": [],
-  "peakPrice": 5.6,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 5.645,
+  "peakAt": "2026-12-21T20:58:00+00:00",
   "lastPrice": 5.6,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2165,8 +960,8 @@
    "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
   ],
   "news": [],
-  "peakPrice": 16.68,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 16.77,
+  "peakAt": "2026-12-21T21:05:00+00:00",
   "lastPrice": 16.68,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2188,8 +983,8 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 2.925,
-  "peakAt": "2026-12-21T19:55:05+00:00",
+  "peakPrice": 2.95,
+  "peakAt": "2026-12-21T20:33:00+00:00",
   "lastPrice": 2.92,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2211,8 +1006,8 @@
    "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
   ],
   "news": [],
-  "peakPrice": 5.38,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 5.4597,
+  "peakAt": "2026-12-21T21:53:00+00:00",
   "lastPrice": 5.38,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2234,8 +1029,8 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 9.88,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 9.9,
+  "peakAt": "2026-12-21T20:59:00+00:00",
   "lastPrice": 9.88,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2281,8 +1076,8 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 2.12,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 2.1975,
+  "peakAt": "2026-12-22T00:08:00+00:00",
   "lastPrice": 2.12,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2303,8 +1098,8 @@
    "➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך"
   ],
   "news": [],
-  "peakPrice": 2.04,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 2.11,
+  "peakAt": "2026-12-21T20:39:00+00:00",
   "lastPrice": 2.04,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2334,8 +1129,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 2.54,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 2.67,
+  "peakAt": "2026-12-21T23:35:00+00:00",
   "lastPrice": 2.54,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2357,8 +1152,8 @@
    "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
   ],
   "news": [],
-  "peakPrice": 26.895,
-  "peakAt": "2026-12-21T20:25:04+00:00",
+  "peakPrice": 27.03,
+  "peakAt": "2026-12-21T20:26:00+00:00",
   "lastPrice": 26.6627,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2396,8 +1191,8 @@
     "level": "strong"
    }
   ],
-  "peakPrice": 3.2822,
-  "peakAt": "2026-12-21T20:30:05+00:00",
+  "peakPrice": 3.295,
+  "peakAt": "2026-12-21T20:32:00+00:00",
   "lastPrice": 3.25,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2419,8 +1214,8 @@
    "➖ קרובה לשיא השנתי: 52% נסגרו בירוק"
   ],
   "news": [],
-  "peakPrice": 8.74,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 8.96,
+  "peakAt": "2026-12-21T20:57:00+00:00",
   "lastPrice": 8.74,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2481,8 +1276,8 @@
     "level": "weak"
    }
   ],
-  "peakPrice": 3.97,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 3.985,
+  "peakAt": "2026-12-21T20:59:00+00:00",
   "lastPrice": 3.97,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2504,8 +1299,8 @@
    "⚠️ רחוקה מהשיא השנתי: 55% ירדו 10% מתחת לכניסה"
   ],
   "news": [],
-  "peakPrice": 7.6672,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakPrice": 7.8,
+  "peakAt": "2026-12-21T20:58:00+00:00",
   "lastPrice": 7.6672,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2527,7 +1322,7 @@
   ],
   "news": [],
   "peakPrice": 19.646,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakAt": "2026-12-21T21:09:44+00:00",
   "lastPrice": 19.646,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2548,8 +1343,8 @@
    "➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך"
   ],
   "news": [],
-  "peakPrice": 3.2165,
-  "peakAt": "2026-12-21T20:50:05+00:00",
+  "peakPrice": 3.22,
+  "peakAt": "2026-12-21T21:10:00+00:00",
   "lastPrice": 3.21,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2570,8 +1365,8 @@
    "➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך"
   ],
   "news": [],
-  "peakPrice": 13.8452,
-  "peakAt": "2026-12-21T20:50:05+00:00",
+  "peakPrice": 13.955,
+  "peakAt": "2026-12-21T20:55:00+00:00",
   "lastPrice": 13.8,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2594,7 +1389,7 @@
   ],
   "news": [],
   "peakPrice": 4.5,
-  "peakAt": "2026-12-22T07:00:20+00:00",
+  "peakAt": "2026-12-22T00:08:29+00:00",
   "lastPrice": 4.5,
   "lastAt": "2026-12-22T07:00:20+00:00"
  },
@@ -2615,8 +1410,8 @@
    "➖ אחרי 12:00: סיכון נמוך, אבל גם פוטנציאל נמוך"
   ],
   "news": [],
-  "peakPrice": 3.445,
-  "peakAt": "2026-12-21T20:50:05+00:00",
+  "peakPrice": 3.46,
+  "peakAt": "2026-12-21T20:59:00+00:00",
   "lastPrice": 3.38,
   "lastAt": "2026-12-22T07:00:20+00:00"
  }
