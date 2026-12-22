@@ -18,7 +18,7 @@ jobs:
           BODY: ${{ github.event.issue.body }}
         run: |
           printf '%s' "$BODY" > /tmp/body.txt
-          echo "result=$(python apply_settings.py /tmp/body.txt)" >> "$GITHUB_OUTPUT"
+          { echo "result<<EOF_RESULT"; python apply_settings.py /tmp/body.txt; echo "EOF_RESULT"; } >> "$GITHUB_OUTPUT"
           git config user.name "scanner-bot"
           git config user.email "scanner-bot@users.noreply.github.com"
           git add config.json

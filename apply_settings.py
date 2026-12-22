@@ -34,7 +34,8 @@ def main(body_file):
             if cfg.setdefault(section, {}).get(k) != v:
                 cfg[section][k] = v
                 changed.append(f"{section}.{k} = {v}")
-    cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if changed:
+        cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("; ".join(changed) or "no changes")
 
 
