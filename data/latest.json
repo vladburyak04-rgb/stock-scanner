@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T13:10:00+00:00",
+ "at": "2026-12-22T13:15:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "VBIO",
    "description": "Valion Bio, Inc.",
-   "close": 2.4097,
-   "change": 66.18620689655172,
-   "volume": 20002836,
+   "close": 2.4183,
+   "change": 66.77931034482758,
+   "volume": 20638092,
    "relative_volume_10d_calc": 1.925112171928764,
    "exchange": "NASDAQ",
    "price_52_week_high": 251,
    "Value.Traded": 15613488.35,
    "high": 2.1065,
-   "premarket_change": 57.931034482758626,
-   "premarket_close": 2.29,
-   "premarket_volume": 20002836,
+   "premarket_change": 63.103448275862085,
+   "premarket_close": 2.365,
+   "premarket_volume": 20638092,
    "average_volume_10d_calc": 6652625.9,
    "open": 1.93,
    "VWAP": 1.6422,
    "premarket_gap": 13.103448275862064,
    "symbol": "NASDAQ:VBIO",
-   "volRatio": 3.0067579780790017,
+   "volRatio": 3.102247489972343,
    "stage": "full",
    "bars": [
     [
@@ -383,16 +383,23 @@
     [
      1797944700,
      2.3793,
-     2.38,
+     2.43,
      2.32,
-     2.35
+     2.4
     ],
     [
-     1797944999,
-     2.4097,
-     2.4097,
-     2.4097,
-     2.4097
+     1797945000,
+     2.4,
+     2.45,
+     2.37,
+     2.4304
+    ],
+    [
+     1797945299,
+     2.4183,
+     2.4183,
+     2.4183,
+     2.4183
     ]
    ],
    "news": [
@@ -418,23 +425,23 @@
   {
    "name": "PEPG",
    "description": "PepGen Inc.",
-   "close": 5.1,
-   "change": 16.43835616438356,
-   "volume": 191614,
+   "close": 5.1216,
+   "change": 16.93150684931506,
+   "volume": 192400,
    "relative_volume_10d_calc": 1.101899239426847,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.8,
    "Value.Traded": 12497852.58,
    "high": 4.53,
-   "premarket_change": 18.036529680365298,
-   "premarket_close": 5.17,
-   "premarket_volume": 191614,
+   "premarket_change": 17.579908675799096,
+   "premarket_close": 5.15,
+   "premarket_volume": 192400,
    "average_volume_10d_calc": 2699671.4,
    "open": 4.53,
    "VWAP": 4.364999999999999,
    "premarket_gap": 14.383561643835616,
    "symbol": "NASDAQ:PEPG",
-   "volRatio": 0.07097678628591614,
+   "volRatio": 0.07126793283064006,
    "stage": "early",
    "bars": [
     [
@@ -727,16 +734,23 @@
     [
      1797944700,
      5.09,
-     5.09,
+     5.1,
      5.08,
-     5.09
+     5.1
     ],
     [
-     1797944840,
-     5.1,
-     5.1,
-     5.1,
-     5.1
+     1797945000,
+     5.11,
+     5.119,
+     5.11,
+     5.119
+    ],
+    [
+     1797945293,
+     5.1216,
+     5.1216,
+     5.1216,
+     5.1216
     ]
    ],
    "news": [
