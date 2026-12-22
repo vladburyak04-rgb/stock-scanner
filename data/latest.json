@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T12:25:00+00:00",
+ "at": "2026-12-22T12:30:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -18,23 +18,23 @@
   {
    "name": "VBIO",
    "description": "Valion Bio, Inc.",
-   "close": 2.21,
-   "change": 52.41379310344827,
-   "volume": 14607459,
+   "close": 2.3108,
+   "change": 59.36551724137931,
+   "volume": 14716574,
    "relative_volume_10d_calc": 1.925112171928764,
    "exchange": "NASDAQ",
    "price_52_week_high": 251,
    "Value.Traded": 15613488.35,
    "high": 2.1065,
-   "premarket_change": 54.48275862068967,
-   "premarket_close": 2.24,
-   "premarket_volume": 14607459,
+   "premarket_change": 55.15862068965518,
+   "premarket_close": 2.2498,
+   "premarket_volume": 14716574,
    "average_volume_10d_calc": 6652625.9,
    "open": 1.93,
    "VWAP": 1.6422,
    "premarket_gap": 13.103448275862064,
    "symbol": "NASDAQ:VBIO",
-   "volRatio": 2.19574333798027,
+   "volRatio": 2.2121451320447765,
    "stage": "full",
    "bars": [
     [
@@ -320,19 +320,34 @@
     [
      1797942000,
      2.14,
-     2.2,
+     2.22,
      2.14,
-     2.18
+     2.2002
     ],
     [
-     1797942295,
+     1797942300,
      2.21,
-     2.21,
-     2.21,
-     2.21
+     2.26,
+     2.16,
+     2.26
+    ],
+    [
+     1797942597,
+     2.3108,
+     2.3108,
+     2.3108,
+     2.3108
     ]
    ],
    "news": [
+    {
+     "title": "Top Premarket Gainers",
+     "publisher": "MT Newswires",
+     "time": 1797941820,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-121700009.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "Valion Bio Advances Divestiture of Velocity Bioworks CDMO Unit; Schedules January 2027 On-Site Due Diligence with Strategic Acquirer",
      "publisher": "ACCESS Newswire",
