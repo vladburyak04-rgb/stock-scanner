@@ -92,7 +92,8 @@ class TelegramSelection(unittest.TestCase):
         sent, alerts = self.scan(rows, at(10, 0), maxTelegram=4)
         self.assertEqual(len(alerts), 10)
         self.assertEqual(sorted(a["sent"] for a in alerts if a.get("sent")), ["calm", "calm", "run", "run"])
-        self.assertEqual(self.scan([self.row("NEW", 25)], at(10, 5), alerts, maxTelegram=4)[0], [])
+        sent, alerts = self.scan([self.row("NEW", 25)], at(10, 5), alerts, maxTelegram=4)
+        self.assertEqual((sent, alerts[-1]["fits"], alerts[-1].get("sent")), ([], ["run"], None))
 
     def test_notify_off(self):
         self.assertEqual(self.scan([self.row("A", 25)], at(10, 0), notify=False)[0], [])

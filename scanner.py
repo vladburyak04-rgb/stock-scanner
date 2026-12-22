@@ -370,7 +370,10 @@ def run_once(cfg, now):
 
     def send(a, r, lines):
         """Telegram gets a stock once, while its kind has room today. Every alert is saved for the site."""
-        kind = next((k for k in kinds(r, now, sess) if quota[k] > 0), None)
+        fits = kinds(r, now, sess)
+        if fits and not a.get("fits"):
+            a["fits"] = fits  # saved even when the limit is used up, so the review can judge the rules
+        kind = next((k for k in fits if quota[k] > 0), None)
         if not kind or a.get("sent") or not crit.get("notify", True):
             return
         a["sent"] = kind
