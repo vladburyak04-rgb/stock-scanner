@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T16:20:01+00:00",
+ "at": "2026-12-23T16:25:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "HTCR",
    "description": "Heartcore Enterprises, Inc.",
-   "close": 2.37,
-   "change": 115.10255944817574,
-   "volume": 47138181,
-   "relative_volume_10d_calc": 22.84553288675068,
+   "close": 2.3501,
+   "change": 113.29642403339987,
+   "volume": 47371093,
+   "relative_volume_10d_calc": 22.972044002112003,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.5,
-   "Value.Traded": 111010416.255,
+   "Value.Traded": 108535271.35000001,
    "high": 2.6499,
    "premarket_change": 124.17861680885827,
    "premarket_close": 2.47,
    "premarket_volume": 26244938,
-   "average_volume_10d_calc": 6775475,
+   "average_volume_10d_calc": 6801188.4,
    "open": 2.47,
-   "VWAP": 2.374966666666667,
+   "VWAP": 2.3533,
    "premarket_gap": 81.52114721365041,
    "symbol": "NASDAQ:HTCR",
-   "volRatio": 6.957177319671315,
+   "volRatio": 6.965119948743075,
    "stage": "full",
    "bars": [
     [
@@ -650,16 +650,23 @@
     [
      1798042500,
      2.299,
-     2.32,
+     2.38,
      2.29,
-     2.31
+     2.37
     ],
     [
      1798042800,
      2.37,
-     2.37,
-     2.37,
-     2.37
+     2.38,
+     2.33,
+     2.3599
+    ],
+    [
+     1798043097,
+     2.3501,
+     2.3501,
+     2.3501,
+     2.3501
     ]
    ],
    "news": [
@@ -701,23 +708,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 2.6874,
-   "change": 86.625,
-   "volume": 14103839,
-   "relative_volume_10d_calc": 265.11872582155036,
+   "close": 2.7496,
+   "change": 90.94444444444446,
+   "volume": 17102205,
+   "relative_volume_10d_calc": 321.4808959701644,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 34695443.94,
-   "high": 2.88,
+   "Value.Traded": 50109460.650000006,
+   "high": 2.99,
    "premarket_change": 1.3888888888888902,
    "premarket_close": 1.46,
    "premarket_volume": 4144,
-   "average_volume_10d_calc": 1455695.9,
+   "average_volume_10d_calc": 1755532.5,
    "open": 1.54,
-   "VWAP": 2.2886,
+   "VWAP": 2.4819333333333335,
    "premarket_gap": 0,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 9.688726196178749,
+   "volRatio": 9.741890281154008,
    "stage": "full",
    "bars": [
     [
@@ -906,15 +913,22 @@
      1798042500,
      2.7689,
      3.1,
-     2.62,
-     2.6504
+     2.61,
+     2.6874
     ],
     [
-     1798042799,
-     2.6874,
-     2.6874,
-     2.6874,
-     2.6874
+     1798042800,
+     2.685,
+     2.9,
+     2.65,
+     2.79
+    ],
+    [
+     1798043100,
+     2.7496,
+     2.7496,
+     2.7496,
+     2.7496
     ]
    ],
    "news": [],
@@ -923,23 +937,23 @@
   {
    "name": "CLRO",
    "description": "ClearOne, Inc.",
-   "close": 5.78,
-   "change": 46.32911392405064,
-   "volume": 12892155,
-   "relative_volume_10d_calc": 340.5442778841709,
+   "close": 5.8,
+   "change": 46.83544303797467,
+   "volume": 13045239,
+   "relative_volume_10d_calc": 344.5879680380374,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.5,
-   "Value.Traded": 72196068,
+   "Value.Traded": 74292636.105,
    "high": 6.4,
    "premarket_change": 26.19647355163727,
    "premarket_close": 5.01,
    "premarket_volume": 55316,
-   "average_volume_10d_calc": 1322419.1,
+   "average_volume_10d_calc": 1337727.5,
    "open": 5.5,
-   "VWAP": 5.640000000000001,
+   "VWAP": 5.671666666666667,
    "premarket_gap": 0.44584382871535533,
    "symbol": "NASDAQ:CLRO",
-   "volRatio": 9.748917722074642,
+   "volRatio": 9.75179100377319,
    "stage": "full",
    "bars": [
     [
@@ -1155,9 +1169,16 @@
     [
      1798042800,
      5.78,
-     5.78,
-     5.78,
-     5.78
+     5.9,
+     5.7616,
+     5.7755
+    ],
+    [
+     1798043099,
+     5.8,
+     5.8,
+     5.8,
+     5.8
     ]
    ],
    "news": [
@@ -1175,23 +1196,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.405,
-   "change": 35.119047619047606,
-   "volume": 29191036,
-   "relative_volume_10d_calc": 2.9131022597725975,
+   "close": 3.425,
+   "change": 35.9126984126984,
+   "volume": 30212472,
+   "relative_volume_10d_calc": 3.015035864315207,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
-   "Value.Traded": 94578956.64,
-   "high": 3.2581,
+   "Value.Traded": 99105971.9016,
+   "high": 3.29,
    "premarket_change": 14.682539682539685,
    "premarket_close": 2.89,
    "premarket_volume": 4582912,
-   "average_volume_10d_calc": 11962284.2,
+   "average_volume_10d_calc": 12064427.8,
    "open": 2.888,
-   "VWAP": 3.1027,
+   "VWAP": 3.1267666666666667,
    "premarket_gap": 7.1428571428571495,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 2.440256017324852,
+   "volRatio": 2.5042606662207385,
    "stage": "full",
    "bars": [
     [
@@ -1806,16 +1827,23 @@
     [
      1798042500,
      3.3518,
-     3.395,
+     3.42,
      3.35,
-     3.3881
+     3.4026
     ],
     [
      1798042800,
      3.405,
-     3.405,
-     3.405,
-     3.405
+     3.47,
+     3.382,
+     3.41
+    ],
+    [
+     1798043099,
+     3.425,
+     3.425,
+     3.425,
+     3.425
     ]
    ],
    "news": [
@@ -1857,23 +1885,23 @@
   {
    "name": "MDXG",
    "description": "MiMedx Group, Inc",
-   "close": 3.555,
-   "change": 21.746575342465757,
-   "volume": 1946709,
-   "relative_volume_10d_calc": 0.9558938560571041,
+   "close": 3.5233,
+   "change": 20.660958904109595,
+   "volume": 2029919,
+   "relative_volume_10d_calc": 0.9967525194538992,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.13,
-   "Value.Traded": 7095754.305,
+   "Value.Traded": 7312377.2137,
    "high": 3.69,
    "premarket_change": 12.328767123287667,
    "premarket_close": 3.28,
    "premarket_volume": 83311,
-   "average_volume_10d_calc": 2139430.2,
+   "average_volume_10d_calc": 2147751.2,
    "open": 3.27,
-   "VWAP": 3.533333333333333,
+   "VWAP": 3.5191,
    "premarket_gap": 9.246575342465754,
    "symbol": "NASDAQ:MDXG",
-   "volRatio": 0.909919379468421,
+   "volRatio": 0.9451369413738425,
    "stage": "full",
    "bars": [
     [
@@ -2171,11 +2199,18 @@
      3.555
     ],
     [
-     1798042785,
+     1798042800,
+     3.552,
      3.555,
-     3.555,
-     3.555,
-     3.555
+     3.525,
+     3.53
+    ],
+    [
+     1798043095,
+     3.5233,
+     3.5233,
+     3.5233,
+     3.5233
     ]
    ],
    "news": [
@@ -2209,23 +2244,23 @@
   {
    "name": "RETO",
    "description": "ReTo Eco-Solutions, Inc.",
-   "close": 6.9995,
-   "change": 47.66877637130802,
-   "volume": 12353496,
-   "relative_volume_10d_calc": 16.177854260334108,
+   "close": 7.0,
+   "change": 47.679324894514764,
+   "volume": 12371888,
+   "relative_volume_10d_calc": 16.201940000561493,
    "exchange": "NASDAQ",
    "price_52_week_high": 166800,
-   "Value.Traded": 70414927.2,
+   "Value.Traded": 70767199.36,
    "high": 10.2,
    "premarket_change": 30.590717299578063,
    "premarket_close": 6.19,
    "premarket_volume": 1484927,
-   "average_volume_10d_calc": 1967545.212,
+   "average_volume_10d_calc": 1969384.412,
    "open": 6.14,
-   "VWAP": 6.906666666666666,
+   "VWAP": 6.913333333333333,
    "premarket_gap": 14.978902953586495,
    "symbol": "NASDAQ:RETO",
-   "volRatio": 6.278633865517495,
+   "volRatio": 6.282109234040185,
    "stage": "full",
    "bars": [
     [
@@ -2839,10 +2874,17 @@
     ],
     [
      1798042800,
-     6.9995,
-     6.9995,
-     6.9995,
-     6.9995
+     6.999,
+     7.55,
+     6.76,
+     7.0
+    ],
+    [
+     1798043099,
+     7.0,
+     7.0,
+     7.0,
+     7.0
     ]
    ],
    "news": [],
@@ -2851,23 +2893,23 @@
   {
    "name": "ALOY",
    "description": "REalloys Inc.",
-   "close": 4.825,
-   "change": 22.151898734177223,
-   "volume": 2335284,
-   "relative_volume_10d_calc": 1.0862634847746242,
+   "close": 4.84,
+   "change": 22.53164556962024,
+   "volume": 2450160,
+   "relative_volume_10d_calc": 1.1396983578251696,
    "exchange": "NASDAQ",
    "price_52_week_high": 26.9,
-   "Value.Traded": 11022540.479999999,
+   "Value.Traded": 11662761.6,
    "high": 4.88,
    "premarket_change": 11.088607594936702,
    "premarket_close": 4.388,
    "premarket_volume": 247053,
-   "average_volume_10d_calc": 2219158,
+   "average_volume_10d_calc": 2230645.6,
    "open": 4.37,
-   "VWAP": 4.6499999999999995,
+   "VWAP": 4.663333333333333,
    "premarket_gap": 3.5443037974683462,
    "symbol": "NASDAQ:ALOY",
-   "volRatio": 1.0523288562598967,
+   "volRatio": 1.098408460761315,
    "stage": "full",
    "bars": [
     [
@@ -3349,16 +3391,23 @@
     [
      1798042500,
      4.77,
-     4.7899,
+     4.83,
      4.7601,
-     4.78
+     4.825
     ],
     [
-     1798042795,
-     4.825,
-     4.825,
-     4.825,
-     4.825
+     1798042800,
+     4.8299,
+     4.85,
+     4.795,
+     4.835
+    ],
+    [
+     1798043099,
+     4.84,
+     4.84,
+     4.84,
+     4.84
     ]
    ],
    "news": [
@@ -3376,23 +3425,23 @@
   {
    "name": "USAR",
    "description": "USA Rare Earth, Inc.",
-   "close": 6.59,
-   "change": 18.100358422939067,
-   "volume": 61977245,
-   "relative_volume_10d_calc": 1.9709701606149406,
+   "close": 6.5678,
+   "change": 17.702508960573482,
+   "volume": 63667454,
+   "relative_volume_10d_calc": 2.024721364047794,
    "exchange": "NASDAQ",
    "price_52_week_high": 32.8,
-   "Value.Traded": 402852092.5,
+   "Value.Traded": 414475125.53999996,
    "high": 6.7,
    "premarket_change": 6.989247311827951,
    "premarket_close": 5.97,
    "premarket_volume": 6857640,
-   "average_volume_10d_calc": 35811063.2,
+   "average_volume_10d_calc": 35980084.1,
    "open": 5.98,
-   "VWAP": 6.373333333333334,
+   "VWAP": 6.376666666666668,
    "premarket_gap": 2.8673835125448055,
    "symbol": "NASDAQ:USAR",
-   "volRatio": 1.7306731345524529,
+   "volRatio": 1.769519321384799,
    "stage": "early",
    "bars": [
     [
@@ -4009,17 +4058,40 @@
      6.625,
      6.64,
      6.56,
-     6.575
+     6.59
     ],
     [
-     1798042798,
-     6.59,
-     6.59,
-     6.59,
-     6.59
+     1798042800,
+     6.595,
+     6.605,
+     6.55,
+     6.565
+    ],
+    [
+     1798043100,
+     6.5678,
+     6.5678,
+     6.5678,
+     6.5678
     ]
    ],
    "news": [
+    {
+     "title": "USAR jumps as China eyes rare earth export ban",
+     "publisher": "Investing.com",
+     "time": 1798041656,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/usar-jumps-china-eyes-rare-160056237.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "One Reason To Buy MP Materials Stock Now",
+     "publisher": "Trefis",
+     "time": 1798041606,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/one-reason-buy-mp-materials-160006828.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "Why USA Rare Earth Stock Popped on Wednesday",
      "publisher": "Motley Fool",
@@ -4035,404 +4107,30 @@
      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018579.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
-    },
-    {
-     "title": "Rare earth stocks jump on prospects of US-China trade tension flare-up",
-     "publisher": "Yahoo Finance",
-     "time": 1798039764,
-     "link": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-prospects-of-us-china-trade-tension-flare-up-143202666.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "USA Rare Earth Soars 19% as China Weighs Rare Earth Export Ban Over U.S. Chip Bill",
-     "publisher": "TIKR",
-     "time": 1798037623,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-soars-19-145343648.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
     }
    ],
    "catalyst": "📰 ידיעה כללית"
   },
   {
-   "name": "PRZO",
-   "description": "ParaZero Technologies Ltd.",
-   "close": 2.72,
-   "change": 11.934156378600825,
-   "volume": 1268902,
-   "relative_volume_10d_calc": 18.008086524965623,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 30.3,
-   "Value.Traded": 3521203.05,
-   "high": 2.87,
-   "premarket_change": -5.371900826446277,
-   "premarket_close": 2.29,
-   "premarket_volume": 818255,
-   "average_volume_10d_calc": 185377.7,
-   "open": 2.3091,
-   "VWAP": 2.578333333333333,
-   "premarket_gap": 2.06611570247935,
-   "symbol": "NASDAQ:PRZO",
-   "volRatio": 6.844954921762434,
-   "stage": "early",
-   "bars": [
-    [
-     1798029300,
-     2.5,
-     2.88,
-     2.5,
-     2.79
-    ],
-    [
-     1798029600,
-     2.7892,
-     2.89,
-     2.62,
-     2.7546
-    ],
-    [
-     1798029900,
-     2.72,
-     2.98,
-     2.6,
-     2.6967
-    ],
-    [
-     1798030200,
-     2.6901,
-     2.8,
-     2.42,
-     2.5597
-    ],
-    [
-     1798030500,
-     2.559,
-     2.5993,
-     2.44,
-     2.5
-    ],
-    [
-     1798030800,
-     2.4972,
-     2.4972,
-     2.2801,
-     2.37
-    ],
-    [
-     1798031100,
-     2.37,
-     2.42,
-     2.32,
-     2.4
-    ],
-    [
-     1798031400,
-     2.42,
-     2.49,
-     2.39,
-     2.4797
-    ],
-    [
-     1798031700,
-     2.43,
-     2.4993,
-     2.43,
-     2.489
-    ],
-    [
-     1798032000,
-     2.4899,
-     2.49,
-     2.47,
-     2.47
-    ],
-    [
-     1798032300,
-     2.4891,
-     2.4894,
-     2.47,
-     2.47
-    ],
-    [
-     1798032600,
-     2.46,
-     2.48,
-     2.3599,
-     2.38
-    ],
-    [
-     1798032900,
-     2.37,
-     2.39,
-     2.35,
-     2.37
-    ],
-    [
-     1798033200,
-     2.4003,
-     2.4302,
-     2.39,
-     2.39
-    ],
-    [
-     1798033500,
-     2.4016,
-     2.44,
-     2.4016,
-     2.44
-    ],
-    [
-     1798033800,
-     2.38,
-     2.41,
-     2.36,
-     2.3902
-    ],
-    [
-     1798034100,
-     2.39,
-     2.4,
-     2.3,
-     2.3
-    ],
-    [
-     1798034400,
-     2.36,
-     2.37,
-     2.3,
-     2.31
-    ],
-    [
-     1798034700,
-     2.32,
-     2.3698,
-     2.32,
-     2.3698
-    ],
-    [
-     1798035000,
-     2.37,
-     2.42,
-     2.33,
-     2.36
-    ],
-    [
-     1798035300,
-     2.32,
-     2.32,
-     2.3178,
-     2.3178
-    ],
-    [
-     1798035600,
-     2.32,
-     2.32,
-     2.29,
-     2.29
-    ],
-    [
-     1798035900,
-     2.2817,
-     2.29,
-     2.2817,
-     2.29
-    ],
-    [
-     1798036200,
-     2.3091,
-     2.3799,
-     2.09,
-     2.22
-    ],
-    [
-     1798036500,
-     2.225,
-     2.33,
-     2.175,
-     2.32
-    ],
-    [
-     1798036800,
-     2.328,
-     2.3402,
-     2.25,
-     2.255
-    ],
-    [
-     1798037100,
-     2.3002,
-     2.3495,
-     2.3002,
-     2.335
-    ],
-    [
-     1798037400,
-     2.3201,
-     2.35,
-     2.3077,
-     2.3201
-    ],
-    [
-     1798037700,
-     2.34,
-     2.5199,
-     2.34,
-     2.4306
-    ],
-    [
-     1798038000,
-     2.485,
-     2.6,
-     2.46,
-     2.57
-    ],
-    [
-     1798038300,
-     2.55,
-     2.8,
-     2.55,
-     2.66
-    ],
-    [
-     1798038600,
-     2.7107,
-     2.7107,
-     2.5401,
-     2.59
-    ],
-    [
-     1798038900,
-     2.6,
-     2.75,
-     2.59,
-     2.71
-    ],
-    [
-     1798039200,
-     2.7,
-     2.78,
-     2.665,
-     2.77
-    ],
-    [
-     1798039500,
-     2.8287,
-     2.83,
-     2.77,
-     2.78
-    ],
-    [
-     1798039800,
-     2.7835,
-     2.87,
-     2.7601,
-     2.7701
-    ],
-    [
-     1798040100,
-     2.77,
-     2.77,
-     2.72,
-     2.755
-    ],
-    [
-     1798040400,
-     2.76,
-     2.76,
-     2.75,
-     2.75
-    ],
-    [
-     1798040700,
-     2.7699,
-     2.7699,
-     2.7101,
-     2.745
-    ],
-    [
-     1798041000,
-     2.7499,
-     2.8299,
-     2.7499,
-     2.813
-    ],
-    [
-     1798041300,
-     2.7921,
-     2.7921,
-     2.77,
-     2.79
-    ],
-    [
-     1798041600,
-     2.76,
-     2.7987,
-     2.7501,
-     2.7974
-    ],
-    [
-     1798041900,
-     2.79,
-     2.79,
-     2.75,
-     2.7882
-    ],
-    [
-     1798042500,
-     2.785,
-     2.785,
-     2.73,
-     2.7599
-    ],
-    [
-     1798042763,
-     2.72,
-     2.72,
-     2.72,
-     2.72
-    ]
-   ],
-   "news": [
-    {
-     "title": "ParaZero Receives First German Order for DefendAir from a Federal German State Homeland Security Agency",
-     "publisher": "GlobeNewswire",
-     "time": 1798029420,
-     "link": "https://finance.yahoo.com/technology/articles/parazero-receives-first-german-order-123700523.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    },
-    {
-     "title": "ParaZero Receives Second DefendAir Order for Net Pods from U.S. Federal Agency",
-     "publisher": "GlobeNewswire",
-     "time": 1797862500,
-     "link": "https://finance.yahoo.com/technology/articles/parazero-receives-second-defendair-order-141500426.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    }
-   ],
-   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
-  },
-  {
    "name": "DUOT",
    "description": "Duos Technologies Group, Inc.",
-   "close": 3.005,
-   "change": 14.694656488549619,
-   "volume": 1660654,
-   "relative_volume_10d_calc": 1.1008435637216292,
+   "close": 3.015,
+   "change": 15.07633587786259,
+   "volume": 1668974,
+   "relative_volume_10d_calc": 1.106358871817213,
    "exchange": "NASDAQ",
    "price_52_week_high": 15.28,
-   "Value.Traded": 4962231.165,
+   "Value.Traded": 5014854.955,
    "high": 3.06,
    "premarket_change": 4.961832061068698,
    "premarket_close": 2.75,
    "premarket_volume": 351341,
-   "average_volume_10d_calc": 1532660.9,
+   "average_volume_10d_calc": 1533862.9,
    "open": 2.755,
-   "VWAP": 2.9241333333333333,
+   "VWAP": 2.927466666666666,
    "premarket_gap": -1.9083969465648956,
    "symbol": "NASDAQ:DUOT",
-   "volRatio": 1.0835103838037494,
+   "volRatio": 1.088085512727376,
    "stage": "early",
    "bars": [
     [
@@ -4755,17 +4453,32 @@
      3.005,
      3.01,
      2.995,
-     2.995
+     3.005
     ],
     [
-     1798042797,
-     3.005,
-     3.005,
-     3.005,
-     3.005
+     1798042800,
+     3.01,
+     3.025,
+     3.01,
+     3.015
+    ],
+    [
+     1798043094,
+     3.015,
+     3.015,
+     3.015,
+     3.015
     ]
    ],
    "news": [
+    {
+     "title": "Duos Technologies stock jumps on $127M Axe Compute deal",
+     "publisher": "Investing.com",
+     "time": 1798042757,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/duos-technologies-stock-jumps-127m-161917591.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    },
     {
      "title": "Duos Technologies Signs Five-Year, $127 Million Agreement with Axe Compute for 10 MW Columbus Expansion with On-Site Fuel Cell Power",
      "publisher": "GlobeNewswire",
@@ -4796,23 +4509,23 @@
   {
    "name": "ALM",
    "description": "Almonty Industries Inc.",
-   "close": 9.53,
-   "change": 14.131736526946103,
-   "volume": 7038159,
-   "relative_volume_10d_calc": 0.835270167716989,
+   "close": 9.6,
+   "change": 14.970059880239518,
+   "volume": 7172506,
+   "relative_volume_10d_calc": 0.8512141157326952,
    "exchange": "NASDAQ",
    "price_52_week_high": 24.41,
-   "Value.Traded": 65982740.625,
+   "Value.Traded": 67600869.05000001,
    "high": 9.66,
    "premarket_change": 5.688622754491014,
    "premarket_close": 8.825,
    "premarket_volume": 352971,
-   "average_volume_10d_calc": 8513344.5,
+   "average_volume_10d_calc": 8526779.2,
    "open": 8.83,
-   "VWAP": 9.278333333333334,
+   "VWAP": 9.295,
    "premarket_gap": 2.3952095808383365,
    "symbol": "NASDAQ:ALM",
-   "volRatio": 0.8267208028525099,
+   "volRatio": 0.8411741211734438,
    "stage": "early",
    "bars": [
     [
@@ -5336,9 +5049,16 @@
     [
      1798042800,
      9.53,
-     9.53,
-     9.53,
-     9.53
+     9.6099,
+     9.52,
+     9.59
+    ],
+    [
+     1798043100,
+     9.6,
+     9.6,
+     9.6,
+     9.6
     ]
    ],
    "news": [
@@ -5370,399 +5090,504 @@
    "catalyst": "📰 ידיעה כללית"
   },
   {
-   "name": "SA",
-   "description": "Seabridge Gold, Inc.",
-   "close": 23.69,
-   "change": 10.083643122676577,
-   "volume": 714320,
-   "relative_volume_10d_calc": 0.9099526259544649,
-   "exchange": "NYSE",
-   "price_52_week_high": 40.055,
-   "Value.Traded": 17050818.400000002,
-   "high": 24.21,
-   "premarket_change": 5.71561338289963,
-   "premarket_close": 22.75,
-   "premarket_volume": 39429,
-   "average_volume_10d_calc": 789953.4,
-   "open": 22.62,
-   "VWAP": 23.516666666666666,
-   "premarket_gap": 4.600371747211905,
-   "symbol": "NYSE:SA",
-   "volRatio": 0.9042558712956992,
+   "name": "NUAI",
+   "description": "New Era Energy & Digital, Inc.",
+   "close": 5.655,
+   "change": 10.665362035225057,
+   "volume": 25896936,
+   "relative_volume_10d_calc": 2.2647065955910075,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 9.445,
+   "Value.Traded": 147601917.63,
+   "high": 6.45,
+   "premarket_change": 17.416829745596864,
+   "premarket_close": 6,
+   "premarket_volume": 5826707,
+   "average_volume_10d_calc": 13219413.1,
+   "open": 6.02,
+   "VWAP": 5.868333333333333,
+   "premarket_gap": 3.5225048923679,
+   "symbol": "NASDAQ:NUAI",
+   "volRatio": 1.959007998622874,
    "stage": "early",
    "bars": [
     [
-     1798016400,
-     22.51,
-     22.77,
-     22.5,
-     22.77
+     1798017900,
+     5.26,
+     5.26,
+     5.26,
+     5.26
     ],
     [
-     1798016700,
-     22.76,
-     22.76,
-     22.76,
-     22.76
+     1798018200,
+     5.27,
+     5.27,
+     5.27,
+     5.27
     ],
     [
-     1798017300,
-     22.64,
-     22.64,
-     22.64,
-     22.64
+     1798018500,
+     5.27,
+     5.27,
+     5.27,
+     5.27
     ],
     [
-     1798018800,
-     22.62,
-     22.64,
-     22.62,
-     22.64
+     1798019100,
+     5.29,
+     5.29,
+     5.27,
+     5.27
     ],
     [
      1798019400,
-     22.91,
-     23.1,
-     22.91,
-     23.0
+     5.27,
+     5.27,
+     5.27,
+     5.27
+    ],
+    [
+     1798019700,
+     5.25,
+     5.25,
+     5.25,
+     5.25
     ],
     [
      1798020000,
-     23.0,
-     23.0,
-     23.0,
-     23.0
+     5.2862,
+     5.2862,
+     5.27,
+     5.27
     ],
     [
-     1798024200,
-     23.0,
-     23.0,
-     23.0,
-     23.0
+     1798020600,
+     5.28,
+     5.28,
+     5.28,
+     5.28
+    ],
+    [
+     1798021800,
+     5.3,
+     5.3,
+     5.3,
+     5.3
+    ],
+    [
+     1798022400,
+     5.34,
+     5.34,
+     5.34,
+     5.34
     ],
     [
      1798024500,
-     23.0,
-     23.0,
-     23.0,
-     23.0
+     5.36,
+     5.36,
+     5.36,
+     5.36
     ],
     [
-     1798026300,
-     23.25,
-     23.25,
-     23.0,
-     23.0
+     1798025700,
+     5.38,
+     5.39,
+     5.38,
+     5.39
+    ],
+    [
+     1798026000,
+     5.38,
+     5.38,
+     5.38,
+     5.38
     ],
     [
      1798027200,
-     24.02,
-     24.02,
-     23.05,
-     23.5
+     5.3505,
+     5.3505,
+     5.3,
+     5.3
     ],
     [
      1798027500,
-     23.25,
-     23.25,
-     23.25,
-     23.25
+     5.349,
+     5.349,
+     5.349,
+     5.349
     ],
     [
-     1798028400,
-     23.4,
-     23.4,
-     23.4,
-     23.4
+     1798027800,
+     5.33,
+     5.35,
+     5.29,
+     5.29
     ],
     [
-     1798029000,
-     23.7,
-     23.7,
-     23.7,
-     23.7
+     1798028100,
+     5.3,
+     5.344,
+     5.27,
+     5.27
     ],
     [
-     1798029300,
-     23.33,
-     23.6999,
-     23.33,
-     23.6999
+     1798028700,
+     5.28,
+     5.28,
+     5.28,
+     5.28
     ],
     [
      1798029600,
-     23.3,
-     23.5,
-     23.3,
-     23.5
+     5.3,
+     5.3,
+     5.3,
+     5.3
     ],
     [
      1798029900,
-     23.35,
-     23.4836,
-     23.35,
-     23.4836
-    ],
-    [
-     1798030200,
-     23.45,
-     23.45,
-     23.4,
-     23.4
+     5.25,
+     5.3799,
+     5.2297,
+     5.2297
     ],
     [
      1798030500,
-     23.4759,
-     23.4759,
-     23.4,
-     23.4
+     5.2547,
+     5.2547,
+     5.2547,
+     5.2547
     ],
     [
      1798030800,
-     23.33,
-     23.33,
-     23.33,
-     23.33
+     5.41,
+     6.32,
+     5.35,
+     6.17
     ],
     [
      1798031100,
-     23.33,
-     23.33,
-     23.19,
-     23.19
+     6.18,
+     6.4,
+     6.0381,
+     6.3595
     ],
     [
      1798031400,
-     23.38,
-     23.38,
-     23.3594,
-     23.3594
+     6.3501,
+     6.4397,
+     5.92,
+     6.0
+    ],
+    [
+     1798031700,
+     6.0,
+     6.05,
+     5.5566,
+     5.66
+    ],
+    [
+     1798032000,
+     5.66,
+     5.7,
+     5.5801,
+     5.65
+    ],
+    [
+     1798032300,
+     5.6515,
+     5.9,
+     5.58,
+     5.88
     ],
     [
      1798032600,
-     23.1295,
-     23.1295,
-     23.1295,
-     23.1295
+     5.879,
+     5.99,
+     5.7611,
+     5.96
     ],
     [
      1798032900,
-     23.1,
-     23.1,
-     23.1,
-     23.1
+     5.9576,
+     5.9795,
+     5.9,
+     5.9495
+    ],
+    [
+     1798033200,
+     5.94,
+     5.95,
+     5.8803,
+     5.939
     ],
     [
      1798033500,
-     23.01,
-     23.05,
-     22.96,
-     22.96
+     5.9305,
+     6.0,
+     5.9,
+     5.9607
+    ],
+    [
+     1798033800,
+     5.9308,
+     6.02,
+     5.93,
+     5.995
+    ],
+    [
+     1798034100,
+     6.0,
+     6.15,
+     5.98,
+     6.0994
+    ],
+    [
+     1798034400,
+     6.0917,
+     6.1378,
+     6.0612,
+     6.1155
+    ],
+    [
+     1798034700,
+     6.1012,
+     6.2,
+     6.1012,
+     6.1805
     ],
     [
      1798035000,
-     22.78,
-     22.81,
-     22.78,
-     22.81
+     6.19,
+     6.23,
+     6.12,
+     6.15
+    ],
+    [
+     1798035300,
+     6.1295,
+     6.15,
+     5.99,
+     6.11
+    ],
+    [
+     1798035600,
+     6.1265,
+     6.3,
+     6.1,
+     6.2684
+    ],
+    [
+     1798035900,
+     6.26,
+     6.26,
+     5.97,
+     6.0
     ],
     [
      1798036200,
-     22.62,
-     23.23,
-     22.47,
-     23.03
+     6.02,
+     6.45,
+     5.8318,
+     5.965
     ],
     [
      1798036500,
-     23.05,
-     23.2,
-     22.96,
-     23.13
+     5.9605,
+     6.08,
+     5.9,
+     5.974
     ],
     [
      1798036800,
-     23.12,
-     23.49,
-     23.12,
-     23.425
+     5.9714,
+     6.04,
+     5.8601,
+     5.95
     ],
     [
      1798037100,
-     23.49,
-     23.67,
-     23.39,
-     23.62
+     5.94,
+     5.965,
+     5.7716,
+     5.855
     ],
     [
      1798037400,
-     23.59,
-     23.7,
-     23.4801,
-     23.66
+     5.855,
+     5.935,
+     5.75,
+     5.7515
     ],
     [
      1798037700,
-     23.66,
-     23.77,
-     23.5601,
-     23.75
+     5.755,
+     5.89,
+     5.67,
+     5.785
     ],
     [
      1798038000,
-     23.78,
-     24.21,
-     23.75,
-     24.155
+     5.79,
+     5.85,
+     5.71,
+     5.7999
     ],
     [
      1798038300,
-     24.155,
-     24.155,
-     23.77,
-     23.77
+     5.79,
+     5.81,
+     5.71,
+     5.8029
     ],
     [
      1798038600,
-     23.77,
-     23.9,
-     23.7414,
-     23.82
+     5.8,
+     5.87,
+     5.78,
+     5.87
     ],
     [
      1798038900,
-     23.82,
-     23.9125,
-     23.74,
-     23.7903
+     5.865,
+     5.89,
+     5.7,
+     5.7198
     ],
     [
      1798039200,
-     23.8,
-     23.8,
-     23.62,
-     23.76
+     5.7125,
+     5.785,
+     5.7,
+     5.72
     ],
     [
      1798039500,
-     23.735,
-     23.8,
-     23.72,
-     23.74
+     5.72,
+     5.785,
+     5.715,
+     5.74
     ],
     [
      1798039800,
-     23.77,
-     23.98,
-     23.77,
-     23.8972
+     5.745,
+     5.765,
+     5.72,
+     5.745
     ],
     [
      1798040100,
-     23.87,
-     23.89,
-     23.84,
-     23.87
+     5.7363,
+     5.74,
+     5.61,
+     5.63
     ],
     [
      1798040400,
-     23.86,
-     24.01,
-     23.86,
-     24.005
+     5.63,
+     5.66,
+     5.58,
+     5.605
     ],
     [
      1798040700,
-     24.01,
-     24.0599,
-     23.7801,
-     23.7902
+     5.61,
+     5.62,
+     5.5,
+     5.5299
     ],
     [
      1798041000,
-     23.84,
-     23.95,
-     23.79,
-     23.9
+     5.523,
+     5.5599,
+     5.49,
+     5.49
     ],
     [
      1798041300,
-     23.8786,
-     23.89,
-     23.79,
-     23.815
+     5.4909,
+     5.525,
+     5.48,
+     5.505
     ],
     [
      1798041600,
-     23.805,
-     23.89,
-     23.805,
-     23.85
+     5.505,
+     5.54,
+     5.47,
+     5.5399
     ],
     [
      1798041900,
-     23.9275,
-     23.97,
-     23.88,
-     23.89
+     5.5395,
+     5.6998,
+     5.535,
+     5.685
     ],
     [
      1798042200,
-     23.885,
-     23.885,
-     23.8,
-     23.8
+     5.69,
+     5.705,
+     5.615,
+     5.635
     ],
     [
      1798042500,
-     23.8,
-     23.8,
-     23.625,
-     23.645
+     5.635,
+     5.7,
+     5.605,
+     5.66
     ],
     [
-     1798042776,
-     23.69,
-     23.69,
-     23.69,
-     23.69
+     1798042800,
+     5.66,
+     5.6639,
+     5.63,
+     5.645
+    ],
+    [
+     1798043095,
+     5.655,
+     5.655,
+     5.655,
+     5.655
     ]
    ],
    "news": [
     {
-     "title": "S&P/TSX Composite Index Advances Mid-Morning Wednesday as Utilities, Base Metals Shares Climb",
-     "publisher": "MT Newswires",
-     "time": 1798040755,
-     "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-advances-154555140.html",
-     "cat": "📰 ידיעה כללית",
+     "title": "NUAI Stock Rallies After New Era Energy Signs $5.2B AI Data Center Lease – Tenant Is ‘Likely Anthropic,’ Says Analyst",
+     "publisher": "Stocktwits",
+     "time": 1798042014,
+     "link": "https://finance.yahoo.com/technology/ai/articles/nuai-stock-rallies-era-energy-160654413.html",
+     "cat": "💬 באזז (AI / קריפטו)",
      "level": "weak"
     },
     {
-     "title": "Seabridge Gold Gets Regulatory Certainty to Advance KSM Project in British Columbia",
-     "publisher": "MT Newswires",
-     "time": 1798032595,
-     "link": "https://finance.yahoo.com/markets/commodities/articles/seabridge-gold-gets-regulatory-certainty-132955797.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Province's Failure to Follow B.C. Supreme Court-ordered Consultation on Seabridge's KSM Mine Means New Legal Challenge from TSKLH",
-     "publisher": "CNW Group",
-     "time": 1798030800,
-     "link": "https://finance.yahoo.com/energy/articles/provinces-failure-b-c-supreme-130000205.html",
+     "title": "New Era Energy shares jump on $5.2B Texas data center deal",
+     "publisher": "Investing.com",
+     "time": 1798033969,
+     "link": "https://finance.yahoo.com/energy/articles/era-energy-shares-jump-5-135249652.html",
      "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
      "level": "medium"
     },
     {
-     "title": "Seabridge Gold Inc. (TSX:SEA) KSM Project Reconfirmed as Substantially Started by BC Environmental Assessment Office",
-     "publisher": "CanadianMarkets.news",
-     "time": 1798029140,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-inc-tsx-sea-123220555.html",
+     "title": "New Era Energy & Digital shares jump on $5.2B AI data center lease in Texas",
+     "publisher": "Proactive",
+     "time": 1798033860,
+     "link": "https://finance.yahoo.com/technology/ai/articles/era-energy-digital-signs-5-135100579.html",
+     "cat": "💬 באזז (AI / קריפטו)",
+     "level": "weak"
+    },
+    {
+     "title": "New Era Energy & Digital Signs $5.2 Billion Powered Land Lease for Texas Data Center Campus",
+     "publisher": "MT Newswires",
+     "time": 1798032836,
+     "link": "https://finance.yahoo.com/energy/articles/era-energy-digital-signs-5-133356523.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
     }
    ],
-   "catalyst": "⚠️ הנפקה / דילול מניות: בדרך כלל לוחץ את המחיר למטה"
+   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   }
  ]
 }
