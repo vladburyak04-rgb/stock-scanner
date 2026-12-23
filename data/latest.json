@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T16:35:01+00:00",
+ "at": "2026-12-23T16:40:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "HTCR",
    "description": "Heartcore Enterprises, Inc.",
-   "close": 2.34,
-   "change": 112.37974223997097,
-   "volume": 47775446,
-   "relative_volume_10d_calc": 23.168130144949913,
+   "close": 2.39,
+   "change": 116.91777092031224,
+   "volume": 48007059,
+   "relative_volume_10d_calc": 23.280448094368165,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.5,
-   "Value.Traded": 112033420.87,
+   "Value.Traded": 113296659.24,
    "high": 2.6499,
    "premarket_change": 124.17861680885827,
    "premarket_close": 2.47,
    "premarket_volume": 26244938,
-   "average_volume_10d_calc": 6839201.5,
+   "average_volume_10d_calc": 6862362.8,
    "open": 2.47,
-   "VWAP": 2.3716333333333335,
+   "VWAP": 2.376633333333333,
    "premarket_gap": 81.52114721365041,
    "symbol": "NASDAQ:HTCR",
-   "volRatio": 6.985529816602128,
+   "volRatio": 6.9957040161152655,
    "stage": "full",
    "bars": [
     [
@@ -672,15 +672,22 @@
      1798043400,
      2.3454,
      2.395,
-     2.34,
-     2.3501
+     2.301,
+     2.34
     ],
     [
-     1798043694,
-     2.34,
-     2.34,
-     2.34,
-     2.34
+     1798043700,
+     2.32,
+     2.4299,
+     2.3195,
+     2.4291
+    ],
+    [
+     1798043998,
+     2.39,
+     2.39,
+     2.39,
+     2.39
     ]
    ],
    "news": [
@@ -722,23 +729,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 2.7253,
-   "change": 89.25694444444443,
-   "volume": 21256528,
-   "relative_volume_10d_calc": 399.5723163565685,
+   "close": 3.12,
+   "change": 116.6666666666667,
+   "volume": 22686404,
+   "relative_volume_10d_calc": 426.45059419303664,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 56436081.839999996,
+   "Value.Traded": 62677996.9712,
    "high": 3.1,
    "premarket_change": 1.3888888888888902,
    "premarket_close": 1.46,
    "premarket_volume": 4144,
-   "average_volume_10d_calc": 2170964.8,
+   "average_volume_10d_calc": 2313952.4,
    "open": 1.54,
-   "VWAP": 2.426933333333333,
+   "VWAP": 2.4628666666666668,
    "premarket_gap": 0,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 9.791281737962771,
+   "volRatio": 9.804179204377757,
    "stage": "full",
    "bars": [
     [
@@ -947,16 +954,23 @@
     [
      1798043400,
      2.7201,
-     2.7733,
+     2.82,
      2.65,
-     2.7315
+     2.759
     ],
     [
      1798043700,
      2.7253,
-     2.7253,
-     2.7253,
-     2.7253
+     3.25,
+     2.59,
+     3.12
+    ],
+    [
+     1798044000,
+     3.12,
+     3.12,
+     3.12,
+     3.12
     ]
    ],
    "news": [],
@@ -965,23 +979,23 @@
   {
    "name": "RETO",
    "description": "ReTo Eco-Solutions, Inc.",
-   "close": 6.8,
-   "change": 43.459915611814324,
-   "volume": 13243290,
-   "relative_volume_10d_calc": 17.343108019571147,
+   "close": 6.5327,
+   "change": 37.820675105485236,
+   "volume": 13743742,
+   "relative_volume_10d_calc": 17.998488449555722,
    "exchange": "NASDAQ",
    "price_52_week_high": 166800,
-   "Value.Traded": 96676017,
+   "Value.Traded": 96067382.2058,
    "high": 10.2,
    "premarket_change": 30.590717299578063,
    "premarket_close": 6.19,
    "premarket_volume": 1484927,
-   "average_volume_10d_calc": 2056524.6120000002,
+   "average_volume_10d_calc": 2106569.812,
    "open": 6.14,
-   "VWAP": 7.44,
+   "VWAP": 7.336633333333333,
    "premarket_gap": 14.978902953586495,
    "symbol": "NASDAQ:RETO",
-   "volRatio": 6.439645760971811,
+   "volRatio": 6.524228118009317,
    "stage": "full",
    "bars": [
     [
@@ -1612,14 +1626,21 @@
      7.27,
      7.42,
      6.65,
-     6.8525
+     6.8
     ],
     [
-     1798043698,
-     6.8,
-     6.8,
-     6.8,
-     6.8
+     1798043700,
+     6.8199,
+     7.24,
+     6.67,
+     6.81
+    ],
+    [
+     1798043999,
+     6.5327,
+     6.5327,
+     6.5327,
+     6.5327
     ]
    ],
    "news": [],
@@ -1628,23 +1649,23 @@
   {
    "name": "CLRO",
    "description": "ClearOne, Inc.",
-   "close": 5.61,
-   "change": 42.025316455696206,
-   "volume": 13223476,
-   "relative_volume_10d_calc": 349.296070791785,
+   "close": 5.64,
+   "change": 42.784810126582265,
+   "volume": 13308471,
+   "relative_volume_10d_calc": 351.54120055471174,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.5,
-   "Value.Traded": 76630043.42,
+   "Value.Traded": 76897001.86559999,
    "high": 6.4,
    "premarket_change": 26.19647355163727,
    "premarket_close": 5.01,
    "premarket_volume": 55316,
-   "average_volume_10d_calc": 1355551.2,
+   "average_volume_10d_calc": 1364154.2,
    "open": 5.5,
-   "VWAP": 5.705000000000001,
+   "VWAP": 5.6992,
    "premarket_gap": 0.44584382871535533,
    "symbol": "NASDAQ:CLRO",
-   "volRatio": 9.755054622798461,
+   "volRatio": 9.75584065203186,
    "stage": "full",
    "bars": [
     [
@@ -1876,14 +1897,21 @@
      5.65,
      5.6899,
      5.5,
-     5.5835
+     5.61
     ],
     [
-     1798043696,
-     5.61,
-     5.61,
-     5.61,
-     5.61
+     1798043700,
+     5.6146,
+     5.6793,
+     5.52,
+     5.6101
+    ],
+    [
+     1798043999,
+     5.64,
+     5.64,
+     5.64,
+     5.64
     ]
    ],
    "news": [
@@ -1901,23 +1929,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.475,
-   "change": 37.89682539682539,
-   "volume": 33315356,
-   "relative_volume_10d_calc": 3.324686347162484,
+   "close": 3.4458,
+   "change": 36.738095238095234,
+   "volume": 35289170,
+   "relative_volume_10d_calc": 3.5216619537757876,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
-   "Value.Traded": 113438787.17999999,
-   "high": 3.418,
+   "Value.Traded": 121218298.95,
+   "high": 3.47,
    "premarket_change": 14.682539682539685,
    "premarket_close": 2.89,
    "premarket_volume": 4582912,
-   "average_volume_10d_calc": 12374716.2,
+   "average_volume_10d_calc": 12572097.6,
    "open": 2.888,
-   "VWAP": 3.211,
+   "VWAP": 3.2383333333333333,
    "premarket_gap": 7.1428571428571495,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 2.6922117211867858,
+   "volRatio": 2.8069436877422906,
    "stage": "full",
    "bars": [
     [
@@ -2555,14 +2583,21 @@
      3.4903,
      3.5,
      3.455,
-     3.4706
+     3.475
     ],
     [
-     1798043699,
-     3.475,
-     3.475,
-     3.475,
-     3.475
+     1798043700,
+     3.4781,
+     3.495,
+     3.42,
+     3.45
+    ],
+    [
+     1798043999,
+     3.4458,
+     3.4458,
+     3.4458,
+     3.4458
     ]
    ],
    "news": [
@@ -2602,398 +2637,25 @@
    "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
   },
   {
-   "name": "MDXG",
-   "description": "MiMedx Group, Inc",
-   "close": 3.485,
-   "change": 19.349315068493155,
-   "volume": 2070494,
-   "relative_volume_10d_calc": 1.0166760895455345,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 7.13,
-   "Value.Traded": 7360606.17,
-   "high": 3.69,
-   "premarket_change": 12.328767123287667,
-   "premarket_close": 3.28,
-   "premarket_volume": 83311,
-   "average_volume_10d_calc": 2151808.7,
-   "open": 3.27,
-   "VWAP": 3.5033333333333334,
-   "premarket_gap": 9.246575342465754,
-   "symbol": "NASDAQ:MDXG",
-   "volRatio": 0.9622109995186839,
-   "stage": "early",
-   "bars": [
-    [
-     1798017300,
-     3.09,
-     3.09,
-     3.09,
-     3.09
-    ],
-    [
-     1798018200,
-     3.2164,
-     3.2164,
-     3.2164,
-     3.2164
-    ],
-    [
-     1798018500,
-     3.2358,
-     3.2358,
-     3.2358,
-     3.2358
-    ],
-    [
-     1798020300,
-     3.2494,
-     3.2494,
-     3.2494,
-     3.2494
-    ],
-    [
-     1798021200,
-     3.1,
-     3.1,
-     3.09,
-     3.09
-    ],
-    [
-     1798023300,
-     3.12,
-     3.13,
-     3.12,
-     3.12
-    ],
-    [
-     1798024800,
-     3.1,
-     3.1,
-     3.1,
-     3.1
-    ],
-    [
-     1798027200,
-     3.1,
-     3.14,
-     3.1,
-     3.14
-    ],
-    [
-     1798028100,
-     3.1208,
-     3.1208,
-     3.1208,
-     3.1208
-    ],
-    [
-     1798029300,
-     3.0663,
-     3.0663,
-     3.0663,
-     3.0663
-    ],
-    [
-     1798031100,
-     3.11,
-     3.1314,
-     3.11,
-     3.1314
-    ],
-    [
-     1798031700,
-     3.12,
-     3.12,
-     3.12,
-     3.12
-    ],
-    [
-     1798032000,
-     3.14,
-     3.14,
-     3.14,
-     3.14
-    ],
-    [
-     1798032900,
-     3.11,
-     3.14,
-     3.1,
-     3.14
-    ],
-    [
-     1798034100,
-     3.16,
-     3.16,
-     3.16,
-     3.16
-    ],
-    [
-     1798034400,
-     3.2328,
-     3.2328,
-     3.2328,
-     3.2328
-    ],
-    [
-     1798034700,
-     3.17,
-     3.17,
-     3.17,
-     3.17
-    ],
-    [
-     1798035000,
-     3.2,
-     3.2,
-     3.2,
-     3.2
-    ],
-    [
-     1798035600,
-     3.25,
-     3.25,
-     3.21,
-     3.21
-    ],
-    [
-     1798035900,
-     3.21,
-     3.29,
-     3.21,
-     3.28
-    ],
-    [
-     1798036200,
-     3.27,
-     3.69,
-     3.265,
-     3.605
-    ],
-    [
-     1798036500,
-     3.605,
-     3.605,
-     3.44,
-     3.47
-    ],
-    [
-     1798036800,
-     3.45,
-     3.54,
-     3.4401,
-     3.54
-    ],
-    [
-     1798037100,
-     3.53,
-     3.6105,
-     3.5214,
-     3.58
-    ],
-    [
-     1798037400,
-     3.6,
-     3.68,
-     3.5801,
-     3.59
-    ],
-    [
-     1798037700,
-     3.59,
-     3.61,
-     3.57,
-     3.61
-    ],
-    [
-     1798038000,
-     3.6085,
-     3.63,
-     3.585,
-     3.61
-    ],
-    [
-     1798038300,
-     3.61,
-     3.63,
-     3.585,
-     3.62
-    ],
-    [
-     1798038600,
-     3.625,
-     3.635,
-     3.59,
-     3.635
-    ],
-    [
-     1798038900,
-     3.635,
-     3.66,
-     3.605,
-     3.635
-    ],
-    [
-     1798039200,
-     3.6399,
-     3.6399,
-     3.56,
-     3.565
-    ],
-    [
-     1798039500,
-     3.5689,
-     3.6,
-     3.555,
-     3.59
-    ],
-    [
-     1798039800,
-     3.588,
-     3.61,
-     3.575,
-     3.5988
-    ],
-    [
-     1798040100,
-     3.595,
-     3.65,
-     3.575,
-     3.645
-    ],
-    [
-     1798040400,
-     3.64,
-     3.66,
-     3.62,
-     3.625
-    ],
-    [
-     1798040700,
-     3.625,
-     3.645,
-     3.605,
-     3.645
-    ],
-    [
-     1798041000,
-     3.645,
-     3.65,
-     3.625,
-     3.625
-    ],
-    [
-     1798041300,
-     3.625,
-     3.63,
-     3.605,
-     3.605
-    ],
-    [
-     1798041600,
-     3.605,
-     3.645,
-     3.605,
-     3.645
-    ],
-    [
-     1798041900,
-     3.645,
-     3.665,
-     3.6,
-     3.61
-    ],
-    [
-     1798042200,
-     3.605,
-     3.605,
-     3.58,
-     3.59
-    ],
-    [
-     1798042500,
-     3.585,
-     3.585,
-     3.55,
-     3.555
-    ],
-    [
-     1798042800,
-     3.552,
-     3.555,
-     3.5207,
-     3.5233
-    ],
-    [
-     1798043100,
-     3.522,
-     3.56,
-     3.522,
-     3.5286
-    ],
-    [
-     1798043400,
-     3.53,
-     3.53,
-     3.49,
-     3.495
-    ],
-    [
-     1798043688,
-     3.485,
-     3.485,
-     3.485,
-     3.485
-    ]
-   ],
-   "news": [
-    {
-     "title": "MiMedx Must Give up Hydrelix Distribution Rights to Acquire Sanara, FTC says",
-     "publisher": "MT Newswires",
-     "time": 1797980482,
-     "link": "https://finance.yahoo.com/healthcare/articles/mimedx-must-hydrelix-distribution-rights-230122582.html",
-     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
-     "level": "strong"
-    },
-    {
-     "title": "MIMEDX and Sanara MedTech Announce Termination of FTC Waiting Period in Connection with MIMEDX’s Proposed Acquisition of Sanara MedTech",
-     "publisher": "GlobeNewswire",
-     "time": 1797980400,
-     "link": "https://finance.yahoo.com/healthcare/articles/mimedx-sanara-medtech-announce-termination-230000857.html",
-     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
-     "level": "strong"
-    },
-    {
-     "title": "MIMEDX Announces FDA 510(k) Clearance for AXIOFILL® NXT",
-     "publisher": "GlobeNewswire",
-     "time": 1797944400,
-     "link": "https://finance.yahoo.com/healthcare/articles/mimedx-announces-fda-510-k-130000062.html",
-     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
-     "level": "strong"
-    }
-   ],
-   "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
-  },
-  {
    "name": "ALOY",
    "description": "REalloys Inc.",
-   "close": 4.935,
-   "change": 24.93670886075947,
-   "volume": 2491978,
-   "relative_volume_10d_calc": 1.1591501103342028,
+   "close": 4.945,
+   "change": 25.18987341772152,
+   "volume": 2604147,
+   "relative_volume_10d_calc": 1.211325815226492,
    "exchange": "NASDAQ",
    "price_52_week_high": 26.9,
-   "Value.Traded": 11936574.62,
+   "Value.Traded": 12538967.805000002,
    "high": 4.88,
    "premarket_change": 11.088607594936702,
    "premarket_close": 4.388,
    "premarket_volume": 247053,
-   "average_volume_10d_calc": 2234827.4,
+   "average_volume_10d_calc": 2246044.3,
    "open": 4.37,
-   "VWAP": 4.673333333333333,
+   "VWAP": 4.6816666666666675,
    "premarket_gap": 3.5443037974683462,
    "symbol": "NASDAQ:ALOY",
-   "volRatio": 1.1150650828784363,
+   "volRatio": 1.1594370600793582,
    "stage": "full",
    "bars": [
     [
@@ -3498,14 +3160,21 @@
      4.94,
      4.999,
      4.92,
-     4.9799
+     4.935
     ],
     [
-     1798043690,
-     4.935,
-     4.935,
-     4.935,
-     4.935
+     1798043700,
+     4.945,
+     5.0,
+     4.93,
+     4.9411
+    ],
+    [
+     1798043995,
+     4.945,
+     4.945,
+     4.945,
+     4.945
     ]
    ],
    "news": [
@@ -3521,25 +3190,405 @@
    "catalyst": "📰 ידיעה כללית"
   },
   {
+   "name": "MDXG",
+   "description": "MiMedx Group, Inc",
+   "close": 3.485,
+   "change": 19.349315068493155,
+   "volume": 2091990,
+   "relative_volume_10d_calc": 1.027231285175597,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 7.13,
+   "Value.Traded": 7374268.274999999,
+   "high": 3.69,
+   "premarket_change": 12.328767123287667,
+   "premarket_close": 3.28,
+   "premarket_volume": 83311,
+   "average_volume_10d_calc": 2153958.4,
+   "open": 3.27,
+   "VWAP": 3.4933333333333336,
+   "premarket_gap": 9.246575342465754,
+   "symbol": "NASDAQ:MDXG",
+   "volRatio": 0.9712304564470697,
+   "stage": "early",
+   "bars": [
+    [
+     1798017300,
+     3.09,
+     3.09,
+     3.09,
+     3.09
+    ],
+    [
+     1798018200,
+     3.2164,
+     3.2164,
+     3.2164,
+     3.2164
+    ],
+    [
+     1798018500,
+     3.2358,
+     3.2358,
+     3.2358,
+     3.2358
+    ],
+    [
+     1798020300,
+     3.2494,
+     3.2494,
+     3.2494,
+     3.2494
+    ],
+    [
+     1798021200,
+     3.1,
+     3.1,
+     3.09,
+     3.09
+    ],
+    [
+     1798023300,
+     3.12,
+     3.13,
+     3.12,
+     3.12
+    ],
+    [
+     1798024800,
+     3.1,
+     3.1,
+     3.1,
+     3.1
+    ],
+    [
+     1798027200,
+     3.1,
+     3.14,
+     3.1,
+     3.14
+    ],
+    [
+     1798028100,
+     3.1208,
+     3.1208,
+     3.1208,
+     3.1208
+    ],
+    [
+     1798029300,
+     3.0663,
+     3.0663,
+     3.0663,
+     3.0663
+    ],
+    [
+     1798031100,
+     3.11,
+     3.1314,
+     3.11,
+     3.1314
+    ],
+    [
+     1798031700,
+     3.12,
+     3.12,
+     3.12,
+     3.12
+    ],
+    [
+     1798032000,
+     3.14,
+     3.14,
+     3.14,
+     3.14
+    ],
+    [
+     1798032900,
+     3.11,
+     3.14,
+     3.1,
+     3.14
+    ],
+    [
+     1798034100,
+     3.16,
+     3.16,
+     3.16,
+     3.16
+    ],
+    [
+     1798034400,
+     3.2328,
+     3.2328,
+     3.2328,
+     3.2328
+    ],
+    [
+     1798034700,
+     3.17,
+     3.17,
+     3.17,
+     3.17
+    ],
+    [
+     1798035000,
+     3.2,
+     3.2,
+     3.2,
+     3.2
+    ],
+    [
+     1798035600,
+     3.25,
+     3.25,
+     3.21,
+     3.21
+    ],
+    [
+     1798035900,
+     3.21,
+     3.29,
+     3.21,
+     3.28
+    ],
+    [
+     1798036200,
+     3.27,
+     3.69,
+     3.265,
+     3.605
+    ],
+    [
+     1798036500,
+     3.605,
+     3.605,
+     3.44,
+     3.47
+    ],
+    [
+     1798036800,
+     3.45,
+     3.54,
+     3.4401,
+     3.54
+    ],
+    [
+     1798037100,
+     3.53,
+     3.6105,
+     3.5214,
+     3.58
+    ],
+    [
+     1798037400,
+     3.6,
+     3.68,
+     3.5801,
+     3.59
+    ],
+    [
+     1798037700,
+     3.59,
+     3.61,
+     3.57,
+     3.61
+    ],
+    [
+     1798038000,
+     3.6085,
+     3.63,
+     3.585,
+     3.61
+    ],
+    [
+     1798038300,
+     3.61,
+     3.63,
+     3.585,
+     3.62
+    ],
+    [
+     1798038600,
+     3.625,
+     3.635,
+     3.59,
+     3.635
+    ],
+    [
+     1798038900,
+     3.635,
+     3.66,
+     3.605,
+     3.635
+    ],
+    [
+     1798039200,
+     3.6399,
+     3.6399,
+     3.56,
+     3.565
+    ],
+    [
+     1798039500,
+     3.5689,
+     3.6,
+     3.555,
+     3.59
+    ],
+    [
+     1798039800,
+     3.588,
+     3.61,
+     3.575,
+     3.5988
+    ],
+    [
+     1798040100,
+     3.595,
+     3.65,
+     3.575,
+     3.645
+    ],
+    [
+     1798040400,
+     3.64,
+     3.66,
+     3.62,
+     3.625
+    ],
+    [
+     1798040700,
+     3.625,
+     3.645,
+     3.605,
+     3.645
+    ],
+    [
+     1798041000,
+     3.645,
+     3.65,
+     3.625,
+     3.625
+    ],
+    [
+     1798041300,
+     3.625,
+     3.63,
+     3.605,
+     3.605
+    ],
+    [
+     1798041600,
+     3.605,
+     3.645,
+     3.605,
+     3.645
+    ],
+    [
+     1798041900,
+     3.645,
+     3.665,
+     3.6,
+     3.61
+    ],
+    [
+     1798042200,
+     3.605,
+     3.605,
+     3.58,
+     3.59
+    ],
+    [
+     1798042500,
+     3.585,
+     3.585,
+     3.55,
+     3.555
+    ],
+    [
+     1798042800,
+     3.552,
+     3.555,
+     3.5207,
+     3.5233
+    ],
+    [
+     1798043100,
+     3.522,
+     3.56,
+     3.522,
+     3.5286
+    ],
+    [
+     1798043400,
+     3.53,
+     3.53,
+     3.485,
+     3.485
+    ],
+    [
+     1798043700,
+     3.485,
+     3.5,
+     3.4708,
+     3.485
+    ],
+    [
+     1798043989,
+     3.485,
+     3.485,
+     3.485,
+     3.485
+    ]
+   ],
+   "news": [
+    {
+     "title": "MiMedx Must Give up Hydrelix Distribution Rights to Acquire Sanara, FTC says",
+     "publisher": "MT Newswires",
+     "time": 1797980482,
+     "link": "https://finance.yahoo.com/healthcare/articles/mimedx-must-hydrelix-distribution-rights-230122582.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    },
+    {
+     "title": "MIMEDX and Sanara MedTech Announce Termination of FTC Waiting Period in Connection with MIMEDX’s Proposed Acquisition of Sanara MedTech",
+     "publisher": "GlobeNewswire",
+     "time": 1797980400,
+     "link": "https://finance.yahoo.com/healthcare/articles/mimedx-sanara-medtech-announce-termination-230000857.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    },
+    {
+     "title": "MIMEDX Announces FDA 510(k) Clearance for AXIOFILL® NXT",
+     "publisher": "GlobeNewswire",
+     "time": 1797944400,
+     "link": "https://finance.yahoo.com/healthcare/articles/mimedx-announces-fda-510-k-130000062.html",
+     "cat": "🔥 תוצאות ניסוי / FDA: זרז חזק, אבל בביוטק הזינוק נמחק לעתים קרובות",
+     "level": "strong"
+    }
+   ],
+   "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
+  },
+  {
    "name": "USAR",
    "description": "USA Rare Earth, Inc.",
-   "close": 6.75,
-   "change": 20.967741935483875,
-   "volume": 66639917,
-   "relative_volume_10d_calc": 2.1192501846904666,
+   "close": 6.785,
+   "change": 21.594982078853043,
+   "volume": 67306374,
+   "relative_volume_10d_calc": 2.1404445256188662,
    "exchange": "NASDAQ",
    "price_52_week_high": 32.8,
-   "Value.Traded": 440156651.785,
+   "Value.Traded": 441866345.31,
    "high": 6.7,
    "premarket_change": 6.989247311827951,
    "premarket_close": 5.97,
    "premarket_volume": 6857640,
-   "average_volume_10d_calc": 36277330.4,
+   "average_volume_10d_calc": 36343976.1,
    "open": 5.98,
-   "VWAP": 6.408333333333334,
+   "VWAP": 6.3950000000000005,
    "premarket_gap": 2.8673835125448055,
    "symbol": "NASDAQ:USAR",
-   "volRatio": 1.8369575783338237,
+   "volRatio": 1.8519265425116762,
    "stage": "full",
    "bars": [
     [
@@ -4180,11 +4229,18 @@
      6.745
     ],
     [
-     1798043699,
+     1798043700,
      6.75,
-     6.75,
-     6.75,
-     6.75
+     6.82,
+     6.74,
+     6.785
+    ],
+    [
+     1798043999,
+     6.785,
+     6.785,
+     6.785,
+     6.785
     ]
    ],
    "news": [
@@ -4226,23 +4282,23 @@
   {
    "name": "DUOT",
    "description": "Duos Technologies Group, Inc.",
-   "close": 3.07,
-   "change": 17.17557251908395,
-   "volume": 1699155,
-   "relative_volume_10d_calc": 1.1263657845134656,
+   "close": 3.055,
+   "change": 16.6030534351145,
+   "volume": 1716186,
+   "relative_volume_10d_calc": 1.1376555936692216,
    "exchange": "NASDAQ",
    "price_52_week_high": 15.28,
-   "Value.Traded": 5088969.225000001,
+   "Value.Traded": 5174300.79,
    "high": 3.06,
    "premarket_change": 4.961832061068698,
    "premarket_close": 2.75,
    "premarket_volume": 351341,
-   "average_volume_10d_calc": 1536337.5,
+   "average_volume_10d_calc": 1538040.6,
    "open": 2.755,
-   "VWAP": 2.927466666666666,
+   "VWAP": 2.9341333333333335,
    "premarket_gap": -1.9083969465648956,
    "symbol": "NASDAQ:DUOT",
-   "volRatio": 1.105977690448876,
+   "volRatio": 1.1158262012069122,
    "stage": "early",
    "bars": [
     [
@@ -4584,16 +4640,23 @@
     [
      1798043400,
      3.035,
-     3.07,
+     3.08,
      3.035,
-     3.065
+     3.07
     ],
     [
-     1798043695,
+     1798043700,
      3.07,
-     3.07,
-     3.07,
+     3.1,
+     3.055,
      3.07
+    ],
+    [
+     1798043997,
+     3.055,
+     3.055,
+     3.055,
+     3.055
     ]
    ],
    "news": [
@@ -4635,23 +4698,23 @@
   {
    "name": "ALM",
    "description": "Almonty Industries Inc.",
-   "close": 9.59,
-   "change": 14.850299401197598,
-   "volume": 7609160,
-   "relative_volume_10d_calc": 0.9030350620645832,
+   "close": 9.605,
+   "change": 15.029940119760488,
+   "volume": 7795237,
+   "relative_volume_10d_calc": 0.9251181901948619,
    "exchange": "NASDAQ",
    "price_52_week_high": 24.41,
-   "Value.Traded": 72661391.22,
+   "Value.Traded": 74678370.46,
    "high": 9.66,
    "premarket_change": 5.688622754491014,
    "premarket_close": 8.825,
    "premarket_volume": 352971,
-   "average_volume_10d_calc": 8571577.8,
+   "average_volume_10d_calc": 8589052.3,
    "open": 8.83,
-   "VWAP": 9.331666666666667,
+   "VWAP": 9.346666666666666,
    "premarket_gap": 2.3952095808383365,
    "symbol": "NASDAQ:ALM",
-   "volRatio": 0.887719878130255,
+   "volRatio": 0.9075782435275193,
    "stage": "early",
    "bars": [
     [
@@ -5191,14 +5254,21 @@
      9.61,
      9.62,
      9.5346,
-     9.58
+     9.59
     ],
     [
-     1798043699,
-     9.59,
-     9.59,
-     9.59,
-     9.59
+     1798043700,
+     9.585,
+     9.635,
+     9.57,
+     9.6099
+    ],
+    [
+     1798043987,
+     9.605,
+     9.605,
+     9.605,
+     9.605
     ]
    ],
    "news": [
@@ -5232,23 +5302,23 @@
   {
    "name": "DBI",
    "description": "Designer Brands Inc.",
-   "close": 4.2,
-   "change": 11.111111111111116,
-   "volume": 520815,
-   "relative_volume_10d_calc": 0.3351046785905934,
+   "close": 4.195,
+   "change": 10.978835978835999,
+   "volume": 531487,
+   "relative_volume_10d_calc": 0.3419712955849557,
    "exchange": "NYSE",
    "price_52_week_high": 9.17,
-   "Value.Traded": 2182214.85,
+   "Value.Traded": 2223291.84,
    "high": 4.21,
    "premarket_change": null,
    "premarket_close": null,
    "premarket_volume": null,
-   "average_volume_10d_calc": 1380540.1,
+   "average_volume_10d_calc": 1381647.4,
    "open": 3.82,
-   "VWAP": 4.0633333333333335,
+   "VWAP": 4.06,
    "premarket_gap": null,
    "symbol": "NYSE:DBI",
-   "volRatio": 0.37725452523979564,
+   "volRatio": 0.3846762929528909,
    "stage": "early",
    "bars": [
     [
@@ -5409,7 +5479,7 @@
      1798042800,
      4.19,
      4.195,
-     4.18,
+     4.1775,
      4.18
     ],
     [
@@ -5424,14 +5494,21 @@
      4.21,
      4.21,
      4.19,
-     4.2036
+     4.2
     ],
     [
-     1798043651,
-     4.2,
-     4.2,
+     1798043700,
+     4.21,
+     4.21,
      4.2,
      4.2
+    ],
+    [
+     1798043997,
+     4.195,
+     4.195,
+     4.195,
+     4.195
     ]
    ],
    "news": [],
@@ -5440,23 +5517,23 @@
   {
    "name": "NUAI",
    "description": "New Era Energy & Digital, Inc.",
-   "close": 5.795,
-   "change": 13.405088062622305,
-   "volume": 26769721,
-   "relative_volume_10d_calc": 2.3410323024635464,
+   "close": 5.7697,
+   "change": 12.909980430528378,
+   "volume": 26925220,
+   "relative_volume_10d_calc": 2.354630807356473,
    "exchange": "NASDAQ",
    "price_52_week_high": 9.445,
-   "Value.Traded": 151115075.045,
+   "Value.Traded": 152262119.1,
    "high": 6.45,
    "premarket_change": 17.416829745596864,
    "premarket_close": 6,
    "premarket_volume": 5826707,
-   "average_volume_10d_calc": 13300045.4,
+   "average_volume_10d_calc": 13315595.3,
    "open": 6.02,
-   "VWAP": 5.8549999999999995,
+   "VWAP": 5.858333333333333,
    "premarket_gap": 3.5225048923679,
    "symbol": "NASDAQ:NUAI",
-   "volRatio": 2.0127541068393646,
+   "volRatio": 2.022081581286869,
    "stage": "early",
    "bars": [
     [
@@ -5910,12 +5987,27 @@
     [
      1798043700,
      5.795,
-     5.795,
-     5.795,
-     5.795
+     5.8,
+     5.725,
+     5.7599
+    ],
+    [
+     1798043992,
+     5.7697,
+     5.7697,
+     5.7697,
+     5.7697
     ]
    ],
    "news": [
+    {
+     "title": "A $5.2 Billion Reason Why New Era Energy Stock Is Jumping Today",
+     "publisher": "GuruFocus.com",
+     "time": 1798043151,
+     "link": "https://finance.yahoo.com/energy/articles/5-2-billion-reason-why-162551024.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "NUAI Stock Rallies After New Era Energy Signs $5.2B AI Data Center Lease – Tenant Is ‘Likely Anthropic,’ Says Analyst",
      "publisher": "Stocktwits",
@@ -5939,433 +6031,9 @@
      "link": "https://finance.yahoo.com/technology/ai/articles/era-energy-digital-signs-5-135100579.html",
      "cat": "💬 באזז (AI / קריפטו)",
      "level": "weak"
-    },
-    {
-     "title": "New Era Energy & Digital Signs $5.2 Billion Powered Land Lease for Texas Data Center Campus",
-     "publisher": "MT Newswires",
-     "time": 1798032836,
-     "link": "https://finance.yahoo.com/energy/articles/era-energy-digital-signs-5-133356523.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
     }
    ],
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
-  },
-  {
-   "name": "SA",
-   "description": "Seabridge Gold, Inc.",
-   "close": 23.82,
-   "change": 10.68773234200744,
-   "volume": 766526,
-   "relative_volume_10d_calc": 0.9764564152793876,
-   "exchange": "NYSE",
-   "price_52_week_high": 40.055,
-   "Value.Traded": 18151335.68,
-   "high": 24.21,
-   "premarket_change": 5.71561338289963,
-   "premarket_close": 22.75,
-   "premarket_volume": 39429,
-   "average_volume_10d_calc": 795174,
-   "open": 22.62,
-   "VWAP": 23.453333333333333,
-   "premarket_gap": 4.600371747211905,
-   "symbol": "NYSE:SA",
-   "volRatio": 0.9639726651022292,
-   "stage": "early",
-   "bars": [
-    [
-     1798016400,
-     22.51,
-     22.77,
-     22.5,
-     22.77
-    ],
-    [
-     1798016700,
-     22.76,
-     22.76,
-     22.76,
-     22.76
-    ],
-    [
-     1798017300,
-     22.64,
-     22.64,
-     22.64,
-     22.64
-    ],
-    [
-     1798018800,
-     22.62,
-     22.64,
-     22.62,
-     22.64
-    ],
-    [
-     1798019400,
-     22.91,
-     23.1,
-     22.91,
-     23.0
-    ],
-    [
-     1798020000,
-     23.0,
-     23.0,
-     23.0,
-     23.0
-    ],
-    [
-     1798024200,
-     23.0,
-     23.0,
-     23.0,
-     23.0
-    ],
-    [
-     1798024500,
-     23.0,
-     23.0,
-     23.0,
-     23.0
-    ],
-    [
-     1798026300,
-     23.25,
-     23.25,
-     23.0,
-     23.0
-    ],
-    [
-     1798027200,
-     24.02,
-     24.02,
-     23.05,
-     23.5
-    ],
-    [
-     1798027500,
-     23.25,
-     23.25,
-     23.25,
-     23.25
-    ],
-    [
-     1798028400,
-     23.4,
-     23.4,
-     23.4,
-     23.4
-    ],
-    [
-     1798029000,
-     23.7,
-     23.7,
-     23.7,
-     23.7
-    ],
-    [
-     1798029300,
-     23.33,
-     23.6999,
-     23.33,
-     23.6999
-    ],
-    [
-     1798029600,
-     23.3,
-     23.5,
-     23.3,
-     23.5
-    ],
-    [
-     1798029900,
-     23.35,
-     23.4836,
-     23.35,
-     23.4836
-    ],
-    [
-     1798030200,
-     23.45,
-     23.45,
-     23.4,
-     23.4
-    ],
-    [
-     1798030500,
-     23.4759,
-     23.4759,
-     23.4,
-     23.4
-    ],
-    [
-     1798030800,
-     23.33,
-     23.33,
-     23.33,
-     23.33
-    ],
-    [
-     1798031100,
-     23.33,
-     23.33,
-     23.19,
-     23.19
-    ],
-    [
-     1798031400,
-     23.38,
-     23.38,
-     23.3594,
-     23.3594
-    ],
-    [
-     1798032600,
-     23.1295,
-     23.1295,
-     23.1295,
-     23.1295
-    ],
-    [
-     1798032900,
-     23.1,
-     23.1,
-     23.1,
-     23.1
-    ],
-    [
-     1798033500,
-     23.01,
-     23.05,
-     22.96,
-     22.96
-    ],
-    [
-     1798035000,
-     22.78,
-     22.81,
-     22.78,
-     22.81
-    ],
-    [
-     1798036200,
-     22.62,
-     23.23,
-     22.47,
-     23.03
-    ],
-    [
-     1798036500,
-     23.05,
-     23.2,
-     22.96,
-     23.13
-    ],
-    [
-     1798036800,
-     23.12,
-     23.49,
-     23.12,
-     23.425
-    ],
-    [
-     1798037100,
-     23.49,
-     23.67,
-     23.39,
-     23.62
-    ],
-    [
-     1798037400,
-     23.59,
-     23.7,
-     23.4801,
-     23.66
-    ],
-    [
-     1798037700,
-     23.66,
-     23.77,
-     23.5601,
-     23.75
-    ],
-    [
-     1798038000,
-     23.78,
-     24.21,
-     23.75,
-     24.155
-    ],
-    [
-     1798038300,
-     24.155,
-     24.155,
-     23.77,
-     23.77
-    ],
-    [
-     1798038600,
-     23.77,
-     23.9,
-     23.7414,
-     23.82
-    ],
-    [
-     1798038900,
-     23.82,
-     23.9125,
-     23.74,
-     23.7903
-    ],
-    [
-     1798039200,
-     23.8,
-     23.8,
-     23.62,
-     23.76
-    ],
-    [
-     1798039500,
-     23.735,
-     23.8,
-     23.72,
-     23.74
-    ],
-    [
-     1798039800,
-     23.77,
-     23.98,
-     23.77,
-     23.8972
-    ],
-    [
-     1798040100,
-     23.87,
-     23.89,
-     23.84,
-     23.87
-    ],
-    [
-     1798040400,
-     23.86,
-     24.01,
-     23.86,
-     24.005
-    ],
-    [
-     1798040700,
-     24.01,
-     24.0599,
-     23.7801,
-     23.7902
-    ],
-    [
-     1798041000,
-     23.84,
-     23.95,
-     23.79,
-     23.9
-    ],
-    [
-     1798041300,
-     23.8786,
-     23.89,
-     23.79,
-     23.815
-    ],
-    [
-     1798041600,
-     23.805,
-     23.89,
-     23.805,
-     23.89
-    ],
-    [
-     1798041900,
-     23.905,
-     23.97,
-     23.87,
-     23.89
-    ],
-    [
-     1798042200,
-     23.89,
-     23.89,
-     23.8,
-     23.8
-    ],
-    [
-     1798042500,
-     23.8,
-     23.8,
-     23.62,
-     23.69
-    ],
-    [
-     1798042800,
-     23.6626,
-     23.71,
-     23.61,
-     23.63
-    ],
-    [
-     1798043100,
-     23.635,
-     23.725,
-     23.635,
-     23.71
-    ],
-    [
-     1798043400,
-     23.65,
-     23.79,
-     23.645,
-     23.77
-    ],
-    [
-     1798043697,
-     23.82,
-     23.82,
-     23.82,
-     23.82
-    ]
-   ],
-   "news": [
-    {
-     "title": "S&P/TSX Composite Index Advances Mid-Morning Wednesday as Utilities, Base Metals Shares Climb",
-     "publisher": "MT Newswires",
-     "time": 1798040755,
-     "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-advances-154555140.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Seabridge Gold Gets Regulatory Certainty to Advance KSM Project in British Columbia",
-     "publisher": "MT Newswires",
-     "time": 1798032595,
-     "link": "https://finance.yahoo.com/markets/commodities/articles/seabridge-gold-gets-regulatory-certainty-132955797.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Province's Failure to Follow B.C. Supreme Court-ordered Consultation on Seabridge's KSM Mine Means New Legal Challenge from TSKLH",
-     "publisher": "CNW Group",
-     "time": 1798030800,
-     "link": "https://finance.yahoo.com/energy/articles/provinces-failure-b-c-supreme-130000205.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    },
-    {
-     "title": "Seabridge Gold Inc. (TSX:SEA) KSM Project Reconfirmed as Substantially Started by BC Environmental Assessment Office",
-     "publisher": "CanadianMarkets.news",
-     "time": 1798029140,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-inc-tsx-sea-123220555.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    }
-   ],
-   "catalyst": "⚠️ הנפקה / דילול מניות: בדרך כלל לוחץ את המחיר למטה"
   }
  ]
 }
