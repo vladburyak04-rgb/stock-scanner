@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T14:50:00+00:00",
+ "at": "2026-12-24T14:55:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -21,21 +21,21 @@
    "description": "XPLR Infrastructure, LP",
    "close": 10.785,
    "change": 95.7350272232305,
-   "volume": 11154588,
-   "relative_volume_10d_calc": 3.5868294475329403,
+   "volume": 13015753,
+   "relative_volume_10d_calc": 4.185299012587037,
    "exchange": "NYSE",
    "price_52_week_high": 13.25,
-   "Value.Traded": 120636869.22,
+   "Value.Traded": 140570132.4,
    "high": 10.86,
    "premarket_change": 97.09618874773139,
    "premarket_close": 10.86,
    "premarket_volume": 8263600,
-   "average_volume_10d_calc": 4082824,
+   "average_volume_10d_calc": 4268940.5,
    "open": 10.85,
-   "VWAP": 10.825000000000001,
+   "VWAP": 10.816666666666666,
    "premarket_gap": 1.0889292196007352,
    "symbol": "NYSE:XIFR",
-   "volRatio": 2.7320766214757235,
+   "volRatio": 3.0489422375411417,
    "stage": "full",
    "bars": [
     [
@@ -218,10 +218,17 @@
      10.775,
      10.79,
      10.7701,
-     10.79
+     10.785
     ],
     [
-     1798123798,
+     1798123800,
+     10.785,
+     10.8,
+     10.78,
+     10.785
+    ],
+    [
+     1798124097,
      10.785,
      10.785,
      10.785,
@@ -267,23 +274,23 @@
   {
    "name": "JUNS",
    "description": "Jupiter Neurosciences, Inc.",
-   "close": 4.1235,
-   "change": 40.255102040816325,
-   "volume": 16919193,
-   "relative_volume_10d_calc": 0.7827751151102114,
+   "close": 4.031,
+   "change": 37.10884353741495,
+   "volume": 19362996,
+   "relative_volume_10d_calc": 0.8958389104479488,
    "exchange": "NASDAQ",
    "price_52_week_high": 90.00023968,
-   "Value.Traded": 70207883.27280001,
-   "high": 4.29,
+   "Value.Traded": 85330787.0724,
+   "high": 4.489,
    "premarket_change": 36.054421768707485,
    "premarket_close": 4,
    "premarket_volume": 12799731,
-   "average_volume_10d_calc": 19425012.2,
+   "average_volume_10d_calc": 19669392.5,
    "open": 4.005,
-   "VWAP": 4.126533333333334,
+   "VWAP": 4.2786333333333335,
    "premarket_gap": 3.0612244897959133,
    "symbol": "NASDAQ:JUNS",
-   "volRatio": 0.8710003796033652,
+   "volRatio": 0.9844226759926622,
    "stage": "full",
    "bars": [
     [
@@ -659,10 +666,17 @@
     ],
     [
      1798123800,
-     4.1235,
-     4.1235,
-     4.1235,
-     4.1235
+     4.1465,
+     4.1599,
+     3.98,
+     4.0403
+    ],
+    [
+     1798124100,
+     4.031,
+     4.031,
+     4.031,
+     4.031
     ]
    ],
    "news": [],
@@ -671,23 +685,23 @@
   {
    "name": "RGP",
    "description": "Resources Connection, Inc.",
-   "close": 2.7492,
-   "change": 36.09900990099011,
-   "volume": 3634663,
-   "relative_volume_10d_calc": 3.0632831849434647,
+   "close": 2.715,
+   "change": 34.405940594059395,
+   "volume": 3974070,
+   "relative_volume_10d_calc": 3.3493343968308134,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.3,
-   "Value.Traded": 10140709.77,
+   "Value.Traded": 10988303.55,
    "high": 2.92,
    "premarket_change": 34.15841584158416,
    "premarket_close": 2.71,
    "premarket_volume": 1685959,
-   "average_volume_10d_calc": 1524665,
+   "average_volume_10d_calc": 1558605.7,
    "open": 2.7188,
-   "VWAP": 2.8066666666666666,
+   "VWAP": 2.7983333333333333,
    "premarket_gap": 26.237623762376227,
    "symbol": "NASDAQ:RGP",
-   "volRatio": 2.3839092521963843,
+   "volRatio": 2.549759698684536,
    "stage": "full",
    "bars": [
     [
@@ -1178,14 +1192,21 @@
      2.755,
      2.78,
      2.74,
-     2.7509
+     2.745
     ],
     [
-     1798123786,
-     2.7492,
-     2.7492,
-     2.7492,
-     2.7492
+     1798123800,
+     2.7498,
+     2.75,
+     2.66,
+     2.7272
+    ],
+    [
+     1798124099,
+     2.715,
+     2.715,
+     2.715,
+     2.715
     ]
    ],
    "news": [
@@ -1227,23 +1248,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 3.7,
-   "change": 31.672597864768683,
-   "volume": 14294810,
-   "relative_volume_10d_calc": 2.100797408338397,
+   "close": 3.7361,
+   "change": 32.957295373665474,
+   "volume": 14496430,
+   "relative_volume_10d_calc": 2.13179718398583,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 52927963.506,
+   "Value.Traded": 54403804.123500004,
    "high": 3.92,
    "premarket_change": 34.163701067615655,
    "premarket_close": 3.77,
    "premarket_volume": 11172154,
-   "average_volume_10d_calc": 8226754,
+   "average_volume_10d_calc": 8246916,
    "open": 3.7913,
-   "VWAP": 3.7575333333333334,
+   "VWAP": 3.776666666666667,
    "premarket_gap": 12.811387900355866,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 1.737600273449285,
+   "volRatio": 1.7578001279508606,
    "stage": "full",
    "bars": [
     [
@@ -1734,14 +1755,21 @@
      3.7546,
      3.78,
      3.66,
-     3.68
+     3.7
     ],
     [
-     1798123796,
-     3.7,
-     3.7,
-     3.7,
-     3.7
+     1798123800,
+     3.69,
+     3.715,
+     3.6604,
+     3.71
+    ],
+    [
+     1798124098,
+     3.7361,
+     3.7361,
+     3.7361,
+     3.7361
     ]
    ],
    "news": [
@@ -1759,23 +1787,23 @@
   {
    "name": "CMRC",
    "description": "Commerce.com, Inc. - Series 1",
-   "close": 4.105,
-   "change": 26.30769230769232,
-   "volume": 8332415,
-   "relative_volume_10d_calc": 13.280275172466514,
+   "close": 4.1088,
+   "change": 26.42461538461538,
+   "volume": 9094180,
+   "relative_volume_10d_calc": 14.450430607227402,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.39,
-   "Value.Traded": 34541050.5,
+   "Value.Traded": 37493427.46,
    "high": 4.13,
    "premarket_change": 26.769230769230774,
    "premarket_close": 4.12,
    "premarket_volume": 7323128,
-   "average_volume_10d_calc": 1413779.8,
+   "average_volume_10d_calc": 1489956.3,
    "open": 4.12,
-   "VWAP": 4.125,
+   "VWAP": 4.118333333333333,
    "premarket_gap": 25.538461538461544,
    "symbol": "NASDAQ:CMRC",
-   "volRatio": 5.893714848663136,
+   "volRatio": 6.103655523319711,
    "stage": "full",
    "bars": [
     [
@@ -2150,11 +2178,18 @@
      4.105
     ],
     [
-     1798123783,
+     1798123800,
      4.105,
-     4.105,
-     4.105,
+     4.11,
+     4.1001,
      4.105
+    ],
+    [
+     1798124074,
+     4.1088,
+     4.1088,
+     4.1088,
+     4.1088
     ]
    ],
    "news": [
@@ -2172,23 +2207,23 @@
   {
    "name": "QXL",
    "description": "Quantum X Labs Inc.",
-   "close": 3.899,
-   "change": 13.673469387755087,
-   "volume": 3351226,
-   "relative_volume_10d_calc": 5.529372418129641,
+   "close": 3.795,
+   "change": 10.641399416909604,
+   "volume": 3605813,
+   "relative_volume_10d_calc": 5.94942953627517,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.7,
-   "Value.Traded": 13186739.1874,
+   "Value.Traded": 13990554.44,
    "high": 4.12,
    "premarket_change": 17.201166180757998,
    "premarket_close": 4.02,
    "premarket_volume": 2409244,
-   "average_volume_10d_calc": 854716.5,
+   "average_volume_10d_calc": 880175.2,
    "open": 4.03,
-   "VWAP": 3.9882999999999997,
+   "VWAP": 3.933666666666667,
    "premarket_gap": -1.4577259475218736,
    "symbol": "NASDAQ:QXL",
-   "volRatio": 3.920862648609217,
+   "volRatio": 4.096699157167801,
    "stage": "early",
    "bars": [
     [
@@ -2385,14 +2420,21 @@
      3.9,
      3.9337,
      3.83,
-     3.87
+     3.899
     ],
     [
-     1798123799,
-     3.899,
-     3.899,
-     3.899,
-     3.899
+     1798123800,
+     3.86,
+     3.9016,
+     3.7408,
+     3.7672
+    ],
+    [
+     1798124099,
+     3.795,
+     3.795,
+     3.795,
+     3.795
     ]
    ],
    "news": [
