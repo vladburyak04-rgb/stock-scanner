@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T15:45:00+00:00",
+ "at": "2026-12-24T15:50:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 4.285,
-   "change": 129.14438502673798,
-   "volume": 7667090,
-   "relative_volume_10d_calc": 382.12002686173895,
+   "close": 4.9695,
+   "change": 165.74866310160425,
+   "volume": 9242097,
+   "relative_volume_10d_calc": 464.1823317424759,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
-   "Value.Traded": 34214456.699999996,
+   "Value.Traded": 39556522.864,
    "high": 4.98,
    "premarket_change": 7.486631016042764,
    "premarket_close": 2.01,
    "premarket_volume": 903,
-   "average_volume_10d_calc": 784254,
+   "average_volume_10d_calc": 941754.7,
    "open": 2.0,
-   "VWAP": 3.866666666666667,
+   "VWAP": 3.7083333333333335,
    "premarket_gap": 4.812834224598923,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 9.7762842140429,
+   "volRatio": 9.81369883261533,
    "stage": "full",
    "bars": [
     [
@@ -160,9 +160,16 @@
     [
      1798127100,
      4.285,
-     4.285,
-     4.285,
-     4.285
+     5.2682,
+     4.12,
+     4.9561
+    ],
+    [
+     1798127400,
+     4.9695,
+     4.9695,
+     4.9695,
+     4.9695
     ]
    ],
    "news": [],
@@ -171,23 +178,23 @@
   {
    "name": "XIFR",
    "description": "XPLR Infrastructure, LP",
-   "close": 10.805,
-   "change": 96.09800362976407,
-   "volume": 18174827,
-   "relative_volume_10d_calc": 5.842107241576114,
+   "close": 10.8229,
+   "change": 96.42286751361165,
+   "volume": 18894305,
+   "relative_volume_10d_calc": 6.073018840216071,
    "exchange": "NYSE",
    "price_52_week_high": 13.25,
-   "Value.Traded": 196307595.49,
+   "Value.Traded": 204255594.06,
    "high": 10.86,
    "premarket_change": 97.09618874773139,
    "premarket_close": 10.86,
    "premarket_volume": 8263600,
-   "average_volume_10d_calc": 4784847.9,
+   "average_volume_10d_calc": 4856795.7,
    "open": 10.85,
-   "VWAP": 10.805,
+   "VWAP": 10.809233333333333,
    "premarket_gap": 1.0889292196007352,
    "symbol": "NYSE:XIFR",
-   "volRatio": 3.7984126935361933,
+   "volRatio": 3.89028202277481,
    "stage": "full",
    "bars": [
     [
@@ -450,11 +457,18 @@
      10.805
     ],
     [
-     1798127099,
+     1798127100,
      10.805,
-     10.805,
-     10.805,
-     10.805
+     10.8367,
+     10.8,
+     10.835
+    ],
+    [
+     1798127398,
+     10.8229,
+     10.8229,
+     10.8229,
+     10.8229
     ]
    ],
    "news": [
@@ -494,170 +508,25 @@
    "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
   },
   {
-   "name": "NUCL",
-   "description": "Eagle Nuclear Energy Corp.",
-   "close": 3.38,
-   "change": 41.42259414225939,
-   "volume": 1502998,
-   "relative_volume_10d_calc": 2.244102541438312,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 14.22,
-   "Value.Traded": 5097417.717,
-   "high": 3.43,
-   "premarket_change": 0,
-   "premarket_close": 2.39,
-   "premarket_volume": 500,
-   "average_volume_10d_calc": 806268.9,
-   "open": 2.38,
-   "VWAP": 3.067166666666667,
-   "premarket_gap": 0,
-   "symbol": "NASDAQ:NUCL",
-   "volRatio": 1.8641398669848235,
-   "stage": "full",
-   "bars": [
-    [
-     1798109400,
-     2.39,
-     2.39,
-     2.39,
-     2.39
-    ],
-    [
-     1798122600,
-     2.38,
-     2.57,
-     2.38,
-     2.5
-    ],
-    [
-     1798122900,
-     2.53,
-     2.85,
-     2.53,
-     2.7626
-    ],
-    [
-     1798123200,
-     2.76,
-     3.0885,
-     2.76,
-     3.03
-    ],
-    [
-     1798123500,
-     3.025,
-     3.3299,
-     2.9701,
-     3.0188
-    ],
-    [
-     1798123800,
-     3.0288,
-     3.05,
-     2.9101,
-     2.94
-    ],
-    [
-     1798124100,
-     2.96,
-     3.135,
-     2.9001,
-     3.05
-    ],
-    [
-     1798124400,
-     3.05,
-     3.09,
-     3.0141,
-     3.04
-    ],
-    [
-     1798124700,
-     3.04,
-     3.2292,
-     3.04,
-     3.215
-    ],
-    [
-     1798125000,
-     3.23,
-     3.31,
-     3.17,
-     3.3086
-    ],
-    [
-     1798125300,
-     3.3076,
-     3.33,
-     3.1813,
-     3.23
-    ],
-    [
-     1798125600,
-     3.23,
-     3.3699,
-     3.22,
-     3.3485
-    ],
-    [
-     1798125900,
-     3.34,
-     3.43,
-     3.3214,
-     3.41
-    ],
-    [
-     1798126200,
-     3.37,
-     3.392,
-     3.1,
-     3.2401
-    ],
-    [
-     1798126500,
-     3.245,
-     3.25,
-     3.22,
-     3.25
-    ],
-    [
-     1798126800,
-     3.245,
-     3.335,
-     3.235,
-     3.31
-    ],
-    [
-     1798127099,
-     3.38,
-     3.38,
-     3.38,
-     3.38
-    ]
-   ],
-   "news": [],
-   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
-  },
-  {
    "name": "RGP",
    "description": "Resources Connection, Inc.",
-   "close": 2.8901,
-   "change": 43.07425742574256,
-   "volume": 6097439,
-   "relative_volume_10d_calc": 5.129754081097133,
+   "close": 2.96,
+   "change": 46.53465346534653,
+   "volume": 6217199,
+   "relative_volume_10d_calc": 5.226097580894398,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.3,
-   "Value.Traded": 17089299.0891,
+   "Value.Traded": 17517534.025000002,
    "high": 2.92,
    "premarket_change": 34.15841584158416,
    "premarket_close": 2.71,
    "premarket_volume": 1685959,
-   "average_volume_10d_calc": 1770942.6,
+   "average_volume_10d_calc": 1782918.6,
    "open": 2.7188,
-   "VWAP": 2.7966333333333337,
+   "VWAP": 2.806666666666666,
    "premarket_gap": 26.237623762376227,
    "symbol": "NASDAQ:RGP",
-   "volRatio": 3.4430472224226802,
+   "volRatio": 3.487090773521573,
    "stage": "full",
    "bars": [
     [
@@ -1225,14 +1094,21 @@
      2.8992,
      2.9,
      2.88,
-     2.895
+     2.8901
     ],
     [
-     1798127099,
-     2.8901,
-     2.8901,
-     2.8901,
-     2.8901
+     1798127100,
+     2.8989,
+     2.97,
+     2.89,
+     2.9586
+    ],
+    [
+     1798127398,
+     2.96,
+     2.96,
+     2.96,
+     2.96
     ]
    ],
    "news": [
@@ -1274,23 +1150,23 @@
   {
    "name": "JUNS",
    "description": "Jupiter Neurosciences, Inc.",
-   "close": 3.9616,
-   "change": 34.74829931972789,
-   "volume": 25281605,
-   "relative_volume_10d_calc": 1.1696663820813378,
+   "close": 4.0397,
+   "change": 37.4047619047619,
+   "volume": 25431727,
+   "relative_volume_10d_calc": 1.1761968977993837,
    "exchange": "NASDAQ",
    "price_52_week_high": 90.00023968,
-   "Value.Traded": 102896132.35000001,
+   "Value.Traded": 103470625.06,
    "high": 4.489,
    "premarket_change": 36.054421768707485,
    "premarket_close": 4,
    "premarket_volume": 12799731,
-   "average_volume_10d_calc": 20261253.4,
+   "average_volume_10d_calc": 20276265.6,
    "open": 4.005,
-   "VWAP": 4.123,
+   "VWAP": 4.103,
    "premarket_gap": 3.0612244897959133,
    "symbol": "NASDAQ:JUNS",
-   "volRatio": 1.2477808998726605,
+   "volRatio": 1.2542608930906882,
    "stage": "full",
    "bars": [
     [
@@ -1739,49 +1615,199 @@
      4.075,
      4.1,
      3.92,
-     3.96
+     3.9616
     ],
     [
-     1798127096,
-     3.9616,
-     3.9616,
-     3.9616,
-     3.9616
+     1798127100,
+     3.97,
+     4.04,
+     3.97,
+     4.0292
+    ],
+    [
+     1798127396,
+     4.0397,
+     4.0397,
+     4.0397,
+     4.0397
     ]
    ],
-   "news": [
-    {
-     "title": "BC-Most Active Stocks",
-     "publisher": "Associated Press",
-     "time": 1798126218,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018665.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    }
+   "news": [],
+   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
+  },
+  {
+   "name": "NUCL",
+   "description": "Eagle Nuclear Energy Corp.",
+   "close": 3.25,
+   "change": 35.98326359832635,
+   "volume": 1757519,
+   "relative_volume_10d_calc": 2.6241238208740936,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 14.22,
+   "Value.Traded": 5711936.75,
+   "high": 3.43,
+   "premarket_change": 0,
+   "premarket_close": 2.39,
+   "premarket_volume": 500,
+   "average_volume_10d_calc": 831721,
+   "open": 2.38,
+   "VWAP": 3.02,
+   "premarket_gap": 0,
+   "symbol": "NASDAQ:NUCL",
+   "volRatio": 2.1131112476419376,
+   "stage": "full",
+   "bars": [
+    [
+     1798109400,
+     2.39,
+     2.39,
+     2.39,
+     2.39
+    ],
+    [
+     1798122600,
+     2.38,
+     2.57,
+     2.38,
+     2.5
+    ],
+    [
+     1798122900,
+     2.53,
+     2.85,
+     2.53,
+     2.7626
+    ],
+    [
+     1798123200,
+     2.76,
+     3.0885,
+     2.76,
+     3.03
+    ],
+    [
+     1798123500,
+     3.025,
+     3.3299,
+     2.9701,
+     3.0188
+    ],
+    [
+     1798123800,
+     3.0288,
+     3.05,
+     2.9101,
+     2.94
+    ],
+    [
+     1798124100,
+     2.96,
+     3.135,
+     2.9001,
+     3.05
+    ],
+    [
+     1798124400,
+     3.05,
+     3.09,
+     3.0141,
+     3.04
+    ],
+    [
+     1798124700,
+     3.04,
+     3.2292,
+     3.04,
+     3.215
+    ],
+    [
+     1798125000,
+     3.23,
+     3.31,
+     3.17,
+     3.3086
+    ],
+    [
+     1798125300,
+     3.3076,
+     3.33,
+     3.1813,
+     3.23
+    ],
+    [
+     1798125600,
+     3.23,
+     3.3699,
+     3.22,
+     3.3485
+    ],
+    [
+     1798125900,
+     3.34,
+     3.43,
+     3.3214,
+     3.41
+    ],
+    [
+     1798126200,
+     3.37,
+     3.392,
+     3.1,
+     3.2401
+    ],
+    [
+     1798126500,
+     3.245,
+     3.25,
+     3.22,
+     3.25
+    ],
+    [
+     1798126800,
+     3.245,
+     3.39,
+     3.235,
+     3.38
+    ],
+    [
+     1798127100,
+     3.3627,
+     3.39,
+     3.18,
+     3.26
+    ],
+    [
+     1798127399,
+     3.25,
+     3.25,
+     3.25,
+     3.25
+    ]
    ],
-   "catalyst": "📰 ידיעה כללית"
+   "news": [],
+   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
   },
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 3.38,
-   "change": 20.284697508896787,
-   "volume": 16123207,
-   "relative_volume_10d_calc": 2.367920545624974,
+   "close": 3.3102,
+   "change": 17.800711743772247,
+   "volume": 16172656,
+   "relative_volume_10d_calc": 2.3762819627090352,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 58971534.06,
+   "Value.Traded": 58696306.6136,
    "high": 4.04,
    "premarket_change": 34.163701067615655,
    "premarket_close": 3.77,
    "premarket_volume": 11172154,
-   "average_volume_10d_calc": 8409593.7,
+   "average_volume_10d_calc": 8414538.6,
    "open": 3.7913,
    "VWAP": 3.73,
    "premarket_gap": 12.811387900355866,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 1.9172397115927255,
-   "stage": "full",
+   "volRatio": 1.9219896382672723,
+   "stage": "early",
    "bars": [
     [
      1798102800,
@@ -2353,9 +2379,16 @@
     [
      1798127100,
      3.38,
-     3.38,
-     3.38,
-     3.38
+     3.397,
+     3.1886,
+     3.2909
+    ],
+    [
+     1798127399,
+     3.3102,
+     3.3102,
+     3.3102,
+     3.3102
     ]
    ],
    "news": [
@@ -2373,23 +2406,23 @@
   {
    "name": "CMRC",
    "description": "Commerce.com, Inc. - Series 1",
-   "close": 4.1161,
-   "change": 26.64923076923078,
-   "volume": 20545558,
-   "relative_volume_10d_calc": 32.584677418075835,
+   "close": 4.12,
+   "change": 26.769230769230766,
+   "volume": 20603416,
+   "relative_volume_10d_calc": 32.676438579590894,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.39,
-   "Value.Traded": 84647698.96000001,
+   "Value.Traded": 84886073.92,
    "high": 4.13,
    "premarket_change": 26.769230769230774,
    "premarket_close": 4.12,
    "premarket_volume": 7323128,
-   "average_volume_10d_calc": 2635094.1,
+   "average_volume_10d_calc": 2640879.9,
    "open": 4.12,
    "VWAP": 4.116666666666667,
    "premarket_gap": 25.538461538461544,
    "symbol": "NASDAQ:CMRC",
-   "volRatio": 7.796897272093623,
+   "volRatio": 7.80172396328966,
    "stage": "full",
    "bars": [
     [
@@ -2838,14 +2871,21 @@
      4.12,
      4.12,
      4.115,
+     4.1161
+    ],
+    [
+     1798127100,
+     4.12,
+     4.12,
+     4.1101,
      4.12
     ],
     [
-     1798127093,
-     4.1161,
-     4.1161,
-     4.1161,
-     4.1161
+     1798127399,
+     4.12,
+     4.12,
+     4.12,
+     4.12
     ]
    ],
    "news": [
@@ -2863,24 +2903,24 @@
   {
    "name": "AGLT",
    "description": "Agility Robotics, Inc.",
-   "close": 17.325,
-   "change": 19.15405777166437,
-   "volume": 5746310,
-   "relative_volume_10d_calc": 0.7787969190851292,
+   "close": 17.53,
+   "change": 20.5639614855571,
+   "volume": 6174404,
+   "relative_volume_10d_calc": 0.8342699918859594,
    "exchange": "NASDAQ",
    "price_52_week_high": 19.69,
-   "Value.Traded": 100330572.60000001,
+   "Value.Traded": 106492139.5,
    "high": 18.27,
    "premarket_change": 5.708390646492435,
    "premarket_close": 15.37,
    "premarket_volume": 133132,
-   "average_volume_10d_calc": 7649129.2,
+   "average_volume_10d_calc": 7691938.6,
    "open": 15.31,
-   "VWAP": 17.0036,
+   "VWAP": 16.966933333333333,
    "premarket_gap": 4.5392022008253115,
    "symbol": "NASDAQ:AGLT",
-   "volRatio": 0.7512371473605126,
-   "stage": "early",
+   "volRatio": 0.8027110356809141,
+   "stage": "full",
    "bars": [
     [
      1798102800,
@@ -3368,16 +3408,23 @@
     [
      1798126800,
      17.27,
-     17.33,
+     17.36,
      17.2,
-     17.28
+     17.325
     ],
     [
-     1798127099,
-     17.325,
-     17.325,
-     17.325,
-     17.325
+     1798127100,
+     17.3229,
+     17.59,
+     17.22,
+     17.555
+    ],
+    [
+     1798127399,
+     17.53,
+     17.53,
+     17.53,
+     17.53
     ]
    ],
    "news": [
@@ -3419,23 +3466,23 @@
   {
    "name": "QXL",
    "description": "Quantum X Labs Inc.",
-   "close": 3.8684,
-   "change": 12.781341107871702,
-   "volume": 4387611,
-   "relative_volume_10d_calc": 7.232487417854923,
+   "close": 4.01,
+   "change": 16.90962099125364,
+   "volume": 4414100,
+   "relative_volume_10d_calc": 7.275830088284148,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.7,
-   "Value.Traded": 17183104.4,
+   "Value.Traded": 16889204.62,
    "high": 4.12,
    "premarket_change": 17.201166180757998,
    "premarket_close": 4.02,
    "premarket_volume": 2409244,
-   "average_volume_10d_calc": 958355,
+   "average_volume_10d_calc": 961003.9,
    "open": 4.03,
-   "VWAP": 3.886666666666667,
+   "VWAP": 3.8866666666666663,
    "premarket_gap": -1.4577259475218736,
    "symbol": "NASDAQ:QXL",
-   "volRatio": 4.578273186867079,
+   "volRatio": 4.593217571749709,
    "stage": "early",
    "bars": [
     [
@@ -3707,16 +3754,23 @@
     [
      1798126800,
      3.845,
-     3.86,
+     3.8684,
      3.83,
-     3.8535
+     3.8684
     ],
     [
-     1798127086,
-     3.8684,
-     3.8684,
-     3.8684,
-     3.8684
+     1798127100,
+     3.87,
+     4.09,
+     3.87,
+     4.01
+    ],
+    [
+     1798127377,
+     4.01,
+     4.01,
+     4.01,
+     4.01
     ]
    ],
    "news": [
