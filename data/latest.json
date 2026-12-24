@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T19:50:01+00:00",
+ "at": "2026-12-24T19:55:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 3.72,
-   "change": 98.93048128342245,
-   "volume": 33065924,
-   "relative_volume_10d_calc": 1695.0597981268552,
+   "close": 3.84,
+   "change": 105.34759358288768,
+   "volume": 33068782,
+   "relative_volume_10d_calc": 1695.2137404971472,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
-   "Value.Traded": 140200009.6,
+   "Value.Traded": 140212742.32,
    "high": 5.75,
    "premarket_change": 7.486631016042764,
    "premarket_close": 2.01,
    "premarket_volume": 903,
-   "average_volume_10d_calc": 3324137.4,
+   "average_volume_10d_calc": 3324423.2,
    "open": 2.0,
    "VWAP": 3.9800000000000004,
    "premarket_gap": 4.812834224598923,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 9.947219389908492,
+   "volRatio": 9.947223927447022,
    "stage": "full",
    "bars": [
     [
@@ -496,9 +496,16 @@
     [
      1798141500,
      3.72,
-     3.72,
-     3.72,
-     3.72
+     3.73,
+     3.68,
+     3.68
+    ],
+    [
+     1798141800,
+     3.7001,
+     3.86,
+     3.7001,
+     3.84
     ]
    ],
    "news": [],
@@ -507,23 +514,23 @@
   {
    "name": "XIFR",
    "description": "XPLR Infrastructure, LP",
-   "close": 10.76,
-   "change": 95.28130671506352,
-   "volume": 27802639,
-   "relative_volume_10d_calc": 8.940117222108766,
+   "close": 10.7514,
+   "change": 95.12522686025409,
+   "volume": 27802686,
+   "relative_volume_10d_calc": 8.9401326568172,
    "exchange": "NYSE",
    "price_52_week_high": 13.25,
-   "Value.Traded": 299712448.41999996,
+   "Value.Traded": 299712965.85999995,
    "high": 10.86,
    "premarket_change": 97.09618874773139,
    "premarket_close": 10.86,
    "premarket_volume": 8263600,
-   "average_volume_10d_calc": 5747629.1,
+   "average_volume_10d_calc": 5747633.8,
    "open": 10.85,
    "VWAP": 10.796666666666667,
    "premarket_gap": 1.0889292196007352,
    "symbol": "NYSE:XIFR",
-   "volRatio": 4.837236104883664,
+   "volRatio": 4.837240326619278,
    "stage": "full",
    "bars": [
     [
@@ -1068,9 +1075,16 @@
     [
      1798141200,
      10.76,
+     10.7667,
      10.76,
-     10.76,
-     10.76
+     10.7667
+    ],
+    [
+     1798141800,
+     10.7699,
+     10.7699,
+     10.7514,
+     10.7514
     ]
    ],
    "news": [
@@ -1112,23 +1126,23 @@
   {
    "name": "NUCL",
    "description": "Eagle Nuclear Energy Corp.",
-   "close": 3.68,
-   "change": 53.97489539748954,
-   "volume": 8026305,
-   "relative_volume_10d_calc": 11.983949046411926,
+   "close": 3.66,
+   "change": 53.13807531380752,
+   "volume": 8028004,
+   "relative_volume_10d_calc": 11.986485796439473,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.22,
-   "Value.Traded": 28413119.7,
+   "Value.Traded": 28419134.16,
    "high": 4.05,
    "premarket_change": 0,
    "premarket_close": 2.39,
    "premarket_volume": 500,
-   "average_volume_10d_calc": 1458599.6,
+   "average_volume_10d_calc": 1458769.5,
    "open": 2.38,
    "VWAP": 3.323333333333333,
    "premarket_gap": 0,
    "symbol": "NASDAQ:NUCL",
-   "volRatio": 5.502747292677167,
+   "volRatio": 5.503271078809915,
    "stage": "full",
    "bars": [
     [
@@ -1577,7 +1591,7 @@
      3.6509,
      3.68,
      3.6509,
-     3.68
+     3.66
     ]
    ],
    "news": [],
@@ -1586,32 +1600,25 @@
   {
    "name": "RGP",
    "description": "Resources Connection, Inc.",
-   "close": 2.85,
-   "change": 41.089108910891085,
-   "volume": 11592193,
-   "relative_volume_10d_calc": 9.769865842725814,
+   "close": 2.8638,
+   "change": 41.77227722772277,
+   "volume": 11594349,
+   "relative_volume_10d_calc": 9.771682913124566,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.3,
-   "Value.Traded": 33269593.91,
+   "Value.Traded": 33275781.630000003,
    "high": 3.09,
    "premarket_change": 34.15841584158416,
    "premarket_close": 2.71,
    "premarket_volume": 1685959,
-   "average_volume_10d_calc": 2320418,
+   "average_volume_10d_calc": 2320633.6,
    "open": 2.7188,
    "VWAP": 2.8733333333333335,
    "premarket_gap": 26.237623762376227,
    "symbol": "NASDAQ:RGP",
-   "volRatio": 4.995734820191879,
+   "volRatio": 4.9961997447593625,
    "stage": "full",
    "bars": [
-    [
-     1798105200,
-     2.5405,
-     2.5495,
-     2.5405,
-     2.5405
-    ],
     [
      1798105500,
      2.5403,
@@ -2444,6 +2451,13 @@
      2.8529,
      2.85,
      2.85
+    ],
+    [
+     1798141500,
+     2.8638,
+     2.8638,
+     2.8638,
+     2.8638
     ]
    ],
    "news": [
@@ -2485,23 +2499,23 @@
   {
    "name": "JUNS",
    "description": "Jupiter Neurosciences, Inc.",
-   "close": 3.64,
-   "change": 23.809523809523814,
-   "volume": 29242413,
-   "relative_volume_10d_calc": 1.3529399877190975,
+   "close": 3.68,
+   "change": 25.17006802721089,
+   "volume": 29243701,
+   "relative_volume_10d_calc": 1.352974779383603,
    "exchange": "NASDAQ",
    "price_52_week_high": 90.00023968,
-   "Value.Traded": 114339930.59,
+   "Value.Traded": 114342870.91000001,
    "high": 4.489,
    "premarket_change": 36.054421768707485,
    "premarket_close": 4,
    "premarket_volume": 12799731,
-   "average_volume_10d_calc": 20657334.2,
+   "average_volume_10d_calc": 20657463,
    "open": 4.005,
    "VWAP": 4.019666666666667,
    "premarket_gap": 3.0612244897959133,
    "symbol": "NASDAQ:JUNS",
-   "volRatio": 1.415594709214706,
+   "volRatio": 1.4156482332801468,
    "stage": "full",
    "bars": [
     [
@@ -3287,6 +3301,13 @@
      3.69,
      3.64,
      3.64
+    ],
+    [
+     1798141800,
+     3.65,
+     3.68,
+     3.65,
+     3.68
     ]
    ],
    "news": [],
@@ -4058,23 +4079,23 @@
   {
    "name": "KXIN",
    "description": "Kaixin Holdings",
-   "close": 5.88,
-   "change": 27.27272727272727,
-   "volume": 592653,
-   "relative_volume_10d_calc": 1.9544237224583962,
+   "close": 5.8,
+   "change": 25.54112554112553,
+   "volume": 592654,
+   "relative_volume_10d_calc": 1.954427020212263,
    "exchange": "NASDAQ",
    "price_52_week_high": 330,
-   "Value.Traded": 3437387.4,
+   "Value.Traded": 3437393.1999999997,
    "high": 6.4,
    "premarket_change": 0,
    "premarket_close": 4.62,
    "premarket_volume": 156,
-   "average_volume_10d_calc": 361298.8,
+   "average_volume_10d_calc": 361298.9,
    "open": 4.81,
    "VWAP": 5.59,
    "premarket_gap": 0,
    "symbol": "NASDAQ:KXIN",
-   "volRatio": 1.6403403498710762,
+   "volRatio": 1.640342663650512,
    "stage": "full",
    "bars": [
     [
@@ -4349,6 +4370,13 @@
      5.88,
      5.88,
      5.88
+    ],
+    [
+     1798141500,
+     5.8,
+     5.8,
+     5.8,
+     5.8
     ]
    ],
    "news": [],
@@ -4357,23 +4385,23 @@
   {
    "name": "AGLT",
    "description": "Agility Robotics, Inc.",
-   "close": 17.59,
-   "change": 20.976616231086666,
-   "volume": 12913799,
-   "relative_volume_10d_calc": 1.750206110509983,
+   "close": 17.55,
+   "change": 20.701513067400292,
+   "volume": 12914449,
+   "relative_volume_10d_calc": 1.7502942049562287,
    "exchange": "NASDAQ",
    "price_52_week_high": 19.69,
-   "Value.Traded": 230640450.14,
+   "Value.Traded": 230652059.14,
    "high": 18.27,
    "premarket_change": 5.708390646492435,
    "premarket_close": 15.37,
    "premarket_volume": 133132,
-   "average_volume_10d_calc": 8365878.1,
+   "average_volume_10d_calc": 8365943.1,
    "open": 15.31,
    "VWAP": 17.13693333333333,
    "premarket_gap": 4.5392022008253115,
    "symbol": "NASDAQ:AGLT",
-   "volRatio": 1.5436274406149906,
+   "volRatio": 1.5436931432153778,
    "stage": "full",
    "bars": [
     [
@@ -5205,9 +5233,16 @@
     [
      1798141500,
      17.59,
-     17.59,
-     17.59,
+     17.6,
+     17.55,
      17.59
+    ],
+    [
+     1798141800,
+     17.6,
+     17.6,
+     17.55,
+     17.55
     ]
    ],
    "news": [
@@ -5249,32 +5284,25 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 3.73,
-   "change": 32.74021352313168,
-   "volume": 19297050,
-   "relative_volume_10d_calc": 2.8359378423761115,
+   "close": 3.77,
+   "change": 34.16370106761566,
+   "volume": 19305816,
+   "relative_volume_10d_calc": 2.83722611343963,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 66381852,
+   "Value.Traded": 66412007.04,
    "high": 4.04,
    "premarket_change": 34.163701067615655,
    "premarket_close": 3.77,
    "premarket_volume": 11172154,
-   "average_volume_10d_calc": 8726978,
+   "average_volume_10d_calc": 8727854.6,
    "open": 3.7913,
-   "VWAP": 3.5561999999999996,
+   "VWAP": 3.5562,
    "premarket_gap": 12.811387900355866,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 2.211194986397353,
+   "volRatio": 2.2119772710237404,
    "stage": "full",
    "bars": [
-    [
-     1798105800,
-     4.0496,
-     4.05,
-     3.92,
-     3.96
-    ],
     [
      1798106100,
      3.95,
@@ -6106,7 +6134,14 @@
      3.67,
      3.73,
      3.67,
-     3.73
+     3.7297
+    ],
+    [
+     1798141800,
+     3.7197,
+     3.77,
+     3.7197,
+     3.77
     ]
    ],
    "news": [
@@ -6126,21 +6161,21 @@
    "description": "Liminatus Pharma, Inc.",
    "close": 5.2,
    "change": 18.181818181818166,
-   "volume": 607430,
-   "relative_volume_10d_calc": 25.54652737473399,
+   "volume": 608113,
+   "relative_volume_10d_calc": 25.57525213017403,
    "exchange": "NASDAQ",
    "price_52_week_high": 141.5,
-   "Value.Traded": 3182933.2,
+   "Value.Traded": 3186512.12,
    "high": 7.1975,
    "premarket_change": 10.909090909090898,
    "premarket_close": 4.88,
    "premarket_volume": 1496,
-   "average_volume_10d_calc": 83726.9,
+   "average_volume_10d_calc": 83795.2,
    "open": 4.55,
    "VWAP": 5.662499999999999,
    "premarket_gap": 9.999999999999988,
    "symbol": "NASDAQ:LIMN",
-   "volRatio": 7.25489657445815,
+   "volRatio": 7.257134060184832,
    "stage": "early",
    "bars": [
     [
@@ -6866,21 +6901,21 @@
    "description": "Rapid7, Inc.",
    "close": 21.75,
    "change": 13.340281396560695,
-   "volume": 2057573,
-   "relative_volume_10d_calc": 0.6887813829215125,
+   "volume": 2059674,
+   "relative_volume_10d_calc": 0.689484701678863,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.88,
-   "Value.Traded": 44916818.589999996,
+   "Value.Traded": 44962683.419999994,
    "high": 21.88,
    "premarket_change": 2.709744658676392,
    "premarket_close": 19.71,
    "premarket_volume": 8592,
-   "average_volume_10d_calc": 3040636.5,
+   "average_volume_10d_calc": 3040846.6,
    "open": 19.62,
    "VWAP": 21.10833333333333,
    "premarket_gap": 0.0521104742053049,
    "symbol": "NASDAQ:RPD",
-   "volRatio": 0.6766915413927315,
+   "volRatio": 0.6773357130214986,
    "stage": "early",
    "bars": [
     [
@@ -7307,21 +7342,21 @@
    "description": "Xtend AI Robotics, Inc.",
    "close": 2.87,
    "change": 10.384615384615392,
-   "volume": 3546238,
-   "relative_volume_10d_calc": 0.4848786533824484,
+   "volume": 3546263,
+   "relative_volume_10d_calc": 0.48488207164324604,
    "exchange": "NYSE",
    "price_52_week_high": 17.5498,
-   "Value.Traded": 10248627.82,
+   "Value.Traded": 10248700.07,
    "high": 3.19,
    "premarket_change": 1.9230769230769162,
    "premarket_close": 2.65,
    "premarket_volume": 15467,
-   "average_volume_10d_calc": 7348550.3,
+   "average_volume_10d_calc": 7348552.8,
    "open": 2.62,
    "VWAP": 2.8633333333333333,
    "premarket_gap": 3.0769230769230793,
    "symbol": "NYSE:XTND",
-   "volRatio": 0.48257654302237,
+   "volRatio": 0.48257978087876024,
    "stage": "early",
    "bars": [
     [
