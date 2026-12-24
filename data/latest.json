@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T11:30:00+00:00",
+ "at": "2026-12-24T11:35:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.06,
-   "change": 44.48398576512454,
-   "volume": 4978771,
+   "close": 4.14,
+   "change": 47.33096085409251,
+   "volume": 5122698,
    "relative_volume_10d_calc": 1270.561146805719,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
    "Value.Traded": 189932300.46,
    "high": 4.12,
-   "premarket_change": 44.48398576512454,
-   "premarket_close": 4.06,
-   "premarket_volume": 4978771,
+   "premarket_change": 47.33096085409251,
+   "premarket_close": 4.14,
+   "premarket_volume": 5122698,
    "average_volume_10d_calc": 6804468.6,
    "open": 1.54,
    "VWAP": 2.8186,
    "premarket_gap": 12.811387900355866,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.7316913770459607,
+   "volRatio": 0.7528432124736383,
    "stage": "full",
    "bars": [
     [
@@ -885,23 +885,23 @@
   {
    "name": "RGP",
    "description": "Resources Connection, Inc.",
-   "close": 2.6,
-   "change": 28.712871287128717,
-   "volume": 645693,
+   "close": 2.5801,
+   "change": 27.727722772277218,
+   "volume": 649022,
    "relative_volume_10d_calc": 17.488030938134354,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.3,
    "Value.Traded": 15625596.88,
    "high": 2.1,
-   "premarket_change": 28.712871287128717,
-   "premarket_close": 2.6,
-   "premarket_volume": 645693,
+   "premarket_change": 27.727722772277218,
+   "premarket_close": 2.5801,
+   "premarket_volume": 649022,
    "average_volume_10d_calc": 1186525.3,
    "open": 2.07,
    "VWAP": 2.046666666666667,
    "premarket_gap": 26.237623762376227,
    "symbol": "NASDAQ:RGP",
-   "volRatio": 0.5441881433122412,
+   "volRatio": 0.5469938146283101,
    "stage": "full",
    "bars": [
     [
@@ -1635,6 +1635,14 @@
    ],
    "news": [
     {
+     "title": "Resources Connection Shares Skyrocket After $74 Million Business Sale",
+     "publisher": "GuruFocus.com",
+     "time": 1798110911,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/resources-connection-shares-skyrocket-74-111511430.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
      "title": "Resources Connection Stock Jumps After Hours on $74 Million Countsy Sale",
      "publisher": "InvestorsHub",
      "time": 1798068568,
@@ -1657,14 +1665,6 @@
      "link": "https://finance.yahoo.com/markets/stocks/articles/resources-connection-sell-countsy-74-212344785.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
-    },
-    {
-     "title": "RGP Announces Agreement to Sell Countsy for $74 Million",
-     "publisher": "Business Wire",
-     "time": 1798059900,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/rgp-announces-agreement-sell-countsy-210500531.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
     }
    ],
    "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
