@@ -1,9 +1,10 @@
 name: scan
 on:
   schedule:
-    # Starts the scanner's long-running loop. It is tried every 30 minutes so a missed or late
-    # GitHub cron does not matter: while a loop is running, the next start waits in the queue.
-    - cron: "*/30 8-21 * * 1-5"
+    # Starts the scanner's long-running loop, which then keeps itself going until the weekend.
+    # GitHub skips and delays these starts by hours, so they are tried around the clock, from Sunday.
+    # While a loop is running, the next start waits in the queue.
+    - cron: "7,37 * * * 0-5"
   workflow_dispatch:
     inputs:
       once:

@@ -23,6 +23,10 @@ COLS = ["name", "description", "close", "change", "volume", "relative_volume_10d
 # TradingView's public data runs about 15 minutes behind (measured on 2026-12-21). For the first
 # minutes of a session its fields still describe the previous one, so the session is picked by data time.
 DATA_DELAY = timedelta(minutes=17)
+# NYSE calendar. Add the next year's dates every December.
+HOLIDAYS = {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18",
+            "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"}
+HALF_DAYS = {"2026-12-24", "2027-11-26"}  # the market closes at 13:00
 TRACK_DAYS = 30  # keep updating price after an alert for this many days
 
 
@@ -44,16 +48,33 @@ def post(url, body):
         return json.loads(r.read())
 
 
+def trading_day(day):
+    return day.weekday() < 5 and day.isoformat() not in HOLIDAYS
+
+
+def close_hour(day):
+    return 13 if day.isoformat() in HALF_DAYS else 16
+
+
+def next_premarket(now):
+    """When the next pre-market session starts."""
+    start = now.replace(hour=4, minute=0, second=0, microsecond=0)
+    while start <= now or not trading_day(start.date()):
+        start += timedelta(days=1)
+    return start
+
+
 def session(now):
     """Which US session is open now: 'pre', 'reg', 'post' or None."""
-    if now.weekday() >= 5:
+    if not trading_day(now.date()):
         return None
+    close = close_hour(now.date()) * 60
     m = now.hour * 60 + now.minute
     if 4 * 60 <= m < 9 * 60 + 30:
         return "pre"
-    if 9 * 60 + 30 <= m < 16 * 60:
+    if 9 * 60 + 30 <= m < close:
         return "reg"
-    if 16 * 60 <= m < 20 * 60:
+    if close <= m < close + 4 * 60:
         return "post"
     return None
 
@@ -321,10 +342,10 @@ def history(ticker):
 
 def outcome(a, hist, now):
     """What happened after an alert, for the results log: refPrice (the market price when it was sent),
-    p30 (30 minutes later, same day, before the close) and closePrice (that day's 16:00 close)."""
+    p30 (30 minutes later, same day, before the close) and closePrice (that day's regular close)."""
     at = datetime.fromisoformat(a["at"]).timestamp()
     day = datetime.fromtimestamp(at, NY).date()
-    close_ts = datetime.combine(day, datetime.min.time(), NY).replace(hour=16).timestamp()
+    close_ts = datetime.combine(day, datetime.min.time(), NY).replace(hour=close_hour(day)).timestamp()
     same_day = [(t, c) for t, c in hist if datetime.fromtimestamp(t, NY).date() == day]
     before = [c for t, c in same_day if t <= at]
     out = {}
@@ -333,7 +354,8 @@ def outcome(a, hist, now):
     later = [c for t, c in same_day if at < t <= at + 1800]
     if later and at + 1800 < close_ts and "p30" not in a:
         out["p30"] = round(later[-1], 4)
-    regular = [c for t, c in same_day if close_ts - 6.5 * 3600 <= t < close_ts]
+    open_ts = datetime.combine(day, datetime.min.time(), NY).replace(hour=9, minute=30).timestamp()
+    regular = [c for t, c in same_day if open_ts <= t < close_ts]
     if regular and now.timestamp() >= close_ts + 600 and "closePrice" not in a:
         out["closePrice"] = round(regular[-1], 4)
     return out
@@ -488,8 +510,9 @@ def main():
         run_once(cfg, datetime.now(NY))
         return
     # Long-running loop: one job scans every N minutes for up to ~5h45m (GitHub's job limit is 6h).
-    # The cron only has to start it; this is far more reliable than GitHub firing a cron every 5 minutes.
-    start = time.time()
+    # It also waits through the night, so the pre-market scans start on time: GitHub's cron has started
+    # runs hours late. The cron only has to start it after a weekend, a holiday or a failure.
+    start, closes_saved = time.time(), False
     while time.time() - start < 5 * 3600 + 45 * 60:
         commit_pull()
         cfg = load("config.json", cfg)
@@ -503,17 +526,22 @@ def main():
             except Exception as e:  # a bad scan must not stop the loop
                 print("scan error:", type(e).__name__, e)
             commit_push()
-        elif now.weekday() >= 5 or now.hour >= 20 or (now.hour >= 16 and not sch.get("post")):
-            print("market closed for today:", now.isoformat(timespec="minutes"))
-            alerts = load("data/alerts.json", [])
-            fill_outcomes(alerts, now)  # today's closes, for the results log
-            save("data/alerts.json", alerts)
-            commit_push()
-            return
+        else:
+            after_close = now.hour * 60 + now.minute >= close_hour(now.date()) * 60 + 10
+            leaving = next_premarket(now) - now > timedelta(hours=24)
+            if not closes_saved and (after_close or leaving):
+                alerts = load("data/alerts.json", [])
+                fill_outcomes(alerts, now)  # today's closes, for the results log
+                save("data/alerts.json", alerts)
+                commit_push()
+                closes_saved = True
+            if leaving and (after_close or not trading_day(now.date())):
+                print("no market in the next 24 hours:", now.isoformat(timespec="minutes"))
+                return
         # sleep to the next multiple of `every` minutes
         nxt = (int(time.time() // 60) // every + 1) * every * 60
         time.sleep(max(5, nxt - time.time()))
-    # Time is up but the trading day is not over: start the next loop now, so there is no gap
+    # Time is up but another session is on or near: start the next loop now, so there is no gap
     # waiting for GitHub's cron (it queues behind this run and starts as soon as this one ends).
     relaunch()
 

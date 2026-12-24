@@ -122,8 +122,49 @@ class SessionByDataTime(unittest.TestCase):
         self.assertEqual(self.run_at(at(9, 50)), ["reg"])
 
 
-if __name__ == "__main__":
-    unittest.main()
+class Calendar(unittest.TestCase):
+    def test_holiday_and_half_day(self):
+        self.assertIsNone(scanner.session(at(10, 0, 25)))
+        self.assertEqual(scanner.session(at(12, 59, 24)), "reg")
+        self.assertEqual(scanner.session(at(13, 0, 24)), "post")
+        self.assertEqual(scanner.session(at(15, 59, 23)), "reg")
+
+    def test_next_premarket(self):
+        self.assertEqual(scanner.next_premarket(at(3, 0, 23)).day, 23)
+        self.assertEqual(scanner.next_premarket(at(16, 0, 23)).day, 24)
+        self.assertEqual(scanner.next_premarket(at(13, 0, 24)).day, 28)  # holiday and weekend
+
+    def loop(self, now, hours):
+        """Runs the loop on a fake clock; returns the scan times and whether it started the next loop."""
+        clock, scans = [now.timestamp()], []
+        cfg = {"criteria": CRIT, "schedule": {"every": 5, "pre": True, "reg": True, "post": False}}
+
+        class Clock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return datetime.fromtimestamp(clock[0], tz)
+        with mock.patch.object(scanner, "datetime", Clock), \
+                mock.patch.object(scanner.time, "time", lambda: clock[0]), \
+                mock.patch.object(scanner.time, "sleep", lambda s: clock.__setitem__(0, clock[0] + s)), \
+                mock.patch.multiple(scanner, load=lambda p, d: cfg if p == "config.json" else d, save=mock.DEFAULT,
+                                    commit_pull=mock.DEFAULT, commit_push=mock.DEFAULT, fill_outcomes=mock.DEFAULT,
+                                    relaunch=mock.DEFAULT, run_once=lambda c, n: scans.append(n)) as m:
+            scanner.main()
+        self.assertLessEqual((clock[0] - now.timestamp()) / 3600, hours)
+        return scans, m["relaunch"].called, m["fill_outcomes"].call_count
+
+    def test_loop_waits_overnight_and_starts_with_the_premarket(self):
+        scans, again, _ = self.loop(at(22, 30, 22), 6)
+        self.assertEqual([(s.hour, s.minute) for s in scans[:2]], [(4, 0), (4, 5)])
+        self.assertTrue(again)
+        scans, again, saved = self.loop(at(15, 50, 22), 6)
+        self.assertEqual((len(scans), again, saved), (2, True, 1))
+
+    def test_loop_ends_before_a_holiday_or_weekend(self):
+        scans, again, saved = self.loop(at(12, 50, 24), 1)
+        self.assertEqual((len(scans), again, saved), (2, False, 1))
+        self.assertEqual(self.loop(at(10, 0, 25), 0.1)[:2], ([], False))
+        self.assertEqual(self.loop(at(12, 0, 27), 6)[1], True)  # Sunday: waits for Monday
 
 
 class ResultsLog(unittest.TestCase):
@@ -151,3 +192,7 @@ class ResultsLog(unittest.TestCase):
         h = self.hist(21) + [(t + 86400, 99) for t, _ in self.hist(21)]
         out = scanner.outcome({"at": at(10, 0).isoformat()}, h, at(17, 0, 22))
         self.assertEqual(out["closePrice"], 17.7)
+
+
+if __name__ == "__main__":
+    unittest.main()
