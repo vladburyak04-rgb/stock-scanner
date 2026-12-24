@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T15:50:01+00:00",
+ "at": "2026-12-24T15:55:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 4.9695,
-   "change": 165.74866310160425,
-   "volume": 9242097,
-   "relative_volume_10d_calc": 464.1823317424759,
+   "close": 5.3785,
+   "change": 187.62032085561495,
+   "volume": 11230510,
+   "relative_volume_10d_calc": 575.7080682616252,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
-   "Value.Traded": 39556522.864,
+   "Value.Traded": 51548040.9,
    "high": 4.98,
    "premarket_change": 7.486631016042764,
    "premarket_close": 2.01,
    "premarket_volume": 903,
-   "average_volume_10d_calc": 941754.7,
+   "average_volume_10d_calc": 1140596,
    "open": 2.0,
-   "VWAP": 3.7083333333333335,
+   "VWAP": 3.84,
    "premarket_gap": 4.812834224598923,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 9.81369883261533,
+   "volRatio": 9.84617691101845,
    "stage": "full",
    "bars": [
     [
@@ -166,10 +166,17 @@
     ],
     [
      1798127400,
-     4.9695,
-     4.9695,
-     4.9695,
-     4.9695
+     4.9208,
+     5.75,
+     4.8,
+     5.38
+    ],
+    [
+     1798127700,
+     5.3785,
+     5.3785,
+     5.3785,
+     5.3785
     ]
    ],
    "news": [],
@@ -178,23 +185,23 @@
   {
    "name": "XIFR",
    "description": "XPLR Infrastructure, LP",
-   "close": 10.8229,
-   "change": 96.42286751361165,
-   "volume": 18894305,
-   "relative_volume_10d_calc": 6.073018840216071,
+   "close": 10.835,
+   "change": 96.64246823956447,
+   "volume": 19090930,
+   "relative_volume_10d_calc": 6.138811214254622,
    "exchange": "NYSE",
    "price_52_week_high": 13.25,
-   "Value.Traded": 204255594.06,
+   "Value.Traded": 206182044,
    "high": 10.86,
    "premarket_change": 97.09618874773139,
    "premarket_close": 10.86,
    "premarket_volume": 8263600,
-   "average_volume_10d_calc": 4856795.7,
+   "average_volume_10d_calc": 4876458.2,
    "open": 10.85,
-   "VWAP": 10.809233333333333,
+   "VWAP": 10.803333333333333,
    "premarket_gap": 1.0889292196007352,
    "symbol": "NYSE:XIFR",
-   "volRatio": 3.89028202277481,
+   "volRatio": 3.9149171831309864,
    "stage": "full",
    "bars": [
     [
@@ -461,14 +468,21 @@
      10.805,
      10.8367,
      10.8,
+     10.8229
+    ],
+    [
+     1798127400,
+     10.83,
+     10.835,
+     10.82,
      10.835
     ],
     [
-     1798127398,
-     10.8229,
-     10.8229,
-     10.8229,
-     10.8229
+     1798127698,
+     10.835,
+     10.835,
+     10.835,
+     10.835
     ]
    ],
    "news": [
@@ -510,23 +524,23 @@
   {
    "name": "RGP",
    "description": "Resources Connection, Inc.",
-   "close": 2.96,
-   "change": 46.53465346534653,
-   "volume": 6217199,
-   "relative_volume_10d_calc": 5.226097580894398,
+   "close": 2.9985,
+   "change": 48.440594059405925,
+   "volume": 6595036,
+   "relative_volume_10d_calc": 5.558276759880299,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.3,
-   "Value.Traded": 17517534.025000002,
+   "Value.Traded": 19026678.86,
    "high": 2.92,
    "premarket_change": 34.15841584158416,
    "premarket_close": 2.71,
    "premarket_volume": 1685959,
-   "average_volume_10d_calc": 1782918.6,
+   "average_volume_10d_calc": 1820702.3,
    "open": 2.7188,
-   "VWAP": 2.806666666666666,
+   "VWAP": 2.8216666666666668,
    "premarket_gap": 26.237623762376227,
    "symbol": "NASDAQ:RGP",
-   "volRatio": 3.487090773521573,
+   "volRatio": 3.6222484038164833,
    "stage": "full",
    "bars": [
     [
@@ -1104,11 +1118,18 @@
      2.9586
     ],
     [
-     1798127398,
+     1798127400,
      2.96,
-     2.96,
-     2.96,
-     2.96
+     2.99,
+     2.9401,
+     2.985
+    ],
+    [
+     1798127699,
+     2.9985,
+     2.9985,
+     2.9985,
+     2.9985
     ]
    ],
    "news": [
@@ -1150,23 +1171,23 @@
   {
    "name": "JUNS",
    "description": "Jupiter Neurosciences, Inc.",
-   "close": 4.0397,
-   "change": 37.4047619047619,
-   "volume": 25431727,
-   "relative_volume_10d_calc": 1.1761968977993837,
+   "close": 3.985,
+   "change": 35.544217687074834,
+   "volume": 25541749,
+   "relative_volume_10d_calc": 1.1817020772557607,
    "exchange": "NASDAQ",
    "price_52_week_high": 90.00023968,
-   "Value.Traded": 103470625.06,
+   "Value.Traded": 103699500.93999998,
    "high": 4.489,
    "premarket_change": 36.054421768707485,
    "premarket_close": 4,
    "premarket_volume": 12799731,
-   "average_volume_10d_calc": 20276265.6,
+   "average_volume_10d_calc": 20287267.8,
    "open": 4.005,
-   "VWAP": 4.103,
+   "VWAP": 4.119666666666666,
    "premarket_gap": 3.0612244897959133,
    "symbol": "NASDAQ:JUNS",
-   "volRatio": 1.2542608930906882,
+   "volRatio": 1.2590038861714046,
    "stage": "full",
    "bars": [
     [
@@ -1620,41 +1641,57 @@
     [
      1798127100,
      3.97,
-     4.04,
+     4.05,
      3.97,
-     4.0292
+     4.0399
     ],
     [
-     1798127396,
-     4.0397,
-     4.0397,
-     4.0397,
-     4.0397
+     1798127400,
+     4.04,
+     4.08,
+     4.0068,
+     4.03
+    ],
+    [
+     1798127700,
+     3.985,
+     3.985,
+     3.985,
+     3.985
     ]
    ],
-   "news": [],
-   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
+   "news": [
+    {
+     "title": "BC-Most Active Stocks",
+     "publisher": "Associated Press",
+     "time": 1798126218,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018665.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "📰 ידיעה כללית"
   },
   {
    "name": "NUCL",
    "description": "Eagle Nuclear Energy Corp.",
-   "close": 3.25,
-   "change": 35.98326359832635,
-   "volume": 1757519,
-   "relative_volume_10d_calc": 2.6241238208740936,
+   "close": 3.27,
+   "change": 36.82008368200835,
+   "volume": 1837325,
+   "relative_volume_10d_calc": 2.7432808972122027,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.22,
-   "Value.Traded": 5711936.75,
+   "Value.Traded": 5940255.4575,
    "high": 3.43,
    "premarket_change": 0,
    "premarket_close": 2.39,
    "premarket_volume": 500,
-   "average_volume_10d_calc": 831721,
+   "average_volume_10d_calc": 839701.6,
    "open": 2.38,
-   "VWAP": 3.02,
+   "VWAP": 3.014366666666667,
    "premarket_gap": 0,
    "symbol": "NASDAQ:NUCL",
-   "volRatio": 2.1131112476419376,
+   "volRatio": 2.1880689521134653,
    "stage": "full",
    "bars": [
     [
@@ -1774,14 +1811,21 @@
      3.3627,
      3.39,
      3.18,
-     3.26
+     3.25
     ],
     [
-     1798127399,
-     3.25,
-     3.25,
-     3.25,
-     3.25
+     1798127400,
+     3.225,
+     3.31,
+     3.21,
+     3.245
+    ],
+    [
+     1798127697,
+     3.27,
+     3.27,
+     3.27,
+     3.27
     ]
    ],
    "news": [],
@@ -1790,24 +1834,24 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 3.3102,
-   "change": 17.800711743772247,
-   "volume": 16172656,
-   "relative_volume_10d_calc": 2.3762819627090352,
+   "close": 3.455,
+   "change": 22.953736654804267,
+   "volume": 16215935,
+   "relative_volume_10d_calc": 2.3831302564905656,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 58696306.6136,
+   "Value.Traded": 58701684.7,
    "high": 4.04,
    "premarket_change": 34.163701067615655,
    "premarket_close": 3.77,
    "premarket_volume": 11172154,
-   "average_volume_10d_calc": 8414538.6,
+   "average_volume_10d_calc": 8418866.5,
    "open": 3.7913,
-   "VWAP": 3.73,
+   "VWAP": 3.72,
    "premarket_gap": 12.811387900355866,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 1.9219896382672723,
-   "stage": "early",
+   "volRatio": 1.926142313813861,
+   "stage": "full",
    "bars": [
     [
      1798102800,
@@ -2381,14 +2425,21 @@
      3.38,
      3.397,
      3.1886,
-     3.2909
+     3.3102
     ],
     [
-     1798127399,
-     3.3102,
-     3.3102,
-     3.3102,
-     3.3102
+     1798127400,
+     3.32,
+     3.4,
+     3.28,
+     3.3001
+    ],
+    [
+     1798127696,
+     3.455,
+     3.455,
+     3.455,
+     3.455
     ]
    ],
    "news": [
@@ -2408,21 +2459,21 @@
    "description": "Commerce.com, Inc. - Series 1",
    "close": 4.12,
    "change": 26.769230769230766,
-   "volume": 20603416,
-   "relative_volume_10d_calc": 32.676438579590894,
+   "volume": 20685998,
+   "relative_volume_10d_calc": 32.80741131007305,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.39,
-   "Value.Traded": 84886073.92,
+   "Value.Traded": 85122881.77000001,
    "high": 4.13,
    "premarket_change": 26.769230769230774,
    "premarket_close": 4.12,
    "premarket_volume": 7323128,
-   "average_volume_10d_calc": 2640879.9,
+   "average_volume_10d_calc": 2649138.1,
    "open": 4.12,
-   "VWAP": 4.116666666666667,
+   "VWAP": 4.115,
    "premarket_gap": 25.538461538461544,
    "symbol": "NASDAQ:CMRC",
-   "volRatio": 7.80172396328966,
+   "volRatio": 7.808576683865594,
    "stage": "full",
    "bars": [
     [
@@ -2881,7 +2932,14 @@
      4.12
     ],
     [
-     1798127399,
+     1798127400,
+     4.115,
+     4.12,
+     4.11,
+     4.12
+    ],
+    [
+     1798127694,
      4.12,
      4.12,
      4.12,
@@ -2903,23 +2961,23 @@
   {
    "name": "AGLT",
    "description": "Agility Robotics, Inc.",
-   "close": 17.53,
-   "change": 20.5639614855571,
-   "volume": 6174404,
-   "relative_volume_10d_calc": 0.8342699918859594,
+   "close": 17.6,
+   "change": 21.04539202200828,
+   "volume": 6379845,
+   "relative_volume_10d_calc": 0.8646598652423322,
    "exchange": "NASDAQ",
    "price_52_week_high": 19.69,
-   "Value.Traded": 106492139.5,
+   "Value.Traded": 110658411.52499999,
    "high": 18.27,
    "premarket_change": 5.708390646492435,
    "premarket_close": 15.37,
    "premarket_volume": 133132,
-   "average_volume_10d_calc": 7691938.6,
+   "average_volume_10d_calc": 7712482.7,
    "open": 15.31,
-   "VWAP": 16.966933333333333,
+   "VWAP": 16.965266666666665,
    "premarket_gap": 4.5392022008253115,
    "symbol": "NASDAQ:AGLT",
-   "volRatio": 0.8027110356809141,
+   "volRatio": 0.8272102834019971,
    "stage": "full",
    "bars": [
     [
@@ -3415,16 +3473,23 @@
     [
      1798127100,
      17.3229,
-     17.59,
+     17.6399,
      17.22,
-     17.555
+     17.53
     ],
     [
-     1798127399,
-     17.53,
-     17.53,
-     17.53,
-     17.53
+     1798127400,
+     17.525,
+     17.68,
+     17.47,
+     17.58
+    ],
+    [
+     1798127700,
+     17.6,
+     17.6,
+     17.6,
+     17.6
     ]
    ],
    "news": [
@@ -3466,23 +3531,23 @@
   {
    "name": "QXL",
    "description": "Quantum X Labs Inc.",
-   "close": 4.01,
-   "change": 16.90962099125364,
-   "volume": 4414100,
-   "relative_volume_10d_calc": 7.275830088284148,
+   "close": 4.02,
+   "change": 17.201166180757998,
+   "volume": 4435504,
+   "relative_volume_10d_calc": 7.318382430222162,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.7,
-   "Value.Traded": 16889204.62,
+   "Value.Traded": 17121045.439999998,
    "high": 4.12,
    "premarket_change": 17.201166180757998,
    "premarket_close": 4.02,
    "premarket_volume": 2409244,
-   "average_volume_10d_calc": 961003.9,
+   "average_volume_10d_calc": 963144.3,
    "open": 4.03,
-   "VWAP": 3.8866666666666663,
+   "VWAP": 3.880000000000001,
    "premarket_gap": -1.4577259475218736,
    "symbol": "NASDAQ:QXL",
-   "volRatio": 4.593217571749709,
+   "volRatio": 4.605233089164313,
    "stage": "early",
    "bars": [
     [
@@ -3766,11 +3831,18 @@
      4.01
     ],
     [
-     1798127377,
-     4.01,
-     4.01,
-     4.01,
-     4.01
+     1798127400,
+     4.0297,
+     4.04,
+     4.0,
+     4.0197
+    ],
+    [
+     1798127680,
+     4.02,
+     4.02,
+     4.02,
+     4.02
     ]
    ],
    "news": [
@@ -3803,6 +3875,436 @@
      "publisher": "GlobeNewswire",
      "time": 1797947700,
      "link": "https://finance.yahoo.com/technology/ai/articles/gix-internet-quantum-x-labs-135500061.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
+  },
+  {
+   "name": "XE",
+   "description": "X-Energy, Inc.",
+   "close": 11.035,
+   "change": 10.239760239760255,
+   "volume": 3908918,
+   "relative_volume_10d_calc": 0.3500999874833718,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 37.1,
+   "Value.Traded": 43310420.548200004,
+   "high": 11.19,
+   "premarket_change": -0.4995004995004888,
+   "premarket_close": 9.96,
+   "premarket_volume": 78054,
+   "average_volume_10d_calc": 10844318.7,
+   "open": 9.95,
+   "VWAP": 10.706633333333334,
+   "premarket_gap": 0.18281718281718265,
+   "symbol": "NASDAQ:XE",
+   "volRatio": 0.36045768370861325,
+   "stage": "early",
+   "bars": [
+    [
+     1798105200,
+     10.0997,
+     10.0997,
+     10.0997,
+     10.0997
+    ],
+    [
+     1798105500,
+     10.07,
+     10.07,
+     10.07,
+     10.07
+    ],
+    [
+     1798105800,
+     10.08,
+     10.1,
+     10.08,
+     10.1
+    ],
+    [
+     1798106100,
+     10.08,
+     10.08,
+     10.08,
+     10.08
+    ],
+    [
+     1798107000,
+     10.06,
+     10.06,
+     10.06,
+     10.06
+    ],
+    [
+     1798107300,
+     10.06,
+     10.06,
+     10.06,
+     10.06
+    ],
+    [
+     1798110300,
+     10.1,
+     10.1,
+     10.08,
+     10.08
+    ],
+    [
+     1798110600,
+     10.1,
+     10.1,
+     10.1,
+     10.1
+    ],
+    [
+     1798110900,
+     10.042,
+     10.042,
+     10.042,
+     10.042
+    ],
+    [
+     1798111500,
+     10.118,
+     10.118,
+     10.098,
+     10.098
+    ],
+    [
+     1798113600,
+     10.05,
+     10.09,
+     10.04,
+     10.04
+    ],
+    [
+     1798113900,
+     10.042,
+     10.042,
+     10.042,
+     10.042
+    ],
+    [
+     1798114800,
+     10.04,
+     10.04,
+     10.04,
+     10.04
+    ],
+    [
+     1798115100,
+     10.06,
+     10.06,
+     10.06,
+     10.06
+    ],
+    [
+     1798116000,
+     10.02,
+     10.02,
+     10.012,
+     10.012
+    ],
+    [
+     1798116300,
+     10.01,
+     10.01,
+     10.01,
+     10.01
+    ],
+    [
+     1798116600,
+     10.07,
+     10.07,
+     10.05,
+     10.05
+    ],
+    [
+     1798117200,
+     10.012,
+     10.0989,
+     10.01,
+     10.01
+    ],
+    [
+     1798117500,
+     10.0914,
+     10.0914,
+     10.02,
+     10.02
+    ],
+    [
+     1798117800,
+     10.02,
+     10.02,
+     10.02,
+     10.02
+    ],
+    [
+     1798118100,
+     10.07,
+     10.0797,
+     10.07,
+     10.07
+    ],
+    [
+     1798118400,
+     10.02,
+     10.02,
+     10.02,
+     10.02
+    ],
+    [
+     1798118700,
+     10.07,
+     10.07,
+     10.07,
+     10.07
+    ],
+    [
+     1798119000,
+     10.06,
+     10.06,
+     10.0514,
+     10.0514
+    ],
+    [
+     1798119300,
+     10.0547,
+     10.0547,
+     10.0547,
+     10.0547
+    ],
+    [
+     1798119600,
+     10.02,
+     10.02,
+     10.02,
+     10.02
+    ],
+    [
+     1798119900,
+     10.0266,
+     10.0266,
+     10.0266,
+     10.0266
+    ],
+    [
+     1798120200,
+     10.03,
+     10.03,
+     10.03,
+     10.03
+    ],
+    [
+     1798120500,
+     10.0349,
+     10.04,
+     10.0349,
+     10.04
+    ],
+    [
+     1798120800,
+     10.05,
+     10.05,
+     10.05,
+     10.05
+    ],
+    [
+     1798121100,
+     10.0066,
+     10.0284,
+     10.0066,
+     10.0284
+    ],
+    [
+     1798121400,
+     10.01,
+     10.01,
+     10.0,
+     10.0065
+    ],
+    [
+     1798121700,
+     10.02,
+     10.0268,
+     10.02,
+     10.0268
+    ],
+    [
+     1798122000,
+     10.0067,
+     10.0067,
+     9.98,
+     10.0
+    ],
+    [
+     1798122300,
+     9.95,
+     9.95,
+     9.95,
+     9.95
+    ],
+    [
+     1798122600,
+     9.95,
+     10.22,
+     9.85,
+     10.16
+    ],
+    [
+     1798122900,
+     10.15,
+     10.3,
+     10.13,
+     10.245
+    ],
+    [
+     1798123200,
+     10.2325,
+     10.44,
+     10.23,
+     10.2703
+    ],
+    [
+     1798123500,
+     10.29,
+     10.48,
+     10.2606,
+     10.42
+    ],
+    [
+     1798123800,
+     10.4365,
+     10.52,
+     10.365,
+     10.385
+    ],
+    [
+     1798124100,
+     10.3891,
+     10.615,
+     10.37,
+     10.6099
+    ],
+    [
+     1798124400,
+     10.6,
+     10.73,
+     10.5889,
+     10.715
+    ],
+    [
+     1798124700,
+     10.71,
+     10.74,
+     10.59,
+     10.74
+    ],
+    [
+     1798125000,
+     10.74,
+     10.82,
+     10.735,
+     10.805
+    ],
+    [
+     1798125300,
+     10.8086,
+     10.87,
+     10.77,
+     10.8214
+    ],
+    [
+     1798125600,
+     10.8212,
+     11.0389,
+     10.8201,
+     11.025
+    ],
+    [
+     1798125900,
+     11.029,
+     11.1399,
+     10.99,
+     11.025
+    ],
+    [
+     1798126200,
+     11.03,
+     11.18,
+     11.0103,
+     11.1295
+    ],
+    [
+     1798126500,
+     11.125,
+     11.19,
+     11.0296,
+     11.0296
+    ],
+    [
+     1798126800,
+     11.025,
+     11.055,
+     10.95,
+     10.9906
+    ],
+    [
+     1798127100,
+     10.995,
+     11.0086,
+     10.922,
+     10.96
+    ],
+    [
+     1798127400,
+     10.955,
+     11.035,
+     10.95,
+     11.035
+    ],
+    [
+     1798127697,
+     11.035,
+     11.035,
+     11.035,
+     11.035
+    ]
+   ],
+   "news": [
+    {
+     "title": "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy",
+     "publisher": "MarketBeat",
+     "time": 1798048200,
+     "link": "https://finance.yahoo.com/energy/articles/amazon-goes-nuclear-power-deal-175000418.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    },
+    {
+     "title": "Amazon Makes Major Nuclear Power Move to Fuel AI",
+     "publisher": "GuruFocus.com",
+     "time": 1798024719,
+     "link": "https://finance.yahoo.com/energy/articles/amazon-makes-major-nuclear-power-111839981.html",
+     "cat": "💬 באזז (AI / קריפטו)",
+     "level": "weak"
+    },
+    {
+     "title": "X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan",
+     "publisher": "Simply Wall St.",
+     "time": 1798013259,
+     "link": "https://finance.yahoo.com/energy/articles/x-energy-xe-could-35-080739083.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "X Energy (XE) Stock Still Looks Expensive After Its 66% Slump",
+     "publisher": "Simply Wall St.",
+     "time": 1798006174,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-stock-still-060934692.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
     }
