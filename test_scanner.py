@@ -52,7 +52,7 @@ class LiveData(unittest.TestCase):
 
 
 class TelegramSelection(unittest.TestCase):
-    def scan(self, rows, now, alerts=(), **crit):
+    def scan(self, rows, now, alerts=(), no_live=False, **crit):
         """Runs one scan over the given rows; returns the messages sent and the saved alerts."""
         saved, sent = {}, []
         files = {"data/alerts.json": list(alerts)}
@@ -60,7 +60,7 @@ class TelegramSelection(unittest.TestCase):
 
         def bars(ticker, _):
             r = by_name[ticker]
-            return [], {"price": r["close"], "change": r["change"], "open": r["open"]}
+            return [], None if no_live else {"price": r["close"], "change": r["change"], "open": r["open"]}
         with mock.patch.multiple(scanner, screen=lambda *_: [dict(r) for r in rows], bars=bars,
                                  news=lambda *_: ([], None), quotes=lambda *_: {}, telegram=sent.append,
                                  load=lambda p, d: files.get(p, d), save=saved.__setitem__):
@@ -103,6 +103,14 @@ class TelegramSelection(unittest.TestCase):
         self.assertEqual(sorted(a["sent"] for a in alerts if a.get("sent")), ["calm", "calm", "run", "run"])
         sent, alerts = self.scan([self.row("NEW", 25)], at(10, 5), alerts, maxTelegram=4)
         self.assertEqual((sent, alerts[-1]["fits"], alerts[-1].get("sent")), ([], ["run"], None))
+
+    def test_delayed_price_is_marked(self):
+        sent, alerts = self.scan([self.row("LIVE", 25)], at(10, 0))
+        self.assertNotIn("מחיר מעוכב", sent[0])
+        self.assertFalse(alerts[0]["delayed"])
+        sent, alerts = self.scan([self.row("OLD", 25)], at(10, 0), no_live=True)
+        self.assertIn("מחיר מעוכב", sent[0].split("\n")[1])
+        self.assertTrue(alerts[0]["delayed"])
 
     def test_notify_off(self):
         self.assertEqual(self.scan([self.row("A", 25)], at(10, 0), notify=False)[0], [])
