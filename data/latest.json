@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T09:25:00+00:00",
+ "at": "2026-12-28T09:30:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -17,81 +17,79 @@
  },
  "rows": [
   {
-   "name": "CRML",
-   "description": "Critical Metals Corp.",
-   "close": 3.27,
-   "change": 11.22448979591837,
-   "volume": 220437,
-   "relative_volume_10d_calc": 1.6989447448783674,
+   "name": "EHGO",
+   "description": "Eshallgo International Inc",
+   "close": 4.25,
+   "change": 23.546511627906973,
+   "volume": 176624,
+   "relative_volume_10d_calc": 2.8905741441734336,
    "exchange": "NASDAQ",
-   "price_52_week_high": 21.86,
-   "Value.Traded": 86094433.74,
-   "high": 3,
-   "premarket_change": 14.285714285714285,
-   "premarket_close": 3.36,
-   "premarket_volume": 220437,
-   "average_volume_10d_calc": 19358524.2,
-   "open": 2.66,
-   "VWAP": 2.828333333333333,
-   "premarket_gap": 15.986394557823136,
-   "symbol": "NASDAQ:CRML",
-   "volRatio": 0.01138707670701468,
-   "stage": "early",
+   "price_52_week_high": 33.75,
+   "Value.Traded": 67660744.24,
+   "high": 4.04,
+   "premarket_change": 17.73546511627906,
+   "premarket_close": 4.0501,
+   "premarket_volume": 176624,
+   "average_volume_10d_calc": 8764155.1,
+   "open": 3.77,
+   "VWAP": 3.5562,
+   "premarket_gap": 14.825581395348845,
+   "symbol": "NASDAQ:EHGO",
+   "volRatio": 0.020152997976952736,
+   "stage": "full",
    "bars": [
     [
      1798448400,
-     3.4097,
-     3.41,
-     3.35,
-     3.37
+     3.98,
+     4.0,
+     3.71,
+     3.8
     ],
     [
      1798448700,
-     3.37,
-     3.37,
-     3.3202,
-     3.3202
+     3.79,
+     4.15,
+     3.7499,
+     4.0431
     ],
     [
      1798449000,
-     3.3306,
-     3.37,
-     3.3306,
-     3.36
+     4.0404,
+     4.147,
+     3.95,
+     4.08
     ],
     [
      1798449300,
-     3.3505,
-     3.37,
-     3.2,
-     3.2406
+     4.0701,
+     4.08,
+     3.9,
+     3.9
     ],
     [
      1798449600,
-     3.25,
-     3.29,
-     3.22,
-     3.27
+     3.9064,
+     3.9473,
+     3.85,
+     3.9473
     ],
     [
-     1798449899,
-     3.27,
-     3.27,
-     3.27,
-     3.27
+     1798449900,
+     3.96,
+     4.2,
+     3.96,
+     4.2
+    ],
+    [
+     1798450198,
+     4.25,
+     4.25,
+     4.25,
+     4.25
     ]
    ],
-   "news": [
-    {
-     "title": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight",
-     "publisher": "24/7 Wall St.",
-     "time": 1798211257,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-rose-5-150737324.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    }
-   ],
-   "catalyst": "📰 ידיעה כללית"
+   "news": [],
+   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
   }
  ]
 }
