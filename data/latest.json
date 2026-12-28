@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T09:30:00+00:00",
+ "at": "2026-12-28T09:35:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.25,
-   "change": 23.546511627906973,
-   "volume": 176624,
+   "close": 4.34,
+   "change": 26.16279069767442,
+   "volume": 209060,
    "relative_volume_10d_calc": 2.8905741441734336,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
    "Value.Traded": 67660744.24,
    "high": 4.04,
-   "premarket_change": 17.73546511627906,
-   "premarket_close": 4.0501,
-   "premarket_volume": 176624,
+   "premarket_change": 14.825581395348845,
+   "premarket_close": 3.95,
+   "premarket_volume": 209060,
    "average_volume_10d_calc": 8764155.1,
    "open": 3.77,
    "VWAP": 3.5562,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.020152997976952736,
+   "volRatio": 0.023853982228132866,
    "stage": "full",
    "bars": [
     [
@@ -76,16 +76,23 @@
     [
      1798449900,
      3.96,
-     4.2,
+     4.3,
      3.96,
-     4.2
+     4.25
     ],
     [
-     1798450198,
-     4.25,
-     4.25,
-     4.25,
-     4.25
+     1798450200,
+     4.28,
+     4.4,
+     4.15,
+     4.3277
+    ],
+    [
+     1798450498,
+     4.34,
+     4.34,
+     4.34,
+     4.34
     ]
    ],
    "news": [],
