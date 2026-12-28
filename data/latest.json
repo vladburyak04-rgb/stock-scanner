@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:30:00+00:00",
+ "at": "2026-12-28T15:35:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.665,
-   "change": 101.8939393939394,
-   "volume": 15846061,
-   "relative_volume_10d_calc": 2067.9357442389346,
+   "close": 2.62,
+   "change": 98.48484848484848,
+   "volume": 18329664,
+   "relative_volume_10d_calc": 2409.5468706865954,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
-   "Value.Traded": 45478195.07,
+   "Value.Traded": 55353752.313599996,
    "high": 3.49,
    "premarket_change": 0.7575757575757582,
    "premarket_close": 1.33,
    "premarket_volume": 727,
-   "average_volume_10d_calc": 1591754.9,
+   "average_volume_10d_calc": 1840115.2,
    "open": 1.3422,
-   "VWAP": 2.5808666666666666,
+   "VWAP": 2.617366666666667,
    "premarket_gap": -1.5151515151515165,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 9.955088562943956,
+   "volRatio": 9.961150258418604,
    "stage": "full",
    "bars": [
     [
@@ -134,14 +134,21 @@
      2.73,
      2.83,
      2.55,
-     2.645
+     2.665
     ],
     [
-     1798471799,
-     2.665,
-     2.665,
-     2.665,
-     2.665
+     1798471800,
+     2.6603,
+     2.74,
+     2.51,
+     2.62
+    ],
+    [
+     1798472100,
+     2.62,
+     2.62,
+     2.62,
+     2.62
     ]
    ],
    "news": [],
@@ -150,23 +157,23 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 2.99,
-   "change": 40.375586854460124,
-   "volume": 27266746,
-   "relative_volume_10d_calc": 847.2255816847082,
+   "close": 3.0199,
+   "change": 41.779342723004696,
+   "volume": 27456388,
+   "relative_volume_10d_calc": 854.0620878437228,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
-   "Value.Traded": 81260356.4292,
+   "Value.Traded": 82506445.94,
    "high": 3.15,
    "premarket_change": 41.31455399061033,
    "premarket_close": 3.01,
    "premarket_volume": 18443032,
-   "average_volume_10d_calc": 2758696.7,
+   "average_volume_10d_calc": 2777660.9,
    "open": 3.015,
-   "VWAP": 2.9766666666666666,
+   "VWAP": 2.984999999999999,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 9.883923085854272,
+   "volRatio": 9.884715589293135,
    "stage": "full",
    "bars": [
     [
@@ -517,14 +524,21 @@
      2.92,
      2.99,
      2.92,
-     2.9761
+     2.99
     ],
     [
-     1798471797,
-     2.99,
-     2.99,
-     2.99,
-     2.99
+     1798471800,
+     2.985,
+     3.03,
+     2.9401,
+     3.0003
+    ],
+    [
+     1798472099,
+     3.0199,
+     3.0199,
+     3.0199,
+     3.0199
     ]
    ],
    "news": [
@@ -542,23 +556,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.5502,
-   "change": 32.273255813953504,
-   "volume": 14178948,
-   "relative_volume_10d_calc": 1.616131456881712,
+   "close": 4.58,
+   "change": 33.13953488372094,
+   "volume": 14357121,
+   "relative_volume_10d_calc": 1.638163728982843,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 64514213.4,
+   "Value.Traded": 63602046.029999994,
    "high": 5.4,
    "premarket_change": 25.639534883720934,
    "premarket_close": 4.322,
    "premarket_volume": 3202796,
-   "average_volume_10d_calc": 10177852.6,
+   "average_volume_10d_calc": 10194913,
    "open": 4.335,
-   "VWAP": 4.7266666666666675,
+   "VWAP": 4.676666666666668,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 1.3931178370572983,
+   "volRatio": 1.4082632191172204,
    "stage": "full",
    "bars": [
     [
@@ -1105,14 +1119,21 @@
      4.41,
      4.64,
      4.3926,
-     4.6099
+     4.5502
     ],
     [
-     1798471796,
-     4.5502,
-     4.5502,
-     4.5502,
-     4.5502
+     1798471800,
+     4.56,
+     4.6899,
+     4.56,
+     4.6014
+    ],
+    [
+     1798472098,
+     4.58,
+     4.58,
+     4.58,
+     4.58
     ]
    ],
    "news": [],
