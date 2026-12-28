@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T17:10:15+00:00",
+ "at": "2026-12-28T17:15:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.37,
-   "change": 79.54545454545455,
-   "volume": 35507661,
-   "relative_volume_10d_calc": 4667.700043380526,
+   "close": 2.42,
+   "change": 83.33333333333333,
+   "volume": 35840833,
+   "relative_volume_10d_calc": 4711.497548342995,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
-   "Value.Traded": 83443003.35000001,
+   "Value.Traded": 86734815.86,
    "high": 3.49,
    "premarket_change": 0.7575757575757582,
    "premarket_close": 1.33,
    "premarket_volume": 727,
-   "average_volume_10d_calc": 3557914.9,
+   "average_volume_10d_calc": 3591232.1,
    "open": 1.3422,
-   "VWAP": 2.394066666666667,
+   "VWAP": 2.4174,
    "premarket_gap": -1.5151515151515165,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 9.979907332803267,
+   "volRatio": 9.980093739972974,
    "stage": "full",
    "bars": [
     [
@@ -277,11 +277,18 @@
      2.3697
     ],
     [
-     1798477811,
-     2.37,
-     2.37,
-     2.37,
-     2.37
+     1798477800,
+     2.3701,
+     2.38,
+     2.305,
+     2.3401
+    ],
+    [
+     1798478099,
+     2.42,
+     2.42,
+     2.42,
+     2.42
     ]
    ],
    "news": [],
@@ -290,23 +297,23 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 2.68,
-   "change": 25.821596244131474,
-   "volume": 30885809,
-   "relative_volume_10d_calc": 960.7381174567624,
+   "close": 2.6999,
+   "change": 26.755868544600947,
+   "volume": 31234858,
+   "relative_volume_10d_calc": 971.5956824685828,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
-   "Value.Traded": 100070021.16000001,
+   "Value.Traded": 98702151.28,
    "high": 3.3499,
    "premarket_change": 41.31455399061033,
    "premarket_close": 3.01,
    "premarket_volume": 18443032,
-   "average_volume_10d_calc": 3120603,
+   "average_volume_10d_calc": 3155507.9,
    "open": 3.015,
-   "VWAP": 3.129966666666667,
+   "VWAP": 3.103299999999999,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 9.897384896444693,
+   "volRatio": 9.898519981521835,
    "stage": "full",
    "bars": [
     [
@@ -800,11 +807,18 @@
      2.6685
     ],
     [
-     1798477813,
-     2.68,
-     2.68,
-     2.68,
-     2.68
+     1798477800,
+     2.665,
+     2.75,
+     2.645,
+     2.695
+    ],
+    [
+     1798478098,
+     2.6999,
+     2.6999,
+     2.6999,
+     2.6999
     ]
    ],
    "news": [
@@ -822,23 +836,23 @@
   {
    "name": "GVAI",
    "description": "Goodvision AI Holding Limited",
-   "close": 6.23,
-   "change": 39.68609865470854,
-   "volume": 652384,
-   "relative_volume_10d_calc": 4.8998304094357845,
+   "close": 6.028,
+   "change": 35.15695067264573,
+   "volume": 666228,
+   "relative_volume_10d_calc": 5.0038079015082895,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.91,
-   "Value.Traded": 4111715.3984,
+   "Value.Traded": 4183978.4628,
    "high": 6.8952,
    "premarket_change": 1.1210762331838524,
    "premarket_close": 4.51,
    "premarket_volume": 412,
-   "average_volume_10d_calc": 190303.4,
+   "average_volume_10d_calc": 191687.8,
    "open": 4.51,
-   "VWAP": 5.9026,
+   "VWAP": 5.8951,
    "premarket_gap": 0.22421524663676654,
    "symbol": "NASDAQ:GVAI",
-   "volRatio": 3.4281258243415516,
+   "volRatio": 3.475588952452895,
    "stage": "full",
    "bars": [
     [
@@ -1073,11 +1087,18 @@
      6.2299
     ],
     [
-     1798477804,
-     6.23,
-     6.23,
-     6.23,
-     6.23
+     1798477800,
+     6.2,
+     6.29,
+     6.01,
+     6.04
+    ],
+    [
+     1798478095,
+     6.028,
+     6.028,
+     6.028,
+     6.028
     ]
    ],
    "news": [],
@@ -1086,23 +1107,23 @@
   {
    "name": "BODI",
    "description": "The Beachbody Company, Inc.",
-   "close": 2.69,
-   "change": 36.89567430025444,
-   "volume": 1121517,
-   "relative_volume_10d_calc": 32.15321498606667,
+   "close": 2.73,
+   "change": 38.931297709923655,
+   "volume": 1136093,
+   "relative_volume_10d_calc": 32.36677331681976,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.87,
-   "Value.Traded": 2803792.5,
+   "Value.Traded": 2841494.5254,
    "high": 2.8857,
    "premarket_change": 7.328244274809155,
    "premarket_close": 2.109,
    "premarket_volume": 5816,
-   "average_volume_10d_calc": 146148.2,
+   "average_volume_10d_calc": 146893.1,
    "open": 2.1,
-   "VWAP": 2.4785666666666666,
+   "VWAP": 2.4842,
    "premarket_gap": 3.8167938931297685,
    "symbol": "NASDAQ:BODI",
-   "volRatio": 7.6738338207381265,
+   "volRatio": 7.7341481662515115,
    "stage": "full",
    "bars": [
     [
@@ -1372,11 +1393,18 @@
      2.65
     ],
     [
-     1798477803,
+     1798477800,
      2.69,
-     2.69,
-     2.69,
-     2.69
+     2.739,
+     2.65,
+     2.7309
+    ],
+    [
+     1798478065,
+     2.73,
+     2.73,
+     2.73,
+     2.73
     ]
    ],
    "news": [
@@ -1394,23 +1422,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.3293,
-   "change": 25.85174418604652,
-   "volume": 16838258,
-   "relative_volume_10d_calc": 1.9212642642529227,
+   "close": 4.4625,
+   "change": 29.72383720930234,
+   "volume": 16870214,
+   "relative_volume_10d_calc": 1.9247442529942114,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 70889066.17999999,
+   "Value.Traded": 71529707.36,
    "high": 5.4,
    "premarket_change": 25.639534883720934,
    "premarket_close": 4.322,
    "premarket_volume": 3202796,
-   "average_volume_10d_calc": 10443026.7,
+   "average_volume_10d_calc": 10446979.2,
    "open": 4.335,
-   "VWAP": 4.453333333333333,
+   "VWAP": 4.463333333333334,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 1.612392506858189,
+   "volRatio": 1.6148413505025454,
    "stage": "full",
    "bars": [
     [
@@ -2100,11 +2128,18 @@
      4.305
     ],
     [
-     1798477803,
+     1798477800,
      4.3293,
-     4.3293,
-     4.3293,
-     4.3293
+     4.45,
+     4.3,
+     4.4312
+    ],
+    [
+     1798478099,
+     4.4625,
+     4.4625,
+     4.4625,
+     4.4625
     ]
    ],
    "news": [],
@@ -2113,23 +2148,23 @@
   {
    "name": "NFE",
    "description": "New Fortress Energy Inc.",
-   "close": 5.375,
-   "change": 22.437357630979516,
-   "volume": 619988,
-   "relative_volume_10d_calc": 1.8122538794675846,
+   "close": 5.45,
+   "change": 24.145785876993187,
+   "volume": 677411,
+   "relative_volume_10d_calc": 1.9801039903095157,
    "exchange": "NASDAQ",
    "price_52_week_high": 99,
-   "Value.Traded": 3245637.18,
-   "high": 5.4199,
+   "Value.Traded": 3630922.9600000004,
+   "high": 5.46,
    "premarket_change": 3.8724373576309783,
    "premarket_close": 4.56,
    "premarket_volume": 12867,
-   "average_volume_10d_calc": 372327.3,
+   "average_volume_10d_calc": 378069.6,
    "open": 4.6,
-   "VWAP": 5.044966666666667,
+   "VWAP": 5.1000000000000005,
    "premarket_gap": -0.6833712984054525,
    "symbol": "NASDAQ:NFE",
-   "volRatio": 1.6651693281690598,
+   "volRatio": 1.791762680733918,
    "stage": "full",
    "bars": [
     [
@@ -2399,11 +2434,18 @@
      5.38
     ],
     [
-     1798477804,
+     1798477800,
      5.375,
-     5.375,
-     5.375,
-     5.375
+     5.48,
+     5.3301,
+     5.4599
+    ],
+    [
+     1798478099,
+     5.45,
+     5.45,
+     5.45,
+     5.45
     ]
    ],
    "news": [
@@ -2429,23 +2471,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.59,
-   "change": 22.108843537414955,
-   "volume": 57787925,
-   "relative_volume_10d_calc": 2.985141036732542,
+   "close": 3.6014,
+   "change": 22.49659863945579,
+   "volume": 58467527,
+   "relative_volume_10d_calc": 3.0198453083760737,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
-   "Value.Traded": 202234622.33,
+   "Value.Traded": 207559720.85,
    "high": 3.75,
    "premarket_change": 13.265306122448983,
    "premarket_close": 3.33,
    "premarket_volume": 4824583,
-   "average_volume_10d_calc": 24419649.2,
+   "average_volume_10d_calc": 24490185.2,
    "open": 3.35,
-   "VWAP": 3.4065333333333334,
+   "VWAP": 3.4233333333333333,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 2.366451889898566,
+   "volRatio": 2.387386070073492,
    "stage": "full",
    "bars": [
     [
@@ -3135,19 +3177,26 @@
      3.59
     ],
     [
-     1798477811,
-     3.59,
-     3.59,
-     3.59,
-     3.59
+     1798477800,
+     3.5902,
+     3.66,
+     3.56,
+     3.6114
+    ],
+    [
+     1798478097,
+     3.6014,
+     3.6014,
+     3.6014,
+     3.6014
     ]
    ],
    "news": [
     {
-     "title": "Rare earth stocks jump on China's threat of a ban. History has a 2027 warning.",
+     "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
      "publisher": "Yahoo Finance",
      "time": 1798477691,
-     "link": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-a-ban-history-has-a-2027-warning-170811011.html",
+     "link": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
     },
@@ -3181,23 +3230,23 @@
   {
    "name": "NMAD",
    "description": "Nomad Power Solutions, Inc.",
-   "close": 3.62,
-   "change": 16.398713826366574,
-   "volume": 563254,
-   "relative_volume_10d_calc": 2.6251951695819757,
+   "close": 3.66,
+   "change": 17.684887459807076,
+   "volume": 574690,
+   "relative_volume_10d_calc": 2.6784956911217064,
    "exchange": "NASDAQ",
    "price_52_week_high": 8.3773,
-   "Value.Traded": 2069958.45,
+   "Value.Traded": 2143248.886,
    "high": 3.735,
    "premarket_change": 3.2154340836012896,
    "premarket_close": 3.21,
    "premarket_volume": 5015,
-   "average_volume_10d_calc": 253483.4,
+   "average_volume_10d_calc": 254627,
    "open": 3.14,
-   "VWAP": 3.5066666666666664,
+   "VWAP": 3.5248000000000004,
    "premarket_gap": 0,
    "symbol": "NASDAQ:NMAD",
-   "volRatio": 2.2220547775515085,
+   "volRatio": 2.256987672163596,
    "stage": "early",
    "bars": [
     [
@@ -3415,14 +3464,21 @@
      3.6488,
      3.68,
      3.61,
-     3.61
+     3.62
     ],
     [
-     1798477787,
-     3.62,
-     3.62,
-     3.62,
-     3.62
+     1798477800,
+     3.61,
+     3.645,
+     3.61,
+     3.64
+    ],
+    [
+     1798477978,
+     3.66,
+     3.66,
+     3.66,
+     3.66
     ]
    ],
    "news": [],
@@ -3431,23 +3487,23 @@
   {
    "name": "NLST",
    "description": "Netlist, Inc.",
-   "close": 6.09,
-   "change": 14.04494382022472,
-   "volume": 2521591,
-   "relative_volume_10d_calc": 1.4561549184354572,
+   "close": 6.085,
+   "change": 13.951310861423227,
+   "volume": 2879431,
+   "relative_volume_10d_calc": 1.6627984526219863,
    "exchange": "NASDAQ",
    "price_52_week_high": 7.12,
-   "Value.Traded": 15652271.8143,
-   "high": 6.2499,
+   "Value.Traded": 17953252.285,
+   "high": 6.26,
    "premarket_change": -2.4344569288389493,
    "premarket_close": 5.21,
    "premarket_volume": 9787,
-   "average_volume_10d_calc": 1785055.8,
+   "average_volume_10d_calc": 1820839.8,
    "open": 5.21,
-   "VWAP": 5.8857333333333335,
+   "VWAP": 5.898333333333333,
    "premarket_gap": 0,
    "symbol": "NASDAQ:NLST",
-   "volRatio": 1.4126118634498708,
+   "volRatio": 1.581375253330908,
    "stage": "early",
    "bars": [
     [
@@ -3745,11 +3801,18 @@
      6.1
     ],
     [
-     1798477814,
-     6.09,
-     6.09,
-     6.09,
+     1798477800,
+     6.1,
+     6.1299,
+     6.06,
      6.09
+    ],
+    [
+     1798478094,
+     6.085,
+     6.085,
+     6.085,
+     6.085
     ]
    ],
    "news": [],
@@ -3758,23 +3821,23 @@
   {
    "name": "CGEN",
    "description": "Compugen Ltd.",
-   "close": 2.14,
-   "change": 12.041884816753946,
-   "volume": 655857,
-   "relative_volume_10d_calc": 2.6470534817351825,
+   "close": 2.135,
+   "change": 11.780104712041872,
+   "volume": 666906,
+   "relative_volume_10d_calc": 2.69164749219736,
    "exchange": "NASDAQ",
    "price_52_week_high": 3.235,
-   "Value.Traded": 1393696.125,
-   "high": 2.13,
+   "Value.Traded": 1423844.3099999998,
+   "high": 2.15,
    "premarket_change": -1.0471204188481684,
    "premarket_close": 1.89,
    "premarket_volume": 37028,
-   "average_volume_10d_calc": 281635.8,
+   "average_volume_10d_calc": 282740.7,
    "open": 1.89,
-   "VWAP": 2.0466666666666664,
+   "VWAP": 2.0566666666666666,
    "premarket_gap": 1.0994764397905827,
    "symbol": "NASDAQ:CGEN",
-   "volRatio": 2.3287415875396524,
+   "volRatio": 2.3587194910389626,
    "stage": "early",
    "bars": [
     [
@@ -4032,16 +4095,23 @@
     [
      1798477500,
      2.1444,
-     2.1444,
-     2.135,
-     2.135
+     2.145,
+     2.13,
+     2.14
     ],
     [
-     1798477777,
-     2.14,
-     2.14,
-     2.14,
-     2.14
+     1798477800,
+     2.135,
+     2.135,
+     2.13,
+     2.13
+    ],
+    [
+     1798477998,
+     2.135,
+     2.135,
+     2.135,
+     2.135
     ]
    ],
    "news": [],
