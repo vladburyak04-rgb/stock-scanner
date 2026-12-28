@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T11:20:24+00:00",
+ "at": "2026-12-28T11:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.2082,
-   "change": 22.331395348837212,
-   "volume": 1769409,
+   "close": 4.21,
+   "change": 22.383720930232553,
+   "volume": 1789997,
    "relative_volume_10d_calc": 2.8905741441734336,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
    "Value.Traded": 67660744.24,
    "high": 4.04,
-   "premarket_change": 21.22093023255814,
-   "premarket_close": 4.17,
-   "premarket_volume": 1769409,
+   "premarket_change": 22.96511627906978,
+   "premarket_close": 4.23,
+   "premarket_volume": 1789997,
    "average_volume_10d_calc": 8764155.1,
    "open": 3.77,
    "VWAP": 3.5562,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.20189156625035082,
+   "volRatio": 0.20424068031383882,
    "stage": "full",
    "bars": [
     [
@@ -235,11 +235,18 @@
      4.2263
     ],
     [
-     1798456817,
+     1798456800,
      4.2082,
-     4.2082,
-     4.2082,
-     4.2082
+     4.2366,
+     4.17,
+     4.2
+    ],
+    [
+     1798457097,
+     4.21,
+     4.21,
+     4.21,
+     4.21
     ]
    ],
    "news": [],
@@ -248,23 +255,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.2605,
-   "change": 10.901360544217686,
-   "volume": 989832,
+   "close": 3.26,
+   "change": 10.88435374149659,
+   "volume": 992026,
    "relative_volume_10d_calc": 1.6989447448783674,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
    "Value.Traded": 86094433.74,
    "high": 3,
-   "premarket_change": 10.554421768707492,
-   "premarket_close": 3.2503,
-   "premarket_volume": 989832,
+   "premarket_change": 11.22448979591837,
+   "premarket_close": 3.27,
+   "premarket_volume": 992026,
    "average_volume_10d_calc": 19358524.2,
    "open": 2.66,
    "VWAP": 2.828333333333333,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 0.05113158367723093,
+   "volRatio": 0.05124491876297058,
    "stage": "early",
    "bars": [
     [
@@ -464,11 +471,18 @@
      3.26
     ],
     [
-     1798456817,
+     1798456800,
      3.2605,
      3.2605,
-     3.2605,
-     3.2605
+     3.2505,
+     3.26
+    ],
+    [
+     1798457058,
+     3.26,
+     3.26,
+     3.26,
+     3.26
     ]
    ],
    "news": [
