@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:00:00+00:00",
+ "at": "2026-12-28T15:05:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.59,
-   "change": 33.43023255813953,
-   "volume": 8881146,
-   "relative_volume_10d_calc": 1.0132612854527232,
+   "close": 4.5101,
+   "change": 31.107558139534895,
+   "volume": 10995948,
+   "relative_volume_10d_calc": 1.2546500917127767,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 44760975.84,
-   "high": 5.38,
+   "Value.Traded": 56739091.68,
+   "high": 5.4,
    "premarket_change": 25.639534883720934,
    "premarket_close": 4.322,
    "premarket_volume": 3202796,
-   "average_volume_10d_calc": 9648072.4,
+   "average_volume_10d_calc": 9858795.7,
    "open": 4.335,
-   "VWAP": 4.873333333333334,
+   "VWAP": 4.920000000000001,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.9205098834042745,
+   "volRatio": 1.1153439359738433,
    "stage": "full",
    "bars": [
     [
@@ -545,9 +545,16 @@
     [
      1798470000,
      4.59,
-     4.59,
-     4.59,
-     4.59
+     4.65,
+     4.43,
+     4.495
+    ],
+    [
+     1798470299,
+     4.5101,
+     4.5101,
+     4.5101,
+     4.5101
     ]
    ],
    "news": [],
@@ -556,23 +563,23 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 3.0401,
-   "change": 42.727699530516425,
-   "volume": 24217627,
-   "relative_volume_10d_calc": 753.3167537638423,
+   "close": 2.995,
+   "change": 40.61032863849767,
+   "volume": 25222757,
+   "relative_volume_10d_calc": 784.5824623615777,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
-   "Value.Traded": 70717892.60270001,
-   "high": 3.05,
+   "Value.Traded": 75794384.785,
+   "high": 3.11,
    "premarket_change": 41.31455399061033,
    "premarket_close": 3.01,
    "premarket_volume": 18443032,
-   "average_volume_10d_calc": 2453784.8,
+   "average_volume_10d_calc": 2554297.8,
    "open": 3.015,
-   "VWAP": 2.9233666666666664,
+   "VWAP": 2.9716666666666662,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 9.869499150862783,
+   "volRatio": 9.874634429861702,
    "stage": "full",
    "bars": [
     [
@@ -879,16 +886,23 @@
     [
      1798469700,
      2.94,
-     2.9599,
+     3.15,
      2.86,
-     2.9402
+     3.0401
     ],
     [
-     1798469999,
-     3.0401,
-     3.0401,
-     3.0401,
-     3.0401
+     1798470000,
+     3.05,
+     3.09,
+     2.96,
+     2.9815
+    ],
+    [
+     1798470300,
+     2.995,
+     2.995,
+     2.995,
+     2.995
     ]
    ],
    "news": [
