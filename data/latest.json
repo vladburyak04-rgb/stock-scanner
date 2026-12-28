@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T11:10:00+00:00",
+ "at": "2026-12-28T11:15:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.22,
-   "change": 22.67441860465116,
-   "volume": 1701362,
+   "close": 4.18,
+   "change": 21.511627906976738,
+   "volume": 1748564,
    "relative_volume_10d_calc": 2.8905741441734336,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
    "Value.Traded": 67660744.24,
    "high": 4.04,
-   "premarket_change": 20.93023255813954,
-   "premarket_close": 4.16,
-   "premarket_volume": 1701362,
+   "premarket_change": 23.14244186046513,
+   "premarket_close": 4.2361,
+   "premarket_volume": 1748564,
    "average_volume_10d_calc": 8764155.1,
    "open": 3.77,
    "VWAP": 3.5562,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.19412732666038737,
+   "volRatio": 0.19951312819646472,
    "stage": "full",
    "bars": [
     [
@@ -216,16 +216,23 @@
     [
      1798455900,
      4.17,
-     4.195,
+     4.24,
      4.15,
-     4.18
+     4.22
     ],
     [
-     1798456194,
-     4.22,
-     4.22,
-     4.22,
-     4.22
+     1798456200,
+     4.23,
+     4.24,
+     4.2002,
+     4.2002
+    ],
+    [
+     1798456498,
+     4.18,
+     4.18,
+     4.18,
+     4.18
     ]
    ],
    "news": [],
@@ -234,23 +241,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.27,
-   "change": 11.22448979591837,
-   "volume": 953845,
+   "close": 3.2695,
+   "change": 11.20748299319727,
+   "volume": 981952,
    "relative_volume_10d_calc": 1.6989447448783674,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
    "Value.Traded": 86094433.74,
    "high": 3,
-   "premarket_change": 10.547619047619056,
-   "premarket_close": 3.2501,
-   "premarket_volume": 953845,
+   "premarket_change": 11.39455782312925,
+   "premarket_close": 3.275,
+   "premarket_volume": 981952,
    "average_volume_10d_calc": 19358524.2,
    "open": 2.66,
    "VWAP": 2.828333333333333,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 0.04927260932421698,
+   "volRatio": 0.05072452785424625,
    "stage": "early",
    "bars": [
     [
@@ -436,11 +443,18 @@
      3.27
     ],
     [
-     1798456196,
+     1798456200,
+     3.2695,
      3.27,
-     3.27,
-     3.27,
-     3.27
+     3.2695,
+     3.2697
+    ],
+    [
+     1798456432,
+     3.2695,
+     3.2695,
+     3.2695,
+     3.2695
     ]
    ],
    "news": [
@@ -449,254 +463,6 @@
      "publisher": "24/7 Wall St.",
      "time": 1798211257,
      "link": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-rose-5-150737324.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    }
-   ],
-   "catalyst": "📰 ידיעה כללית"
-  },
-  {
-   "name": "USAR",
-   "description": "USA Rare Earth, Inc.",
-   "close": 6.72,
-   "change": 10.254306808859726,
-   "volume": 2688332,
-   "relative_volume_10d_calc": 1.1636492576056703,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 32.8,
-   "Value.Traded": 324408721.575,
-   "high": 6.18,
-   "premarket_change": 10.413453650533231,
-   "premarket_close": 6.7297,
-   "premarket_volume": 2688332,
-   "average_volume_10d_calc": 49871628.4,
-   "open": 5.32,
-   "VWAP": 5.836666666666666,
-   "premarket_gap": 13.94585726004923,
-   "symbol": "NASDAQ:USAR",
-   "volRatio": 0.053905037518285646,
-   "stage": "early",
-   "bars": [
-    [
-     1798448400,
-     6.95,
-     6.95,
-     6.78,
-     6.8279
-    ],
-    [
-     1798448700,
-     6.83,
-     6.87,
-     6.78,
-     6.8005
-    ],
-    [
-     1798449000,
-     6.8,
-     6.84,
-     6.79,
-     6.82
-    ],
-    [
-     1798449300,
-     6.79,
-     6.79,
-     6.41,
-     6.4799
-    ],
-    [
-     1798449600,
-     6.48,
-     6.51,
-     6.39,
-     6.4799
-    ],
-    [
-     1798449900,
-     6.47,
-     6.51,
-     6.35,
-     6.43
-    ],
-    [
-     1798450200,
-     6.42,
-     6.47,
-     6.39,
-     6.4402
-    ],
-    [
-     1798450500,
-     6.45,
-     6.53,
-     6.44,
-     6.49
-    ],
-    [
-     1798450800,
-     6.49,
-     6.51,
-     6.45,
-     6.47
-    ],
-    [
-     1798451100,
-     6.48,
-     6.5301,
-     6.46,
-     6.4998
-    ],
-    [
-     1798451400,
-     6.5,
-     6.6,
-     6.5,
-     6.6
-    ],
-    [
-     1798451700,
-     6.59,
-     6.63,
-     6.56,
-     6.5778
-    ],
-    [
-     1798452000,
-     6.57,
-     6.64,
-     6.57,
-     6.63
-    ],
-    [
-     1798452300,
-     6.62,
-     6.65,
-     6.57,
-     6.64
-    ],
-    [
-     1798452600,
-     6.6492,
-     6.73,
-     6.6389,
-     6.72
-    ],
-    [
-     1798452900,
-     6.72,
-     6.73,
-     6.6792,
-     6.73
-    ],
-    [
-     1798453200,
-     6.7201,
-     6.75,
-     6.65,
-     6.6501
-    ],
-    [
-     1798453500,
-     6.65,
-     6.69,
-     6.61,
-     6.68
-    ],
-    [
-     1798453800,
-     6.6798,
-     6.7201,
-     6.6798,
-     6.7
-    ],
-    [
-     1798454100,
-     6.7001,
-     6.76,
-     6.7001,
-     6.73
-    ],
-    [
-     1798454400,
-     6.73,
-     6.73,
-     6.6801,
-     6.7203
-    ],
-    [
-     1798454700,
-     6.7206,
-     6.73,
-     6.7,
-     6.7
-    ],
-    [
-     1798455000,
-     6.7,
-     6.7599,
-     6.675,
-     6.72
-    ],
-    [
-     1798455300,
-     6.7122,
-     6.76,
-     6.7,
-     6.7105
-    ],
-    [
-     1798455600,
-     6.71,
-     6.75,
-     6.69,
-     6.74
-    ],
-    [
-     1798455900,
-     6.7301,
-     6.76,
-     6.72,
-     6.74
-    ],
-    [
-     1798456196,
-     6.72,
-     6.72,
-     6.72,
-     6.72
-    ]
-   ],
-   "news": [
-    {
-     "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
-     "publisher": "Stocktwits",
-     "time": 1798434147,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/usar-mp-uuuu-stocks-jump-050227086.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
-     "publisher": "Stocktwits",
-     "time": 1798422740,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "“90% of Chip Materials Come From China,” per Dan Ives. How Much of That Does Micron’s $3 Billion Plan Cover?",
-     "publisher": "TIKR",
-     "time": 1798388422,
-     "link": "https://finance.yahoo.com/technology/articles/90-chip-materials-come-china-162022653.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Why USA Rare Earth Stock Surged 19.7% This Week",
-     "publisher": "Motley Fool",
-     "time": 1798313319,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-usa-rare-earth-stock-192839104.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
     }
