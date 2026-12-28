@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:55:01+00:00",
+ "at": "2026-12-28T16:00:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.7601,
-   "change": 109.09848484848483,
-   "volume": 24652180,
-   "relative_volume_10d_calc": 3240.6804169788747,
+   "close": 2.7583,
+   "change": 108.96212121212123,
+   "volume": 25676021,
+   "relative_volume_10d_calc": 3375.270602463488,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
-   "Value.Traded": 68040016.8,
+   "Value.Traded": 69350932.721,
    "high": 3.49,
    "premarket_change": 0.7575757575757582,
    "premarket_close": 1.33,
    "premarket_volume": 727,
-   "average_volume_10d_calc": 2472366.8,
+   "average_volume_10d_calc": 2574750.9,
    "open": 1.3422,
-   "VWAP": 2.5307333333333335,
+   "VWAP": 2.511066666666667,
    "premarket_gap": -1.5151515151515165,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 9.971085196581672,
+   "volRatio": 9.972234983974566,
    "stage": "full",
    "bars": [
     [
@@ -173,10 +173,17 @@
     ],
     [
      1798473300,
-     2.7601,
-     2.7601,
-     2.7601,
-     2.7601
+     2.76,
+     2.8399,
+     2.66,
+     2.685
+    ],
+    [
+     1798473599,
+     2.7583,
+     2.7583,
+     2.7583,
+     2.7583
     ]
    ],
    "news": [],
@@ -185,23 +192,23 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 2.92,
-   "change": 37.08920187793427,
-   "volume": 28016343,
-   "relative_volume_10d_calc": 871.4801231802911,
+   "close": 2.9798,
+   "change": 39.89671361502347,
+   "volume": 28129878,
+   "relative_volume_10d_calc": 875.011758118701,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
-   "Value.Traded": 84609355.86,
+   "Value.Traded": 83632940.2818,
    "high": 3.15,
    "premarket_change": 41.31455399061033,
    "premarket_close": 3.01,
    "premarket_volume": 18443032,
-   "average_volume_10d_calc": 2833656.4,
+   "average_volume_10d_calc": 2845009.9,
    "open": 3.015,
-   "VWAP": 2.9899999999999998,
+   "VWAP": 2.9743666666666666,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 9.88699370890557,
+   "volRatio": 9.887444679893733,
    "stage": "full",
    "bars": [
     [
@@ -586,15 +593,22 @@
      1798473000,
      2.94,
      2.97,
-     2.919,
-     2.95
+     2.91,
+     2.92
     ],
     [
-     1798473298,
+     1798473300,
      2.92,
-     2.92,
-     2.92,
-     2.92
+     2.99,
+     2.91,
+     2.9899
+    ],
+    [
+     1798473593,
+     2.9798,
+     2.9798,
+     2.9798,
+     2.9798
     ]
    ],
    "news": [
@@ -612,23 +626,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 3.8201,
-   "change": 11.049418604651162,
-   "volume": 14936690,
-   "relative_volume_10d_calc": 1.704293206769013,
+   "close": 3.9,
+   "change": 13.372093023255815,
+   "volume": 14992158,
+   "relative_volume_10d_calc": 1.7106221682452882,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 67364471.89999999,
+   "Value.Traded": 67239828.63000001,
    "high": 5.4,
    "premarket_change": 25.639534883720934,
    "premarket_close": 4.322,
    "premarket_volume": 3202796,
-   "average_volume_10d_calc": 10252869.9,
+   "average_volume_10d_calc": 10258416.7,
    "open": 4.335,
-   "VWAP": 4.703333333333334,
+   "VWAP": 4.695,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 1.4568301505513104,
+   "volRatio": 1.4614495041910318,
    "stage": "early",
    "bars": [
     [
@@ -1210,14 +1224,21 @@
      4.07,
      4.1,
      3.7501,
-     3.85
+     3.8201
     ],
     [
-     1798473298,
-     3.8201,
-     3.8201,
-     3.8201,
-     3.8201
+     1798473300,
+     3.82,
+     3.95,
+     3.7806,
+     3.92
+    ],
+    [
+     1798473599,
+     3.9,
+     3.9,
+     3.9,
+     3.9
     ]
    ],
    "news": [],
@@ -1226,24 +1247,24 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.445,
-   "change": 17.176870748299322,
-   "volume": 32748471,
-   "relative_volume_10d_calc": 1.6916822099486282,
+   "close": 3.5414,
+   "change": 20.455782312925173,
+   "volume": 34786149,
+   "relative_volume_10d_calc": 1.796942196657739,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
-   "Value.Traded": 113145967.305,
+   "Value.Traded": 121925452.24499999,
    "high": 3.54,
    "premarket_change": 13.265306122448983,
    "premarket_close": 3.33,
    "premarket_volume": 4824583,
-   "average_volume_10d_calc": 21915703.8,
+   "average_volume_10d_calc": 22119471.6,
    "open": 3.35,
-   "VWAP": 3.3216666666666668,
+   "VWAP": 3.3383333333333334,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 1.4942924625582865,
-   "stage": "early",
+   "volRatio": 1.572648281525857,
+   "stage": "full",
    "bars": [
     [
      1798448400,
@@ -1824,14 +1845,21 @@
      3.4899,
      3.53,
      3.42,
-     3.428
+     3.445
     ],
     [
-     1798473298,
-     3.445,
-     3.445,
-     3.445,
-     3.445
+     1798473300,
+     3.4424,
+     3.52,
+     3.43,
+     3.515
+    ],
+    [
+     1798473599,
+     3.5414,
+     3.5414,
+     3.5414,
+     3.5414
     ]
    ],
    "news": [
@@ -1867,21 +1895,21 @@
    "description": "Annovis Bio, Inc.",
    "close": 2.025,
    "change": 16.37931034482758,
-   "volume": 1808740,
-   "relative_volume_10d_calc": 0.687616840860728,
+   "volume": 2017789,
+   "relative_volume_10d_calc": 0.7670896301864987,
    "exchange": "NYSE",
    "price_52_week_high": 4.14,
-   "Value.Traded": 3669571.712,
+   "Value.Traded": 4106200.615,
    "high": 2.08,
    "premarket_change": 2.419540229885059,
    "premarket_close": 1.7821,
    "premarket_volume": 38213,
-   "average_volume_10d_calc": 2586035.1,
+   "average_volume_10d_calc": 2606940,
    "open": 1.78,
-   "VWAP": 1.9362666666666666,
+   "VWAP": 1.9383333333333335,
    "premarket_gap": 2.2988505747126458,
    "symbol": "NYSE:ANVS",
-   "volRatio": 0.6994259281322206,
+   "volRatio": 0.7740066898355927,
    "stage": "early",
    "bars": [
     [
@@ -2176,10 +2204,17 @@
      2.032,
      2.05,
      2.02,
-     2.05
+     2.025
     ],
     [
-     1798473293,
+     1798473300,
+     2.025,
+     2.038,
+     2.0101,
+     2.0101
+    ],
+    [
+     1798473594,
      2.025,
      2.025,
      2.025,
@@ -2192,23 +2227,23 @@
   {
    "name": "AREC",
    "description": "American Resources Corporation",
-   "close": 2.0254,
-   "change": 13.150837988826813,
-   "volume": 1979170,
-   "relative_volume_10d_calc": 0.5529275979337426,
+   "close": 2.045,
+   "change": 14.245810055865915,
+   "volume": 2132952,
+   "relative_volume_10d_calc": 0.59589020946557,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.8,
-   "Value.Traded": 4037308.8829999994,
-   "high": 2.045,
+   "Value.Traded": 4372551.6,
+   "high": 2.07,
    "premarket_change": 3.3519553072625725,
    "premarket_close": 1.85,
    "premarket_volume": 210577,
-   "average_volume_10d_calc": 2784191.3,
+   "average_volume_10d_calc": 2799569.5,
    "open": 1.84,
-   "VWAP": 1.9683,
+   "VWAP": 1.9799999999999995,
    "premarket_gap": 3.9106145251396685,
    "symbol": "NASDAQ:AREC",
-   "volRatio": 0.7108599182821956,
+   "volRatio": 0.7618857113566925,
    "stage": "early",
    "bars": [
     [
@@ -2571,16 +2606,23 @@
     [
      1798473000,
      2.025,
-     2.025,
+     2.0273,
      2.01,
-     2.0199
+     2.0254
     ],
     [
-     1798473222,
-     2.0254,
-     2.0254,
-     2.0254,
-     2.0254
+     1798473300,
+     2.025,
+     2.04,
+     2.02,
+     2.0345
+    ],
+    [
+     1798473576,
+     2.045,
+     2.045,
+     2.045,
+     2.045
     ]
    ],
    "news": [],
@@ -2589,23 +2631,23 @@
   {
    "name": "UAMY",
    "description": "United States Antimony Corporation",
-   "close": 3.045,
-   "change": 11.131386861313853,
-   "volume": 4541782,
-   "relative_volume_10d_calc": 0.41618908845165636,
+   "close": 3.095,
+   "change": 12.956204379562042,
+   "volume": 4809801,
+   "relative_volume_10d_calc": 0.4407491803490051,
    "exchange": "NYSE",
    "price_52_week_high": 12.64,
-   "Value.Traded": 13762053.6382,
+   "Value.Traded": 14669893.049999999,
    "high": 3.08,
    "premarket_change": 9.85401459854013,
    "premarket_close": 3.01,
    "premarket_volume": 615886,
-   "average_volume_10d_calc": 10709563.9,
+   "average_volume_10d_calc": 10736365.8,
    "open": 2.97,
-   "VWAP": 2.9500333333333337,
+   "VWAP": 2.956666666666667,
    "premarket_gap": 10.218978102189773,
    "symbol": "NYSE:UAMY",
-   "volRatio": 0.42408654940655427,
+   "volRatio": 0.44799153545979215,
    "stage": "early",
    "bars": [
     [
@@ -3122,9 +3164,16 @@
     [
      1798473300,
      3.045,
-     3.045,
-     3.045,
-     3.045
+     3.1,
+     3.04,
+     3.0997
+    ],
+    [
+     1798473600,
+     3.095,
+     3.095,
+     3.095,
+     3.095
     ]
    ],
    "news": [],
