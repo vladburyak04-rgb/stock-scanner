@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T14:45:00+00:00",
+ "at": "2026-12-28T14:50:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 2.95,
-   "change": 38.497652582159645,
-   "volume": 18423928,
-   "relative_volume_10d_calc": 0.17604396707488457,
+   "close": 2.99,
+   "change": 40.375586854460124,
+   "volume": 23118851,
+   "relative_volume_10d_calc": 719.1380801294015,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
-   "Value.Traded": 11953.56,
-   "high": 2.15,
-   "premarket_change": 42.723004694835694,
-   "premarket_close": 3.04,
-   "premarket_volume": 18423928,
-   "average_volume_10d_calc": 32148,
+   "Value.Traded": 67666564.9919,
+   "high": 3.05,
+   "premarket_change": 41.31455399061033,
+   "premarket_close": 3.01,
+   "premarket_volume": 18443032,
+   "average_volume_10d_calc": 2343907.2,
    "open": 3.015,
-   "VWAP": null,
+   "VWAP": 2.935633333333333,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 573.097175563021,
+   "volRatio": 9.863381536606909,
    "stage": "full",
    "bars": [
     [
@@ -323,14 +323,21 @@
      2.88,
      3.0,
      2.8,
-     2.94
+     2.945
     ],
     [
      1798469100,
      2.95,
+     3.11,
      2.95,
-     2.95,
-     2.95
+     2.98
+    ],
+    [
+     1798469399,
+     2.99,
+     2.99,
+     2.99,
+     2.99
     ]
    ],
    "news": [
@@ -348,23 +355,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 5.0999,
-   "change": 48.25290697674418,
-   "volume": 3196265,
-   "relative_volume_10d_calc": 2.8905741441734336,
+   "close": 5.13,
+   "change": 49.127906976744185,
+   "volume": 5052612,
+   "relative_volume_10d_calc": 0.5765087384179224,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 67660744.24,
-   "high": 4.04,
-   "premarket_change": 26.72965116279069,
-   "premarket_close": 4.3595,
-   "premarket_volume": 3196265,
-   "average_volume_10d_calc": 8764155.1,
+   "Value.Traded": 23646224.16,
+   "high": 4.69,
+   "premarket_change": 25.639534883720934,
+   "premarket_close": 4.322,
+   "premarket_volume": 3202796,
+   "average_volume_10d_calc": 9264462.1,
    "open": 4.335,
-   "VWAP": null,
+   "VWAP": 4.523333333333333,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.3646974481316516,
+   "volRatio": 0.5453756457161177,
    "stage": "full",
    "bars": [
     [
@@ -852,10 +859,17 @@
     ],
     [
      1798469100,
-     5.0999,
-     5.0999,
-     5.0999,
-     5.0999
+     5.1175,
+     5.4,
+     5.05,
+     5.06
+    ],
+    [
+     1798469399,
+     5.13,
+     5.13,
+     5.13,
+     5.13
     ]
    ],
    "news": [],
