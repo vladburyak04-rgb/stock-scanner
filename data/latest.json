@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T12:20:01+00:00",
+ "at": "2026-12-28T12:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 3.12,
-   "change": 46.47887323943662,
-   "volume": 5026717,
+   "close": 3.201,
+   "change": 50.28169014084507,
+   "volume": 5814346,
    "relative_volume_10d_calc": 0.17604396707488457,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
    "Value.Traded": 11953.56,
    "high": 2.15,
-   "premarket_change": 37.558685446009406,
-   "premarket_close": 2.93,
-   "premarket_volume": 5026717,
+   "premarket_change": 30.04225352112676,
+   "premarket_close": 2.7699,
+   "premarket_volume": 5814346,
    "average_volume_10d_calc": 32148,
    "open": 2.07,
    "VWAP": 2.1166666666666667,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 156.3617332337937,
+   "volRatio": 180.8618265521961,
    "stage": "full",
    "bars": [
     [
@@ -123,36 +123,52 @@
      3.12
     ],
     [
-     1798460399,
+     1798460400,
      3.12,
-     3.12,
-     3.12,
-     3.12
+     3.34,
+     3.09,
+     3.29
+    ],
+    [
+     1798460699,
+     3.201,
+     3.201,
+     3.201,
+     3.201
     ]
    ],
-   "news": [],
-   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
+   "news": [
+    {
+     "title": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.",
+     "publisher": "GlobeNewswire",
+     "time": 1798456200,
+     "link": "https://finance.yahoo.com/technology/ai/articles/simpple-ltd-announces-commencement-ai-111000289.html",
+     "cat": "💬 באזז (AI / קריפטו)",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "💬 באזז (AI / קריפטו)"
   },
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
    "close": 3.94,
    "change": 14.534883720930235,
-   "volume": 2013900,
+   "volume": 2026308,
    "relative_volume_10d_calc": 2.8905741441734336,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
    "Value.Traded": 67660744.24,
    "high": 4.04,
-   "premarket_change": 18.02325581395348,
-   "premarket_close": 4.06,
-   "premarket_volume": 2013900,
+   "premarket_change": 16.56976744186046,
+   "premarket_close": 4.01,
+   "premarket_volume": 2026308,
    "average_volume_10d_calc": 8764155.1,
    "open": 3.77,
    "VWAP": 3.5562,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.22978826561387533,
+   "volRatio": 0.23120403243434157,
    "stage": "early",
    "bars": [
     [
@@ -433,10 +449,17 @@
      4.04,
      4.04,
      3.94,
-     3.95
+     3.94
     ],
     [
-     1798460392,
+     1798460400,
+     3.92,
+     3.93,
+     3.91,
+     3.9203
+    ],
+    [
+     1798460694,
      3.94,
      3.94,
      3.94,
@@ -449,23 +472,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.27,
-   "change": 11.22448979591837,
-   "volume": 1299852,
+   "close": 3.2699,
+   "change": 11.22108843537415,
+   "volume": 1374979,
    "relative_volume_10d_calc": 1.6989447448783674,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
    "Value.Traded": 86094433.74,
    "high": 3,
-   "premarket_change": 10.472789115646261,
-   "premarket_close": 3.2479,
-   "premarket_volume": 1299852,
+   "premarket_change": 12.925170068027208,
+   "premarket_close": 3.32,
+   "premarket_volume": 1374979,
    "average_volume_10d_calc": 19358524.2,
    "open": 2.66,
    "VWAP": 2.828333333333333,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 0.06714623421551938,
+   "volRatio": 0.0710270569075715,
    "stage": "early",
    "bars": [
     [
@@ -746,17 +769,32 @@
      3.2784,
      3.28,
      3.24,
-     3.25
+     3.27
     ],
     [
-     1798460398,
+     1798460400,
+     3.2684,
      3.27,
-     3.27,
-     3.27,
+     3.26,
      3.27
+    ],
+    [
+     1798460698,
+     3.2699,
+     3.2699,
+     3.2699,
+     3.2699
     ]
    ],
    "news": [
+    {
+     "title": "Top Premarket Gainers",
+     "publisher": "MT Newswires",
+     "time": 1798460155,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-121555602.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
     {
      "title": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight",
      "publisher": "24/7 Wall St.",
