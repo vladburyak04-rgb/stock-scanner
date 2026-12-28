@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T13:15:00+00:00",
+ "at": "2026-12-28T13:20:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 2.9599,
-   "change": 38.962441314554,
-   "volume": 14007367,
+   "close": 2.87,
+   "change": 34.7417840375587,
+   "volume": 14352861,
    "relative_volume_10d_calc": 0.17604396707488457,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
    "Value.Traded": 11953.56,
    "high": 2.15,
-   "premarket_change": 47.887323943661976,
-   "premarket_close": 3.15,
-   "premarket_volume": 14007367,
+   "premarket_change": 42.723004694835694,
+   "premarket_close": 3.04,
+   "premarket_volume": 14352861,
    "average_volume_10d_calc": 32148,
    "open": 2.07,
    "VWAP": 2.1166666666666667,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 435.7150367052383,
+   "volRatio": 446.4620194102277,
    "stage": "full",
    "bars": [
     [
@@ -197,48 +197,46 @@
      2.9701,
      3.03,
      2.93,
-     2.95
+     2.9599
     ],
     [
-     1798463696,
-     2.9599,
-     2.9599,
-     2.9599,
-     2.9599
+     1798463700,
+     2.9593,
+     3.0399,
+     2.9,
+     2.913
+    ],
+    [
+     1798463998,
+     2.87,
+     2.87,
+     2.87,
+     2.87
     ]
    ],
-   "news": [
-    {
-     "title": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.",
-     "publisher": "GlobeNewswire",
-     "time": 1798456200,
-     "link": "https://finance.yahoo.com/technology/ai/articles/simpple-ltd-announces-commencement-ai-111000289.html",
-     "cat": "💬 באזז (AI / קריפטו)",
-     "level": "weak"
-    }
-   ],
-   "catalyst": "💬 באזז (AI / קריפטו)"
+   "news": [],
+   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
   },
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.09,
-   "change": 18.89534883720929,
-   "volume": 2201535,
+   "close": 4.12,
+   "change": 19.76744186046513,
+   "volume": 2216570,
    "relative_volume_10d_calc": 2.8905741441734336,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
    "Value.Traded": 67660744.24,
    "high": 4.04,
-   "premarket_change": 20.058139534883722,
-   "premarket_close": 4.13,
-   "premarket_volume": 2201535,
+   "premarket_change": 21.70930232558139,
+   "premarket_close": 4.1868,
+   "premarket_volume": 2216570,
    "average_volume_10d_calc": 8764155.1,
    "open": 3.77,
    "VWAP": 3.5562,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.2511976311327489,
+   "volRatio": 0.25291314162160367,
    "stage": "early",
    "bars": [
     [
@@ -596,14 +594,21 @@
      4.1,
      4.129,
      4.07,
-     4.12
+     4.09
     ],
     [
-     1798463640,
-     4.09,
-     4.09,
-     4.09,
-     4.09
+     1798463700,
+     4.08,
+     4.24,
+     4.08,
+     4.149
+    ],
+    [
+     1798463979,
+     4.12,
+     4.12,
+     4.12,
+     4.12
     ]
    ],
    "news": [],
@@ -612,23 +617,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.3597,
-   "change": 14.275510204081643,
-   "volume": 2249958,
+   "close": 3.36,
+   "change": 14.28571428571428,
+   "volume": 2375475,
    "relative_volume_10d_calc": 1.6989447448783674,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
    "Value.Traded": 86094433.74,
    "high": 3,
-   "premarket_change": 13.574829931972799,
-   "premarket_close": 3.3391,
-   "premarket_volume": 2249958,
+   "premarket_change": 13.38775510204082,
+   "premarket_close": 3.3336,
+   "premarket_volume": 2375475,
    "average_volume_10d_calc": 19358524.2,
    "open": 2.66,
    "VWAP": 2.828333333333333,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 0.11622569865113995,
+   "volRatio": 0.12270950902342029,
    "stage": "early",
    "bars": [
     [
@@ -986,14 +991,21 @@
      3.355,
      3.36,
      3.34,
-     3.34
+     3.3597
     ],
     [
-     1798463697,
-     3.3597,
-     3.3597,
-     3.3597,
-     3.3597
+     1798463700,
+     3.35,
+     3.36,
+     3.35,
+     3.36
+    ],
+    [
+     1798463997,
+     3.36,
+     3.36,
+     3.36,
+     3.36
     ]
    ],
    "news": [
