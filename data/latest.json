@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T09:20:00+00:00",
+ "at": "2026-12-28T09:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,9 +19,9 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.2406,
-   "change": 10.224489795918368,
-   "volume": 138607,
+   "close": 3.27,
+   "change": 11.22448979591837,
+   "volume": 220437,
    "relative_volume_10d_calc": 1.6989447448783674,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
@@ -29,13 +29,13 @@
    "high": 3,
    "premarket_change": 14.285714285714285,
    "premarket_close": 3.36,
-   "premarket_volume": 138607,
+   "premarket_volume": 220437,
    "average_volume_10d_calc": 19358524.2,
    "open": 2.66,
    "VWAP": 2.828333333333333,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 0.0071599982812739415,
+   "volRatio": 0.01138707670701468,
    "stage": "early",
    "bars": [
     [
@@ -64,14 +64,21 @@
      3.3505,
      3.37,
      3.2,
-     3.2525
+     3.2406
     ],
     [
-     1798449599,
-     3.2406,
-     3.2406,
-     3.2406,
-     3.2406
+     1798449600,
+     3.25,
+     3.29,
+     3.22,
+     3.27
+    ],
+    [
+     1798449899,
+     3.27,
+     3.27,
+     3.27,
+     3.27
     ]
    ],
    "news": [
