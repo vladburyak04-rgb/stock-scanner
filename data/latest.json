@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T12:40:00+00:00",
+ "at": "2026-12-28T12:45:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,9 +19,9 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 3.3059,
-   "change": 55.20657276995304,
-   "volume": 8723688,
+   "close": 3.18,
+   "change": 49.29577464788735,
+   "volume": 9809317,
    "relative_volume_10d_calc": 0.17604396707488457,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
@@ -29,13 +29,13 @@
    "high": 2.15,
    "premarket_change": 52.112676056338046,
    "premarket_close": 3.24,
-   "premarket_volume": 8723688,
+   "premarket_volume": 9809317,
    "average_volume_10d_calc": 32148,
    "open": 2.07,
    "VWAP": 2.1166666666666667,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 271.36020903322134,
+   "volRatio": 305.12993032225955,
    "stage": "full",
    "bars": [
     [
@@ -148,14 +148,21 @@
      3.1799,
      3.45,
      3.1,
-     3.421
+     3.3059
     ],
     [
-     1798461599,
-     3.3059,
-     3.3059,
-     3.3059,
-     3.3059
+     1798461600,
+     3.3067,
+     3.4299,
+     3.24,
+     3.25
+    ],
+    [
+     1798461899,
+     3.18,
+     3.18,
+     3.18,
+     3.18
     ]
    ],
    "news": [
@@ -173,23 +180,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.17,
-   "change": 21.220930232558132,
-   "volume": 2091340,
+   "close": 4.1283,
+   "change": 20.00872093023256,
+   "volume": 2116730,
    "relative_volume_10d_calc": 2.8905741441734336,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
    "Value.Traded": 67660744.24,
    "high": 4.04,
-   "premarket_change": 14.244186046511635,
-   "premarket_close": 3.93,
-   "premarket_volume": 2091340,
+   "premarket_change": 18.02325581395348,
+   "premarket_close": 4.06,
+   "premarket_volume": 2116730,
    "average_volume_10d_calc": 8764155.1,
    "open": 3.77,
    "VWAP": 3.5562,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.23862425711749444,
+   "volRatio": 0.24152128480702037,
    "stage": "full",
    "bars": [
     [
@@ -496,16 +503,23 @@
     [
      1798461300,
      4.12,
-     4.15,
+     4.17,
      4.1,
-     4.1
+     4.17
     ],
     [
-     1798461595,
-     4.17,
-     4.17,
-     4.17,
-     4.17
+     1798461600,
+     4.16,
+     4.18,
+     4.11,
+     4.1108
+    ],
+    [
+     1798461854,
+     4.1283,
+     4.1283,
+     4.1283,
+     4.1283
     ]
    ],
    "news": [],
@@ -514,23 +528,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.32,
-   "change": 12.925170068027203,
-   "volume": 1535269,
+   "close": 3.3245,
+   "change": 13.078231292517017,
+   "volume": 1564991,
    "relative_volume_10d_calc": 1.6989447448783674,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
    "Value.Traded": 86094433.74,
    "high": 3,
-   "premarket_change": 10.901360544217688,
-   "premarket_close": 3.2605,
-   "premarket_volume": 1535269,
+   "premarket_change": 11.56462585034013,
+   "premarket_close": 3.28,
+   "premarket_volume": 1564991,
    "average_volume_10d_calc": 19358524.2,
    "open": 2.66,
    "VWAP": 2.828333333333333,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 0.0793071302408476,
+   "volRatio": 0.0808424745518566,
    "stage": "early",
    "bars": [
     [
@@ -842,11 +856,18 @@
      3.32
     ],
     [
-     1798461599,
+     1798461600,
      3.32,
      3.32,
-     3.32,
-     3.32
+     3.3099,
+     3.3166
+    ],
+    [
+     1798461893,
+     3.3245,
+     3.3245,
+     3.3245,
+     3.3245
     ]
    ],
    "news": [
