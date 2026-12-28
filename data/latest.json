@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T13:45:00+00:00",
+ "at": "2026-12-28T13:50:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SPPL",
    "description": "SIMPPLE LTD.",
-   "close": 3.04,
-   "change": 42.723004694835694,
-   "volume": 15493189,
+   "close": 2.94,
+   "change": 38.0281690140845,
+   "volume": 15587229,
    "relative_volume_10d_calc": 0.17604396707488457,
    "exchange": "NASDAQ",
    "price_52_week_high": 4.6,
    "Value.Traded": 11953.56,
    "high": 2.15,
-   "premarket_change": 36.09859154929577,
-   "premarket_close": 2.8989,
-   "premarket_volume": 15493189,
+   "premarket_change": 35.21126760563381,
+   "premarket_close": 2.88,
+   "premarket_volume": 15587229,
    "average_volume_10d_calc": 32148,
    "open": 2.07,
    "VWAP": 2.1166666666666667,
    "premarket_gap": 20.187793427230055,
    "symbol": "NASDAQ:SPPL",
-   "volRatio": 481.93321513002365,
+   "volRatio": 484.858435983576,
    "stage": "full",
    "bars": [
     [
@@ -239,14 +239,21 @@
      2.9,
      3.15,
      2.8903,
-     3.03
+     3.0308
     ],
     [
-     1798465499,
-     3.04,
-     3.04,
-     3.04,
-     3.04
+     1798465500,
+     3.03,
+     3.05,
+     2.95,
+     3.0
+    ],
+    [
+     1798465799,
+     2.94,
+     2.94,
+     2.94,
+     2.94
     ]
    ],
    "news": [
@@ -264,23 +271,23 @@
   {
    "name": "EHGO",
    "description": "Eshallgo International Inc",
-   "close": 4.2,
-   "change": 22.09302325581397,
-   "volume": 2265447,
-   "relative_volume_10d_calc": 2.8915262210015493,
+   "close": 4.4017,
+   "change": 27.956395348837205,
+   "volume": 2272278,
+   "relative_volume_10d_calc": 2.8905741441734336,
    "exchange": "NASDAQ",
    "price_52_week_high": 33.75,
-   "Value.Traded": 67683871.36,
+   "Value.Traded": 67660744.24,
    "high": 4.04,
-   "premarket_change": 20.93023255813954,
-   "premarket_close": 4.16,
-   "premarket_volume": 2265447,
-   "average_volume_10d_calc": 8764912,
+   "premarket_change": 20.63953488372094,
+   "premarket_close": 4.15,
+   "premarket_volume": 2272278,
+   "average_volume_10d_calc": 8764155.1,
    "open": 3.77,
-   "VWAP": 3.5561999999999996,
+   "VWAP": 3.5562,
    "premarket_gap": 14.825581395348845,
    "symbol": "NASDAQ:EHGO",
-   "volRatio": 0.25846774046333837,
+   "volRatio": 0.2592694873690677,
    "stage": "full",
    "bars": [
     [
@@ -678,16 +685,23 @@
     [
      1798465200,
      4.16,
-     4.18,
+     4.2,
      4.16,
-     4.16
+     4.2
     ],
     [
-     1798465496,
+     1798465500,
      4.2,
-     4.2,
-     4.2,
-     4.2
+     4.35,
+     4.19,
+     4.34
+    ],
+    [
+     1798465798,
+     4.4017,
+     4.4017,
+     4.4017,
+     4.4017
     ]
    ],
    "news": [],
@@ -696,23 +710,23 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 3.415,
-   "change": 16.156462585034028,
-   "volume": 2718515,
-   "relative_volume_10d_calc": 1.7003758682934218,
+   "close": 3.4295,
+   "change": 16.649659863945576,
+   "volume": 2833651,
+   "relative_volume_10d_calc": 1.6989447448783674,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
-   "Value.Traded": 86167422.17999999,
+   "Value.Traded": 86094433.74,
    "high": 3,
-   "premarket_change": 14.96598639455782,
-   "premarket_close": 3.38,
-   "premarket_volume": 2718515,
-   "average_volume_10d_calc": 19361100,
+   "premarket_change": 15.03061224489796,
+   "premarket_close": 3.3819,
+   "premarket_volume": 2833651,
+   "average_volume_10d_calc": 19358524.2,
    "open": 2.66,
    "VWAP": 2.828333333333333,
    "premarket_gap": 15.986394557823136,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 0.14041118531488397,
+   "volRatio": 0.1463774289157848,
    "stage": "early",
    "bars": [
     [
@@ -1112,14 +1126,21 @@
      3.36,
      3.44,
      3.36,
-     3.4297
+     3.415
     ],
     [
-     1798465498,
-     3.415,
-     3.415,
-     3.415,
-     3.415
+     1798465500,
+     3.4117,
+     3.4267,
+     3.4,
+     3.4205
+    ],
+    [
+     1798465799,
+     3.4295,
+     3.4295,
+     3.4295,
+     3.4295
     ]
    ],
    "news": [
