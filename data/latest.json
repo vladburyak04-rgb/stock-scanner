@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T12:30:00+00:00",
+ "at": "2026-12-29T12:35:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.85,
-   "change": 18.257261410788384,
-   "volume": 2953720,
+   "close": 2.83,
+   "change": 17.427385892116188,
+   "volume": 3462941,
    "relative_volume_10d_calc": 5879.242944091704,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
    "Value.Traded": 107784813.49000001,
    "high": 3.49,
-   "premarket_change": 23.651452282157667,
-   "premarket_close": 2.98,
-   "premarket_volume": 2953720,
+   "premarket_change": 18.327800829875518,
+   "premarket_close": 2.8517,
+   "premarket_volume": 3462941,
    "average_volume_10d_calc": 4479547.7,
    "open": 1.3422,
    "VWAP": 2.414066666666667,
    "premarket_gap": -2.4896265560165993,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 0.659379070793241,
+   "volRatio": 0.7730559493763176,
    "stage": "early",
    "bars": [
     [
@@ -302,95 +302,25 @@
      2.85,
      2.92,
      2.8,
-     2.8774
+     2.85
     ],
     [
-     1798547395,
-     2.85,
-     2.85,
-     2.85,
-     2.85
+     1798547400,
+     2.87,
+     2.88,
+     2.83,
+     2.83
+    ],
+    [
+     1798547697,
+     2.83,
+     2.83,
+     2.83,
+     2.83
     ]
    ],
    "news": [],
    "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
-  },
-  {
-   "name": "LZM",
-   "description": "Lifezone Metals Limited",
-   "close": 4.6701,
-   "change": 10.143867924528283,
-   "volume": 429216,
-   "relative_volume_10d_calc": 1.1239714546094792,
-   "exchange": "NYSE",
-   "price_52_week_high": 6.4,
-   "Value.Traded": 2168073.12,
-   "high": 4.3,
-   "premarket_change": 19.172169811320753,
-   "premarket_close": 5.0529,
-   "premarket_volume": 429216,
-   "average_volume_10d_calc": 455891.7,
-   "open": 3.76,
-   "VWAP": 4.0633333333333335,
-   "premarket_gap": 1.1792452830188638,
-   "symbol": "NYSE:LZM",
-   "volRatio": 0.9414867610004745,
-   "stage": "early",
-   "bars": [
-    [
-     1798545900,
-     4.29,
-     4.3,
-     4.25,
-     4.29
-    ],
-    [
-     1798546200,
-     4.3,
-     5.29,
-     4.3,
-     5.0912
-    ],
-    [
-     1798546500,
-     5.0855,
-     5.12,
-     4.5509,
-     4.805
-    ],
-    [
-     1798546800,
-     4.8016,
-     4.84,
-     4.3,
-     4.5349
-    ],
-    [
-     1798547100,
-     4.5,
-     4.7291,
-     4.5,
-     4.6609
-    ],
-    [
-     1798547398,
-     4.6701,
-     4.6701,
-     4.6701,
-     4.6701
-    ]
-   ],
-   "news": [
-    {
-     "title": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
-     "publisher": "Business Wire",
-     "time": 1798546260,
-     "link": "https://finance.yahoo.com/markets/commodities/articles/lifezone-metals-announces-exclusive-memorandum-121100049.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    }
-   ],
-   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   }
  ]
 }
