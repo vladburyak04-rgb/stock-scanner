@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T12:20:00+00:00",
+ "at": "2026-12-29T12:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.89,
-   "change": 19.917012448132777,
-   "volume": 691898,
+   "close": 2.86,
+   "change": 18.672199170124458,
+   "volume": 2036028,
    "relative_volume_10d_calc": 5879.242944091704,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
    "Value.Traded": 107784813.49000001,
    "high": 3.49,
-   "premarket_change": 20.746887966804977,
-   "premarket_close": 2.91,
-   "premarket_volume": 691898,
+   "premarket_change": 26.556016597510357,
+   "premarket_close": 3.05,
+   "premarket_volume": 2036028,
    "average_volume_10d_calc": 4479547.7,
    "open": 1.3422,
    "VWAP": 2.414066666666667,
    "premarket_gap": -2.4896265560165993,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 0.15445711181957053,
+   "volRatio": 0.45451642361124983,
    "stage": "early",
    "bars": [
     [
@@ -287,15 +287,22 @@
      1798546500,
      2.9,
      2.99,
-     2.87,
-     2.93
+     2.84,
+     2.89
     ],
     [
-     1798546797,
-     2.89,
-     2.89,
-     2.89,
-     2.89
+     1798546800,
+     2.8996,
+     2.93,
+     2.8305,
+     2.865
+    ],
+    [
+     1798547098,
+     2.86,
+     2.86,
+     2.86,
+     2.86
     ]
    ],
    "news": [],
