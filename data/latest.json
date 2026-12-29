@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T10:15:00+00:00",
+ "at": "2026-12-29T10:20:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "XRX",
    "description": "Xerox Holdings Corporation",
-   "close": 2.105,
-   "change": 18.926553672316395,
-   "volume": 1558906,
+   "close": 2.0896,
+   "change": 18.05649717514124,
+   "volume": 1630526,
    "relative_volume_10d_calc": 2.932741351053503,
    "exchange": "NASDAQ",
    "price_52_week_high": 3.78,
    "Value.Traded": 145280745.09,
    "high": 1.885,
-   "premarket_change": 17.53672316384181,
-   "premarket_close": 2.0804,
-   "premarket_volume": 1558906,
+   "premarket_change": 19.20903954802259,
+   "premarket_close": 2.11,
+   "premarket_volume": 1630526,
    "average_volume_10d_calc": 34844852.8,
    "open": 1.39,
    "VWAP": 1.6533333333333333,
    "premarket_gap": 16.384180790960453,
    "symbol": "NASDAQ:XRX",
-   "volRatio": 0.044738487171913095,
+   "volRatio": 0.046793884002288,
    "stage": "early",
    "bars": [
     [
@@ -140,15 +140,22 @@
      1798539000,
      2.1497,
      2.1497,
-     2.1199,
-     2.1199
+     2.1,
+     2.105
     ],
     [
-     1798539286,
-     2.105,
-     2.105,
-     2.105,
-     2.105
+     1798539300,
+     2.1097,
+     2.1097,
+     2.08,
+     2.09
+    ],
+    [
+     1798539593,
+     2.0896,
+     2.0896,
+     2.0896,
+     2.0896
     ]
    ],
    "news": [
