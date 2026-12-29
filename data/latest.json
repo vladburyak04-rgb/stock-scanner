@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T14:10:00+00:00",
+ "at": "2026-12-29T14:15:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 6.5,
-   "change": 27.701375245579563,
-   "volume": 1962312,
+   "close": 6.5961,
+   "change": 29.589390962671903,
+   "volume": 2030658,
    "relative_volume_10d_calc": 0.6405079842013377,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 10944090.44,
    "high": 5.3,
-   "premarket_change": 26.719056974459733,
-   "premarket_close": 6.45,
-   "premarket_volume": 1962312,
+   "premarket_change": 25.147347740667982,
+   "premarket_close": 6.37,
+   "premarket_volume": 2030658,
    "average_volume_10d_calc": 3571169.6,
    "open": 4.49,
    "VWAP": 4.796666666666667,
    "premarket_gap": 1.7681728880157142,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.5494872044161666,
+   "volRatio": 0.568625472170238,
    "stage": "full",
    "bars": [
     [
@@ -315,15 +315,22 @@
      1798553100,
      6.815,
      6.84,
-     6.65,
-     6.7634
+     6.4501,
+     6.5045
     ],
     [
-     1798553399,
+     1798553400,
+     6.5013,
+     6.6,
      6.5,
-     6.5,
-     6.5,
-     6.5
+     6.5033
+    ],
+    [
+     1798553699,
+     6.5961,
+     6.5961,
+     6.5961,
+     6.5961
     ]
    ],
    "news": [],
@@ -332,23 +339,23 @@
   {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.7789,
-   "change": 15.307053941908721,
-   "volume": 4812225,
+   "close": 2.8,
+   "change": 16.18257261410787,
+   "volume": 4852442,
    "relative_volume_10d_calc": 5879.242944091704,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
    "Value.Traded": 107784813.49000001,
    "high": 3.49,
-   "premarket_change": 17.427385892116178,
-   "premarket_close": 2.83,
-   "premarket_volume": 4812225,
+   "premarket_change": 15.767634854771778,
+   "premarket_close": 2.79,
+   "premarket_volume": 4852442,
    "average_volume_10d_calc": 4479547.7,
    "open": 1.3422,
    "VWAP": 2.414066666666667,
    "premarket_gap": -2.4896265560165993,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 1.0742658237571618,
+   "volRatio": 1.0832437390944625,
    "stage": "early",
    "bars": [
     [
@@ -754,15 +761,22 @@
      1798553100,
      2.79,
      2.79,
-     2.76,
-     2.76
+     2.75,
+     2.7789
     ],
     [
-     1798553399,
-     2.7789,
-     2.7789,
-     2.7789,
-     2.7789
+     1798553400,
+     2.78,
+     2.8,
+     2.76,
+     2.8
+    ],
+    [
+     1798553692,
+     2.8,
+     2.8,
+     2.8,
+     2.8
     ]
    ],
    "news": [],
