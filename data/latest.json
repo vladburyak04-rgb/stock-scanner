@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T19:55:00+00:00",
+ "at": "2026-12-29T20:00:02+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "AUC",
    "description": "ATIF Holdings Limited",
-   "close": 2.67,
-   "change": 81.63265306122449,
-   "volume": 4406183,
-   "relative_volume_10d_calc": 24.90519912592373,
+   "close": 2.625,
+   "change": 78.57142857142858,
+   "volume": 4445550,
+   "relative_volume_10d_calc": 25.12771439004014,
    "exchange": "NASDAQ",
    "price_52_week_high": 9.5,
-   "Value.Traded": 11676384.95,
+   "Value.Traded": 11736252,
    "high": 2.7,
    "premarket_change": 1.897959183673472,
    "premarket_close": 1.4979,
    "premarket_volume": 6216,
-   "average_volume_10d_calc": 572121.4,
+   "average_volume_10d_calc": 576058.1,
    "open": 1.54,
-   "VWAP": 2.2866666666666666,
+   "VWAP": 2.283333333333333,
    "premarket_gap": 0,
    "symbol": "NASDAQ:AUC",
-   "volRatio": 7.701482587436862,
+   "volRatio": 7.717190332016858,
    "stage": "full",
    "bars": [
     [
@@ -510,16 +510,23 @@
     [
      1798573800,
      2.655,
-     2.67,
+     2.671,
      2.65,
-     2.6504
+     2.67
     ],
     [
-     1798574076,
-     2.67,
-     2.67,
-     2.67,
-     2.67
+     1798574100,
+     2.68,
+     2.68,
+     2.58,
+     2.6101
+    ],
+    [
+     1798574395,
+     2.625,
+     2.625,
+     2.625,
+     2.625
     ]
    ],
    "news": [],
@@ -528,23 +535,23 @@
   {
    "name": "VAI",
    "description": "Valor Energy Incorporated",
-   "close": 3.7303,
-   "change": 35.64727272727273,
-   "volume": 1357416,
-   "relative_volume_10d_calc": 63.21383665372041,
+   "close": 3.7639,
+   "change": 36.869090909090914,
+   "volume": 1359828,
+   "relative_volume_10d_calc": 63.3261616697868,
    "exchange": "NASDAQ",
    "price_52_week_high": 4,
-   "Value.Traded": 5036013.36,
+   "Value.Traded": 5017765.32,
    "high": 3.98,
    "premarket_change": null,
    "premarket_close": null,
    "premarket_volume": null,
-   "average_volume_10d_calc": 155378.7,
+   "average_volume_10d_calc": 155619.9,
    "open": 2.832,
-   "VWAP": 3.4800000000000004,
+   "VWAP": 3.473333333333333,
    "premarket_gap": null,
    "symbol": "NASDAQ:VAI",
-   "volRatio": 8.736178124800889,
+   "volRatio": 8.738136960632927,
    "stage": "full",
    "bars": [
     [
@@ -905,11 +912,18 @@
      3.69
     ],
     [
-     1798574082,
+     1798573800,
      3.7303,
      3.7303,
      3.7303,
      3.7303
+    ],
+    [
+     1798574165,
+     3.7639,
+     3.7639,
+     3.7639,
+     3.7639
     ]
    ],
    "news": [],
@@ -918,23 +932,23 @@
   {
    "name": "NFE",
    "description": "New Fortress Energy Inc.",
-   "close": 7.7268,
-   "change": 38.97122302158274,
-   "volume": 1174738,
-   "relative_volume_10d_calc": 2.4756223258632946,
+   "close": 7.76,
+   "change": 39.568345323741006,
+   "volume": 1184871,
+   "relative_volume_10d_calc": 2.4969764329305493,
    "exchange": "NASDAQ",
    "price_52_week_high": 99,
-   "Value.Traded": 8540345.26,
-   "high": 7.339,
+   "Value.Traded": 8661407.01,
+   "high": 7.34,
    "premarket_change": -1.079136690647475,
    "premarket_close": 5.5,
    "premarket_volume": 7322,
-   "average_volume_10d_calc": 564249,
+   "average_volume_10d_calc": 565262.3,
    "open": 5.5,
-   "VWAP": 6.703,
+   "VWAP": 6.716666666666666,
    "premarket_gap": 4.2967625899280595,
    "symbol": "NASDAQ:NFE",
-   "volRatio": 2.081949635710475,
+   "volRatio": 2.0961436840914383,
    "stage": "full",
    "bars": [
     [
@@ -1458,16 +1472,23 @@
     [
      1798573800,
      7.6956,
-     7.79,
+     7.8599,
      7.63,
-     7.72
+     7.7268
     ],
     [
-     1798574095,
-     7.7268,
-     7.7268,
-     7.7268,
-     7.7268
+     1798574100,
+     7.705,
+     7.85,
+     7.705,
+     7.755
+    ],
+    [
+     1798574383,
+     7.76,
+     7.76,
+     7.76,
+     7.76
     ]
    ],
    "news": [
@@ -1493,23 +1514,23 @@
   {
    "name": "JEM",
    "description": "707 Cayman Holdings Limited",
-   "close": 6.2003,
-   "change": 25.207996768982245,
-   "volume": 1281003,
-   "relative_volume_10d_calc": 4.474308022902745,
+   "close": 6.2768,
+   "change": 26.75282714054927,
+   "volume": 1283419,
+   "relative_volume_10d_calc": 4.482746666827336,
    "exchange": "NASDAQ",
    "price_52_week_high": 2704.8,
-   "Value.Traded": 8031888.81,
+   "Value.Traded": 8149710.649999999,
    "high": 6.3803,
    "premarket_change": 12.479806138933771,
    "premarket_close": 5.57,
    "premarket_volume": 477956,
-   "average_volume_10d_calc": 403340.145,
+   "average_volume_10d_calc": 403581.745,
    "open": 5.54,
-   "VWAP": 5.726766666666666,
+   "VWAP": 5.753433333333334,
    "premarket_gap": 14.701130856219704,
    "symbol": "NASDAQ:JEM",
-   "volRatio": 3.1759868584368163,
+   "volRatio": 3.180071982690892,
    "stage": "full",
    "bars": [
     [
@@ -2075,16 +2096,23 @@
     [
      1798573800,
      6.2,
-     6.2,
+     6.2003,
      6.15,
-     6.15
+     6.2003
     ],
     [
-     1798574093,
-     6.2003,
-     6.2003,
-     6.2003,
-     6.2003
+     1798574100,
+     6.2937,
+     6.2937,
+     6.1885,
+     6.1885
+    ],
+    [
+     1798574292,
+     6.2768,
+     6.2768,
+     6.2768,
+     6.2768
     ]
    ],
    "news": [],
@@ -2093,23 +2121,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 6.4394,
-   "change": 26.510805500982325,
-   "volume": 12915022,
-   "relative_volume_10d_calc": 3.616468397356429,
+   "close": 6.35,
+   "change": 24.754420432220027,
+   "volume": 12970814,
+   "relative_volume_10d_calc": 3.6320912902036353,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
-   "Value.Traded": 82656140.80000001,
+   "Value.Traded": 81966464.9102,
    "high": 7.87,
    "premarket_change": 31.041257367387036,
    "premarket_close": 6.67,
    "premarket_volume": 2996521,
-   "average_volume_10d_calc": 4861627.9,
+   "average_volume_10d_calc": 4867207.1,
    "open": 6.719,
-   "VWAP": 6.806666666666668,
+   "VWAP": 6.766433333333334,
    "premarket_gap": 1.7681728880157142,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 2.656522108571904,
+   "volRatio": 2.6649398173338463,
    "stage": "full",
    "bars": [
     [
@@ -2873,14 +2901,21 @@
      6.37,
      6.44,
      6.3001,
-     6.419
+     6.4394
     ],
     [
-     1798574096,
-     6.4394,
-     6.4394,
-     6.4394,
-     6.4394
+     1798574100,
+     6.43,
+     6.49,
+     6.4005,
+     6.4595
+    ],
+    [
+     1798574385,
+     6.35,
+     6.35,
+     6.35,
+     6.35
     ]
    ],
    "news": [],
@@ -2889,23 +2924,23 @@
   {
    "name": "NCT",
    "description": "Intercont (Cayman) Limited",
-   "close": 10.1694,
-   "change": 20.776722090261266,
-   "volume": 866752,
-   "relative_volume_10d_calc": 2.422346743428867,
+   "close": 10.1799,
+   "change": 20.90142517814726,
+   "volume": 877134,
+   "relative_volume_10d_calc": 2.45136173721057,
    "exchange": "NASDAQ",
    "price_52_week_high": 1287.5,
-   "Value.Traded": 8788865.280000001,
+   "Value.Traded": 8893612.4796,
    "high": 10.89,
    "premarket_change": 0.7125890736342102,
    "premarket_close": 8.48,
    "premarket_volume": 172,
-   "average_volume_10d_calc": 442870.1,
+   "average_volume_10d_calc": 443908.3,
    "open": 8.7,
-   "VWAP": 9.860000000000001,
+   "VWAP": 9.8598,
    "premarket_gap": 0.7125890736342102,
    "symbol": "NASDAQ:NCT",
-   "volRatio": 1.9571246738038988,
+   "volRatio": 1.975935119933554,
    "stage": "full",
    "bars": [
     [
@@ -3255,15 +3290,22 @@
      1798573800,
      10.1694,
      10.17,
-     10.1694,
+     10.13,
      10.1694
     ],
     [
-     1798574092,
-     10.1694,
-     10.1694,
-     10.1694,
-     10.1694
+     1798574100,
+     10.14,
+     10.1699,
+     10.13,
+     10.1699
+    ],
+    [
+     1798574334,
+     10.1799,
+     10.1799,
+     10.1799,
+     10.1799
     ]
    ],
    "news": [],
@@ -3272,32 +3314,25 @@
   {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 4.105,
-   "change": 16.951566951566967,
-   "volume": 76587165,
-   "relative_volume_10d_calc": 2.6034041290804057,
+   "close": 4.125,
+   "change": 17.521367521367527,
+   "volume": 76825230,
+   "relative_volume_10d_calc": 2.6114965999792767,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
-   "Value.Traded": 313624440.67499995,
+   "Value.Traded": 315751695.3,
    "high": 4.53,
    "premarket_change": 5.413105413105425,
    "premarket_close": 3.7,
    "premarket_volume": 4253057,
-   "average_volume_10d_calc": 36495233.3,
+   "average_volume_10d_calc": 36519039.8,
    "open": 3.7,
-   "VWAP": 4.105666666666667,
+   "VWAP": 4.110666666666667,
    "premarket_gap": 2.2792022792022815,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 2.0985525526151387,
+   "volRatio": 2.1037034495085494,
    "stage": "early",
    "bars": [
-    [
-     1798537800,
-     3.5591,
-     3.56,
-     3.54,
-     3.55
-    ],
     [
      1798538100,
      3.5405,
@@ -4122,14 +4157,21 @@
      4.0998,
      4.14,
      4.09,
-     4.1299
+     4.105
     ],
     [
-     1798574096,
-     4.105,
-     4.105,
-     4.105,
-     4.105
+     1798574100,
+     4.1071,
+     4.1199,
+     4.09,
+     4.1038
+    ],
+    [
+     1798574399,
+     4.125,
+     4.125,
+     4.125,
+     4.125
     ]
    ],
    "news": [
@@ -4171,23 +4213,23 @@
   {
    "name": "BODI",
    "description": "The Beachbody Company, Inc.",
-   "close": 3.3,
-   "change": 13.793103448275868,
-   "volume": 736304,
-   "relative_volume_10d_calc": 2.5169043236305026,
+   "close": 3.3203,
+   "change": 14.493103448275857,
+   "volume": 736337,
+   "relative_volume_10d_calc": 2.517017127367383,
    "exchange": "NASDAQ",
    "price_52_week_high": 16.87,
-   "Value.Traded": 2462936.8800000004,
+   "Value.Traded": 2463047.265,
    "high": 3.79,
    "premarket_change": 8.620689655172415,
    "premarket_close": 3.15,
    "premarket_volume": 69829,
-   "average_volume_10d_calc": 364680,
+   "average_volume_10d_calc": 364683.3,
    "open": 3.16,
    "VWAP": 3.421666666666667,
    "premarket_gap": 4.1379310344827624,
    "symbol": "NASDAQ:BODI",
-   "volRatio": 2.019041351321707,
+   "volRatio": 2.0191135705967342,
    "stage": "early",
    "bars": [
     [
@@ -4723,11 +4765,25 @@
      3.33
     ],
     [
-     1798573979,
+     1798573800,
      3.3,
-     3.3,
+     3.31,
      3.3,
      3.3
+    ],
+    [
+     1798574100,
+     3.3632,
+     3.37,
+     3.3397,
+     3.3397
+    ],
+    [
+     1798574400,
+     3.3203,
+     3.3203,
+     3.3203,
+     3.3203
     ]
    ],
    "news": [
@@ -4745,23 +4801,23 @@
   {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.715,
-   "change": 12.655601659751014,
-   "volume": 9030117,
-   "relative_volume_10d_calc": 2.0158546363955447,
+   "close": 2.72,
+   "change": 12.863070539419086,
+   "volume": 9032713,
+   "relative_volume_10d_calc": 2.016434159189777,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
-   "Value.Traded": 24823791.633,
+   "Value.Traded": 24479555.501300003,
    "high": 3.05,
    "premarket_change": 16.18257261410787,
    "premarket_close": 2.8,
    "premarket_volume": 5012259,
-   "average_volume_10d_calc": 5381233.5,
+   "average_volume_10d_calc": 5381493.1,
    "open": 2.83,
-   "VWAP": 2.8063333333333333,
+   "VWAP": 2.793366666666667,
    "premarket_gap": -2.4896265560165993,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 1.6780756679672049,
+   "volRatio": 1.6784771126065368,
    "stage": "early",
    "bars": [
     [
@@ -5595,14 +5651,14 @@
      2.695,
      2.7296,
      2.68,
-     2.7
+     2.715
     ],
     [
-     1798574065,
-     2.715,
-     2.715,
-     2.715,
-     2.715
+     1798574388,
+     2.72,
+     2.72,
+     2.72,
+     2.72
     ]
    ],
    "news": [],
@@ -5611,23 +5667,23 @@
   {
    "name": "CYPH",
    "description": "Cypherpunk Technologies Inc.",
-   "close": 15.4395,
-   "change": 12.450837581937368,
-   "volume": 2379228,
-   "relative_volume_10d_calc": 1.1516483571802703,
+   "close": 15.46,
+   "change": 12.60014566642389,
+   "volume": 2399766,
+   "relative_volume_10d_calc": 1.1615896297105903,
    "exchange": "NASDAQ",
    "price_52_week_high": 41.9,
-   "Value.Traded": 36854241.72,
+   "Value.Traded": 36788412.78,
    "high": 16.9499,
    "premarket_change": 1.9664967225054595,
    "premarket_close": 14,
    "premarket_volume": 64922,
-   "average_volume_10d_calc": 2162334.4,
+   "average_volume_10d_calc": 2164388.2,
    "open": 13.84,
-   "VWAP": 15.426633333333335,
+   "VWAP": 15.373299999999999,
    "premarket_gap": 3.3503277494537445,
    "symbol": "NASDAQ:CYPH",
-   "volRatio": 1.1003052996798275,
+   "volRatio": 1.1087502694756883,
    "stage": "early",
    "bars": [
     [
@@ -6207,16 +6263,23 @@
     [
      1798573800,
      15.33,
-     15.425,
+     15.44,
      15.31,
-     15.425
+     15.4395
     ],
     [
-     1798574064,
-     15.4395,
-     15.4395,
-     15.4395,
-     15.4395
+     1798574100,
+     15.4,
+     15.52,
+     15.4,
+     15.52
+    ],
+    [
+     1798574383,
+     15.46,
+     15.46,
+     15.46,
+     15.46
     ]
    ],
    "news": [],
@@ -6225,23 +6288,23 @@
   {
    "name": "GRML",
    "description": "Greenland Mines Ltd",
-   "close": 4.5,
-   "change": 10.83743842364533,
-   "volume": 3029021,
-   "relative_volume_10d_calc": 3.1531826103757203,
+   "close": 4.48,
+   "change": 10.344827586206918,
+   "volume": 3031669,
+   "relative_volume_10d_calc": 3.1559391536787467,
    "exchange": "NASDAQ",
    "price_52_week_high": 36.99,
-   "Value.Traded": 13614540.6887,
+   "Value.Traded": 13642510.5,
    "high": 5.2,
    "premarket_change": 0.7389162561576417,
    "premarket_close": 4.09,
    "premarket_volume": 29068,
-   "average_volume_10d_calc": 1235748.3,
+   "average_volume_10d_calc": 1236013.1,
    "open": 4.11,
-   "VWAP": 4.591566666666667,
+   "VWAP": 4.593333333333334,
    "premarket_gap": -1.8201970443349664,
    "symbol": "NASDAQ:GRML",
-   "volRatio": 2.451163396300039,
+   "volRatio": 2.4527806380045645,
    "stage": "early",
    "bars": [
     [
@@ -6837,14 +6900,21 @@
      4.5,
      4.5,
      4.49,
-     4.49
+     4.5
     ],
     [
-     1798573927,
-     4.5,
-     4.5,
-     4.5,
-     4.5
+     1798574100,
+     4.51,
+     4.51,
+     4.4859,
+     4.495
+    ],
+    [
+     1798574364,
+     4.48,
+     4.48,
+     4.48,
+     4.48
     ]
    ],
    "news": [
