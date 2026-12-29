@@ -554,11 +554,14 @@ def relaunch():
         f"https://api.github.com/repos/{repo}/actions/workflows/scan.yml/dispatches",
         data=json.dumps({"ref": "main"}).encode(), method="POST",
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as r:
-            print("next loop started:", r.status)
-    except Exception as e:
-        print("relaunch failed:", e)
+    for attempt in range(5):  # GitHub sometimes answers with a server error; a missed start would leave a gap
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                print("next loop started:", r.status)
+            return
+        except Exception as e:
+            print("relaunch failed:", e)
+            time.sleep(15 * (attempt + 1))
 
 
 def git(*args):
