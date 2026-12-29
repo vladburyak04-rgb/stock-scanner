@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T14:50:00+00:00",
+ "at": "2026-12-29T14:55:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 6.5558,
-   "change": 28.797642436149307,
-   "volume": 4695831,
-   "relative_volume_10d_calc": 1.3149280280611708,
+   "close": 6.28,
+   "change": 23.379174852652262,
+   "volume": 4975383,
+   "relative_volume_10d_calc": 1.3932082643176622,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
-   "Value.Traded": 30288109.95,
+   "Value.Traded": 31991712.689999998,
    "high": 7.14,
    "premarket_change": 31.041257367387036,
    "premarket_close": 6.67,
    "premarket_volume": 2996521,
-   "average_volume_10d_calc": 4039708.8,
+   "average_volume_10d_calc": 4067664,
    "open": 6.719,
-   "VWAP": 6.663333333333333,
+   "VWAP": 6.573333333333333,
    "premarket_gap": 1.7681728880157142,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 1.1624181921231551,
+   "volRatio": 1.2231548623485125,
    "stage": "full",
    "bars": [
     [
@@ -372,40 +372,194 @@
      6.7575,
      6.84,
      6.51,
-     6.5199
+     6.5558
     ],
     [
-     1798555795,
-     6.5558,
-     6.5558,
-     6.5558,
-     6.5558
+     1798555800,
+     6.5353,
+     6.5673,
+     6.25,
+     6.28
+    ],
+    [
+     1798556098,
+     6.28,
+     6.28,
+     6.28,
+     6.28
     ]
    ],
    "news": [],
    "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
   },
   {
+   "name": "CLRO",
+   "description": "ClearOne, Inc.",
+   "close": 4.48,
+   "change": 15.762273901808799,
+   "volume": 605077,
+   "relative_volume_10d_calc": 0.3861865644738724,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 16.5,
+   "Value.Traded": 2857163.4,
+   "high": 5.243,
+   "premarket_change": 24.031007751937977,
+   "premarket_close": 4.8,
+   "premarket_volume": 149545,
+   "average_volume_10d_calc": 1638811.8,
+   "open": 4.8,
+   "VWAP": 4.754333333333333,
+   "premarket_gap": 5.426356589147286,
+   "symbol": "NASDAQ:CLRO",
+   "volRatio": 0.36921689238508043,
+   "stage": "early",
+   "bars": [
+    [
+     1798542900,
+     4.08,
+     4.08,
+     4.08,
+     4.08
+    ],
+    [
+     1798544700,
+     4.06,
+     4.06,
+     4.06,
+     4.06
+    ],
+    [
+     1798551300,
+     4.0689,
+     4.0689,
+     4.0689,
+     4.0689
+    ],
+    [
+     1798552500,
+     4.07,
+     4.07,
+     4.05,
+     4.05
+    ],
+    [
+     1798552800,
+     4.28,
+     4.3354,
+     4.12,
+     4.12
+    ],
+    [
+     1798553100,
+     4.18,
+     4.3,
+     4.18,
+     4.27
+    ],
+    [
+     1798553400,
+     4.21,
+     4.2903,
+     4.21,
+     4.2903
+    ],
+    [
+     1798553700,
+     4.2924,
+     4.45,
+     4.2924,
+     4.45
+    ],
+    [
+     1798554000,
+     4.5,
+     4.65,
+     4.35,
+     4.5795
+    ],
+    [
+     1798554300,
+     4.5501,
+     5.04,
+     4.5194,
+     4.81
+    ],
+    [
+     1798554600,
+     4.8,
+     5.243,
+     4.51,
+     4.55
+    ],
+    [
+     1798554900,
+     4.5569,
+     4.68,
+     4.42,
+     4.6277
+    ],
+    [
+     1798555200,
+     4.65,
+     4.65,
+     4.5002,
+     4.545
+    ],
+    [
+     1798555500,
+     4.59,
+     4.6199,
+     4.51,
+     4.52
+    ],
+    [
+     1798555800,
+     4.5172,
+     4.545,
+     4.45,
+     4.505
+    ],
+    [
+     1798556093,
+     4.48,
+     4.48,
+     4.48,
+     4.48
+    ]
+   ],
+   "news": [
+    {
+     "title": "ClearOne and Vivani Medical Announce Engagement of William Rosellini, JD, MBA, to Serve as Vice President of IP Strategy for Cortigent",
+     "publisher": "Business Wire",
+     "time": 1798552800,
+     "link": "https://finance.yahoo.com/healthcare/articles/clearone-vivani-medical-announce-engagement-140000984.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "📰 ידיעה כללית"
+  },
+  {
    "name": "CRML",
    "description": "Critical Metals Corp.",
-   "close": 4.175,
-   "change": 18.945868945868938,
-   "volume": 11768159,
-   "relative_volume_10d_calc": 0.40003143780390277,
+   "close": 4.375,
+   "change": 24.643874643874653,
+   "volume": 15884280,
+   "relative_volume_10d_calc": 0.539949482912304,
    "exchange": "NASDAQ",
    "price_52_week_high": 21.86,
-   "Value.Traded": 49073223.03,
+   "Value.Traded": 66791808.972,
    "high": 4.32,
    "premarket_change": 5.413105413105425,
    "premarket_close": 3.7,
    "premarket_volume": 4253057,
-   "average_volume_10d_calc": 30013332.7,
+   "average_volume_10d_calc": 30424944.8,
    "open": 3.7,
-   "VWAP": 4.060666666666667,
+   "VWAP": 4.0723,
    "premarket_gap": 2.2792022792022815,
    "symbol": "NASDAQ:CRML",
-   "volRatio": 0.39209770929570914,
-   "stage": "early",
+   "volRatio": 0.5220808157390642,
+   "stage": "full",
    "bars": [
     [
      1798534800,
@@ -881,14 +1035,21 @@
      4.2,
      4.22,
      4.11,
-     4.175
+     4.1753
     ],
     [
-     1798555799,
+     1798555800,
      4.175,
-     4.175,
-     4.175,
-     4.175
+     4.39,
+     4.17,
+     4.3736
+    ],
+    [
+     1798556100,
+     4.375,
+     4.375,
+     4.375,
+     4.375
     ]
    ],
    "news": [
@@ -928,166 +1089,26 @@
    "catalyst": "📰 ידיעה כללית"
   },
   {
-   "name": "CLRO",
-   "description": "ClearOne, Inc.",
-   "close": 4.51,
-   "change": 16.53746770025839,
-   "volume": 545550,
-   "relative_volume_10d_calc": 0.34509804219248175,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 16.5,
-   "Value.Traded": 2463431.0250000004,
-   "high": 5.243,
-   "premarket_change": 24.031007751937977,
-   "premarket_close": 4.8,
-   "premarket_volume": 149545,
-   "average_volume_10d_calc": 1632859.1,
-   "open": 4.8,
-   "VWAP": 4.756166666666666,
-   "premarket_gap": 5.426356589147286,
-   "symbol": "NASDAQ:CLRO",
-   "volRatio": 0.3341072110875947,
-   "stage": "early",
-   "bars": [
-    [
-     1798542900,
-     4.08,
-     4.08,
-     4.08,
-     4.08
-    ],
-    [
-     1798544700,
-     4.06,
-     4.06,
-     4.06,
-     4.06
-    ],
-    [
-     1798551300,
-     4.0689,
-     4.0689,
-     4.0689,
-     4.0689
-    ],
-    [
-     1798552500,
-     4.07,
-     4.07,
-     4.05,
-     4.05
-    ],
-    [
-     1798552800,
-     4.28,
-     4.3354,
-     4.12,
-     4.12
-    ],
-    [
-     1798553100,
-     4.18,
-     4.3,
-     4.18,
-     4.27
-    ],
-    [
-     1798553400,
-     4.21,
-     4.2903,
-     4.21,
-     4.2903
-    ],
-    [
-     1798553700,
-     4.2924,
-     4.45,
-     4.2924,
-     4.45
-    ],
-    [
-     1798554000,
-     4.5,
-     4.65,
-     4.35,
-     4.5795
-    ],
-    [
-     1798554300,
-     4.5501,
-     5.04,
-     4.5194,
-     4.81
-    ],
-    [
-     1798554600,
-     4.8,
-     5.243,
-     4.51,
-     4.55
-    ],
-    [
-     1798554900,
-     4.5569,
-     4.68,
-     4.42,
-     4.6277
-    ],
-    [
-     1798555200,
-     4.65,
-     4.65,
-     4.5002,
-     4.545
-    ],
-    [
-     1798555500,
-     4.59,
-     4.6199,
-     4.5101,
-     4.52
-    ],
-    [
-     1798555799,
-     4.51,
-     4.51,
-     4.51,
-     4.51
-    ]
-   ],
-   "news": [
-    {
-     "title": "ClearOne and Vivani Medical Announce Engagement of William Rosellini, JD, MBA, to Serve as Vice President of IP Strategy for Cortigent",
-     "publisher": "Business Wire",
-     "time": 1798552800,
-     "link": "https://finance.yahoo.com/healthcare/articles/clearone-vivani-medical-announce-engagement-140000984.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    }
-   ],
-   "catalyst": "📰 ידיעה כללית"
-  },
-  {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.9,
-   "change": 20.331950207468875,
-   "volume": 6322033,
-   "relative_volume_10d_calc": 1.4113105660198684,
+   "close": 2.7587,
+   "change": 14.468879668049794,
+   "volume": 6415223,
+   "relative_volume_10d_calc": 1.4321140056171295,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
-   "Value.Traded": 17512031.41,
+   "Value.Traded": 17984436.1582,
    "high": 2.92,
    "premarket_change": 16.18257261410787,
    "premarket_close": 2.8,
    "premarket_volume": 5012259,
-   "average_volume_10d_calc": 5110425.1,
+   "average_volume_10d_calc": 5119744.1,
    "open": 2.83,
-   "VWAP": 2.816666666666666,
+   "VWAP": 2.8278,
    "premarket_gap": -2.4896265560165993,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 1.2370855410834611,
-   "stage": "full",
+   "volRatio": 1.2530358695076187,
+   "stage": "early",
    "bars": [
     [
      1798534800,
@@ -1554,9 +1575,16 @@
     [
      1798555800,
      2.9,
-     2.9,
-     2.9,
-     2.9
+     2.9299,
+     2.7201,
+     2.7499
+    ],
+    [
+     1798556099,
+     2.7587,
+     2.7587,
+     2.7587,
+     2.7587
     ]
    ],
    "news": [],
@@ -1565,23 +1593,23 @@
   {
    "name": "IONQ",
    "description": "IonQ, Inc.",
-   "close": 33.51,
-   "change": 13.32431518430841,
-   "volume": 10110779,
-   "relative_volume_10d_calc": 0.41522678740558705,
+   "close": 33.78,
+   "change": 14.23740277308083,
+   "volume": 14128030,
+   "relative_volume_10d_calc": 0.5802061848320249,
    "exchange": "NYSE",
    "price_52_week_high": 73.65,
-   "Value.Traded": 338446194.09019995,
-   "high": 33.59,
+   "Value.Traded": 468132274.04999995,
+   "high": 34.21,
    "premarket_change": 8.183970240108211,
    "premarket_close": 31.99,
    "premarket_volume": 3055645,
-   "average_volume_10d_calc": 23368381.2,
+   "average_volume_10d_calc": 23770106.3,
    "open": 31.99,
-   "VWAP": 32.9046,
+   "VWAP": 32.998333333333335,
    "premarket_gap": 6.932702062901591,
    "symbol": "NYSE:IONQ",
-   "volRatio": 0.4326692085971278,
+   "volRatio": 0.594361246083279,
    "stage": "early",
    "bars": [
     [
@@ -2034,7 +2062,7 @@
     ],
     [
      1798554900,
-     33.5417,
+     33.5365,
      34.21,
      32.93,
      32.9645
@@ -2054,11 +2082,18 @@
      33.51
     ],
     [
-     1798555799,
-     33.51,
-     33.51,
-     33.51,
-     33.51
+     1798555800,
+     33.5059,
+     34.03,
+     33.5,
+     33.7335
+    ],
+    [
+     1798556100,
+     33.78,
+     33.78,
+     33.78,
+     33.78
     ]
    ],
    "news": [
