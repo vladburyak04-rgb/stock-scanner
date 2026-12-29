@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T13:50:01+00:00",
+ "at": "2026-12-29T13:55:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -21,21 +21,21 @@
    "description": "Curanex Pharmaceuticals Inc",
    "close": 3.66,
    "change": 17.307692307692314,
-   "volume": 52455,
+   "volume": 53058,
    "relative_volume_10d_calc": 4.625034674603154,
    "exchange": "NASDAQ",
    "price_52_week_high": 13.332,
    "Value.Traded": 556611.12,
    "high": 4.8,
-   "premarket_change": 23.397435897435894,
-   "premarket_close": 3.85,
-   "premarket_volume": 52455,
+   "premarket_change": 20.5128205128205,
+   "premarket_close": 3.76,
+   "premarket_volume": 53058,
    "average_volume_10d_calc": 55230.8,
    "open": 3.05,
    "VWAP": 3.65,
    "premarket_gap": 16.86217948717949,
    "symbol": "NASDAQ:CURX",
-   "volRatio": 0.9497418107287962,
+   "volRatio": 0.9606596319444947,
    "stage": "early",
    "bars": [
     [
@@ -164,23 +164,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 6.4565,
-   "change": 26.84675834970531,
-   "volume": 1490007,
+   "close": 6.43,
+   "change": 26.326129666011777,
+   "volume": 1512446,
    "relative_volume_10d_calc": 0.6405079842013377,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 10944090.44,
    "high": 5.3,
-   "premarket_change": 18.95284872298626,
-   "premarket_close": 6.0547,
-   "premarket_volume": 1490007,
+   "premarket_change": 19.056974459724945,
+   "premarket_close": 6.06,
+   "premarket_volume": 1512446,
    "average_volume_10d_calc": 3571169.6,
    "open": 4.49,
    "VWAP": 4.796666666666667,
    "premarket_gap": 1.7681728880157142,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.4172322143423264,
+   "volRatio": 0.42351558996245936,
    "stage": "full",
    "bars": [
     [
@@ -433,14 +433,21 @@
      6.243,
      6.64,
      6.243,
-     6.5
+     6.4565
     ],
     [
-     1798552199,
-     6.4565,
-     6.4565,
-     6.4565,
-     6.4565
+     1798552200,
+     6.475,
+     6.64,
+     6.4,
+     6.43
+    ],
+    [
+     1798552499,
+     6.43,
+     6.43,
+     6.43,
+     6.43
     ]
    ],
    "news": [],
@@ -449,23 +456,23 @@
   {
    "name": "BDAI",
    "description": "Biddance AI Systems, Inc.",
-   "close": 2.72,
-   "change": 12.863070539419086,
-   "volume": 4641773,
+   "close": 2.8396,
+   "change": 17.825726141078825,
+   "volume": 4696687,
    "relative_volume_10d_calc": 5879.242944091704,
    "exchange": "NASDAQ",
    "price_52_week_high": 8662.5,
    "Value.Traded": 107784813.49000001,
    "high": 3.49,
-   "premarket_change": 15.767634854771778,
-   "premarket_close": 2.79,
-   "premarket_volume": 4641773,
+   "premarket_change": 13.278008298755179,
+   "premarket_close": 2.73,
+   "premarket_volume": 4696687,
    "average_volume_10d_calc": 4479547.7,
    "open": 1.3422,
    "VWAP": 2.414066666666667,
    "premarket_gap": -2.4896265560165993,
    "symbol": "NASDAQ:BDAI",
-   "volRatio": 1.036214660689962,
+   "volRatio": 1.0484734876246546,
    "stage": "early",
    "bars": [
     [
@@ -843,15 +850,22 @@
      1798551900,
      2.7784,
      2.7784,
-     2.72,
+     2.7,
      2.72
     ],
     [
-     1798552189,
-     2.72,
-     2.72,
-     2.72,
-     2.72
+     1798552200,
+     2.7185,
+     2.8,
+     2.7101,
+     2.79
+    ],
+    [
+     1798552498,
+     2.8396,
+     2.8396,
+     2.8396,
+     2.8396
     ]
    ],
    "news": [],
