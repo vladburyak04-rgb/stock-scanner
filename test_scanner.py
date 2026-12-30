@@ -40,6 +40,22 @@ class LiveData(unittest.TestCase):
         now = at(9, 40, day=22)
         self.assertAlmostEqual(scanner.live_quote(candles(now, 14.41), meta, now)["change"], 10, 1)
 
+    def test_split_day_change_uses_the_adjusted_close(self):
+        # JEM on Dec 29, a 1 for 20 reverse split: Yahoo's last close was still 0.2476, TradingView's was 4.952
+        now = at(8, 30, day=29)
+        meta = {"chartPreviousClose": 0.41, "regularMarketPrice": 0.2476, "regularMarketTime": at(16, 0, day=28).timestamp()}
+        live = scanner.live_quote(candles(now, 5.81), meta, now)
+        self.assertGreater(live["change"], 2000)
+        r = {"name": "JEM", "premarket_close": 6.17, "premarket_change": 24.596}
+        self.assertAlmostEqual(scanner.split_adjusted(r, live)["change"], 17.3, 1)
+
+    def test_split_check_leaves_ordinary_stocks_alone(self):
+        live = {"price": 12.0, "change": 20.0, "open": None}
+        # the delayed price differs, the previous close does not
+        self.assertIs(scanner.split_adjusted({"premarket_close": 15.0, "premarket_change": 50.0}, live), live)
+        self.assertIs(scanner.split_adjusted({"premarket_close": None, "premarket_change": None}, live), live)
+        self.assertIsNone(scanner.split_adjusted({"premarket_close": 15.0, "premarket_change": 50.0}, None))
+
     def test_candles_from_an_earlier_day_are_not_live(self):
         now = at(9, 47)
         self.assertIsNone(scanner.live_quote(candles(now - timedelta(days=3), 5), {"chartPreviousClose": 4}, now))

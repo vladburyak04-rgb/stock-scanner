@@ -169,6 +169,20 @@ def live_quote(candles, meta, now):
             "open": next((c[1] for c in candles if c[0] >= start), None)}
 
 
+def split_adjusted(r, live):
+    """On the day of a stock split Yahoo's last close stays in old shares until the open (JEM on Dec 29, 1 for 20:
+    +2246% instead of +17%). TradingView's is already adjusted, so when the two are far apart, use it."""
+    pre, chg = r.get("premarket_close"), r.get("premarket_change")
+    if not live or not pre or chg is None or chg <= -100:
+        return live
+    prev = pre / (1 + chg / 100)
+    yahoo = live["price"] / (1 + live["change"] / 100)
+    if 0.75 < yahoo / prev < 1.33:
+        return live
+    print("previous close differs", r.get("name"), round(yahoo, 4), "->", round(prev, 4))
+    return {**live, "change": (live["price"] / prev - 1) * 100}
+
+
 def apply_live(r, live, crit, same_session):
     """Replace the delayed price with the live one. False = the stock no longer meets the threshold."""
     if not same_session:  # these fields still belong to the previous session
@@ -417,6 +431,7 @@ def run_once(cfg, now):
     def enrich(r):  # every stock on the board gets its candles and news, fetched a few at a time
         y = r["name"].replace(".", "-")
         r["bars"], live = bars(y, now)
+        live = split_adjusted(r, live)
         r["ok"] = not sess or apply_live(r, live, crit, sess == data_sess)
         r["news"], top = news(y, now_ts)
         r["catalyst"] = news_tag(top)
