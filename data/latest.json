@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:15:00+00:00",
+ "at": "2026-12-30T13:20:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 14.24,
-   "change": 31.85185185185184,
-   "volume": 749596,
+   "close": 14.0603,
+   "change": 30.187962962962956,
+   "volume": 773042,
    "relative_volume_10d_calc": 0.3120012875024011,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 324529.2,
    "high": 11.986,
-   "premarket_change": 36.11111111111109,
-   "premarket_close": 14.7,
-   "premarket_volume": 749596,
+   "premarket_change": 33.796296296296276,
+   "premarket_close": 14.45,
+   "premarket_volume": 773042,
    "average_volume_10d_calc": 84222.2,
    "open": 10.51,
    "VWAP": 10.895333333333335,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 8.900218707181716,
+   "volRatio": 9.178601366385585,
    "stage": "full",
    "bars": [
     [
@@ -183,14 +183,21 @@
      14.2,
      14.35,
      14.2,
-     14.29
+     14.24
     ],
     [
-     1798636481,
-     14.24,
-     14.24,
-     14.24,
-     14.24
+     1798636500,
+     14.32,
+     14.32,
+     14.2,
+     14.2
+    ],
+    [
+     1798636789,
+     14.0603,
+     14.0603,
+     14.0603,
+     14.0603
     ]
    ],
    "news": [],
@@ -199,23 +206,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.6134,
-   "change": 38.70209339774557,
-   "volume": 1675113,
+   "close": 8.53,
+   "change": 37.359098228663434,
+   "volume": 1689822,
    "relative_volume_10d_calc": 4.344100039382056,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 96338946.78,
    "high": 7.87,
-   "premarket_change": 33.49436392914652,
-   "premarket_close": 8.29,
-   "premarket_volume": 1675113,
+   "premarket_change": 32.52818035426731,
+   "premarket_close": 8.23,
+   "premarket_volume": 1689822,
    "average_volume_10d_calc": 5121477.5,
    "open": 6.68,
    "VWAP": 6.659999999999999,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.3270761220761001,
+   "volRatio": 0.3299481448468728,
    "stage": "full",
    "bars": [
     [
@@ -571,16 +578,23 @@
     [
      1798636200,
      8.3184,
-     8.44,
+     8.64,
      8.3015,
-     8.35
+     8.6134
     ],
     [
-     1798636499,
-     8.6134,
-     8.6134,
-     8.6134,
-     8.6134
+     1798636500,
+     8.64,
+     8.76,
+     8.44,
+     8.53
+    ],
+    [
+     1798636797,
+     8.53,
+     8.53,
+     8.53,
+     8.53
     ]
    ],
    "news": [
@@ -598,23 +612,23 @@
   {
    "name": "SHAZ",
    "description": "SharonAI Holdings, Inc.",
-   "close": 34.15,
-   "change": 11.930514585381836,
-   "volume": 213187,
+   "close": 34.2752,
+   "change": 12.340871845296618,
+   "volume": 225409,
    "relative_volume_10d_calc": 0.6563781858349417,
    "exchange": "NASDAQ",
    "price_52_week_high": 97.48,
    "Value.Traded": 51633049.32,
    "high": 33.29,
-   "premarket_change": 10.575221238938045,
-   "premarket_close": 33.7365,
-   "premarket_volume": 213187,
+   "premarket_change": 10.45558833169453,
+   "premarket_close": 33.7,
+   "premarket_volume": 225409,
    "average_volume_10d_calc": 2474037.2,
    "open": 31.3,
    "VWAP": 31.241466666666668,
    "premarket_gap": -0.36053752867913136,
    "symbol": "NASDAQ:SHAZ",
-   "volRatio": 0.08616968249305224,
+   "volRatio": 0.09110978606142218,
    "stage": "early",
    "bars": [
     [
@@ -746,19 +760,34 @@
     [
      1798636200,
      33.8259,
-     34.13,
+     34.15,
      33.8259,
-     34.1064
+     34.15
     ],
     [
-     1798636480,
-     34.15,
-     34.15,
-     34.15,
-     34.15
+     1798636500,
+     34.02,
+     34.33,
+     34.01,
+     34.23
+    ],
+    [
+     1798636755,
+     34.2752,
+     34.2752,
+     34.2752,
+     34.2752
     ]
    ],
    "news": [
+    {
+     "title": "Sharon AI stock soars on fresh funding, $920 million compute deal",
+     "publisher": "Investing.com",
+     "time": 1798636259,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sharon-ai-stock-soars-fresh-131059264.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    },
     {
      "title": "SharonAI Signs Roughly $920 Million GPU Compute Capacity Deal With US Client",
      "publisher": "MT Newswires",
