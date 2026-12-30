@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:10:00+00:00",
+ "at": "2026-12-30T13:15:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 14.2,
-   "change": 31.481481481481467,
-   "volume": 739276,
+   "close": 14.24,
+   "change": 31.85185185185184,
+   "volume": 749596,
    "relative_volume_10d_calc": 0.3120012875024011,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 324529.2,
    "high": 11.986,
-   "premarket_change": 34.90092592592592,
-   "premarket_close": 14.5693,
-   "premarket_volume": 739276,
+   "premarket_change": 36.11111111111109,
+   "premarket_close": 14.7,
+   "premarket_volume": 749596,
    "average_volume_10d_calc": 84222.2,
    "open": 10.51,
    "VWAP": 10.895333333333335,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 8.777685693320764,
+   "volRatio": 8.900218707181716,
    "stage": "full",
    "bars": [
     [
@@ -176,14 +176,21 @@
      14.22,
      14.46,
      14.1,
-     14.27
+     14.2
     ],
     [
-     1798636188,
+     1798636200,
      14.2,
+     14.35,
      14.2,
-     14.2,
-     14.2
+     14.29
+    ],
+    [
+     1798636481,
+     14.24,
+     14.24,
+     14.24,
+     14.24
     ]
    ],
    "news": [],
@@ -192,23 +199,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.26,
-   "change": 33.01127214170692,
-   "volume": 1636004,
+   "close": 8.6134,
+   "change": 38.70209339774557,
+   "volume": 1675113,
    "relative_volume_10d_calc": 4.344100039382056,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 96338946.78,
    "high": 7.87,
-   "premarket_change": 31.561996779388085,
-   "premarket_close": 8.17,
-   "premarket_volume": 1636004,
+   "premarket_change": 33.49436392914652,
+   "premarket_close": 8.29,
+   "premarket_volume": 1675113,
    "average_volume_10d_calc": 5121477.5,
    "open": 6.68,
    "VWAP": 6.659999999999999,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.3194398491450953,
+   "volRatio": 0.3270761220761001,
    "stage": "full",
    "bars": [
     [
@@ -559,14 +566,21 @@
      8.27,
      8.27,
      8.22,
-     8.25
+     8.26
     ],
     [
-     1798636110,
-     8.26,
-     8.26,
-     8.26,
-     8.26
+     1798636200,
+     8.3184,
+     8.44,
+     8.3015,
+     8.35
+    ],
+    [
+     1798636499,
+     8.6134,
+     8.6134,
+     8.6134,
+     8.6134
     ]
    ],
    "news": [
@@ -580,6 +594,197 @@
     }
    ],
    "catalyst": "📰 ידיעה כללית"
+  },
+  {
+   "name": "SHAZ",
+   "description": "SharonAI Holdings, Inc.",
+   "close": 34.15,
+   "change": 11.930514585381836,
+   "volume": 213187,
+   "relative_volume_10d_calc": 0.6563781858349417,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 97.48,
+   "Value.Traded": 51633049.32,
+   "high": 33.29,
+   "premarket_change": 10.575221238938045,
+   "premarket_close": 33.7365,
+   "premarket_volume": 213187,
+   "average_volume_10d_calc": 2474037.2,
+   "open": 31.3,
+   "VWAP": 31.241466666666668,
+   "premarket_gap": -0.36053752867913136,
+   "symbol": "NASDAQ:SHAZ",
+   "volRatio": 0.08616968249305224,
+   "stage": "early",
+   "bars": [
+    [
+     1798621200,
+     30.4,
+     30.5,
+     30.4,
+     30.5
+    ],
+    [
+     1798621800,
+     30.45,
+     30.45,
+     30.45,
+     30.45
+    ],
+    [
+     1798623000,
+     30.47,
+     30.47,
+     30.47,
+     30.47
+    ],
+    [
+     1798631400,
+     30.5,
+     30.5,
+     30.5,
+     30.5
+    ],
+    [
+     1798632000,
+     30.89,
+     32.94,
+     30.89,
+     32.85
+    ],
+    [
+     1798632300,
+     32.434,
+     32.45,
+     31.72,
+     31.94
+    ],
+    [
+     1798632600,
+     32.4468,
+     32.5,
+     31.66,
+     31.66
+    ],
+    [
+     1798632900,
+     31.63,
+     33.15,
+     31.5,
+     33.15
+    ],
+    [
+     1798633200,
+     33.25,
+     33.25,
+     32.69,
+     32.8
+    ],
+    [
+     1798633500,
+     32.8,
+     33.371,
+     32.76,
+     33.2
+    ],
+    [
+     1798633800,
+     33.1,
+     33.5,
+     32.97,
+     33.22
+    ],
+    [
+     1798634100,
+     33.27,
+     33.27,
+     33.05,
+     33.06
+    ],
+    [
+     1798634400,
+     33.4141,
+     33.5,
+     33.3,
+     33.4505
+    ],
+    [
+     1798634700,
+     33.2,
+     33.7,
+     33.09,
+     33.39
+    ],
+    [
+     1798635000,
+     33.51,
+     33.51,
+     33.3,
+     33.3
+    ],
+    [
+     1798635300,
+     33.35,
+     33.79,
+     33.35,
+     33.79
+    ],
+    [
+     1798635600,
+     33.51,
+     33.93,
+     33.51,
+     33.93
+    ],
+    [
+     1798635900,
+     33.7,
+     34.13,
+     33.3823,
+     33.9151
+    ],
+    [
+     1798636200,
+     33.8259,
+     34.13,
+     33.8259,
+     34.1064
+    ],
+    [
+     1798636480,
+     34.15,
+     34.15,
+     34.15,
+     34.15
+    ]
+   ],
+   "news": [
+    {
+     "title": "SharonAI Signs Roughly $920 Million GPU Compute Capacity Deal With US Client",
+     "publisher": "MT Newswires",
+     "time": 1798634398,
+     "link": "https://finance.yahoo.com/technology/ai/articles/sharonai-signs-roughly-920-million-123958187.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    },
+    {
+     "title": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
+     "publisher": "PR Newswire",
+     "time": 1798632000,
+     "link": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-announces-oversubscribed-us-120000968.html",
+     "cat": "💬 באזז (AI / קריפטו)",
+     "level": "weak"
+    },
+    {
+     "title": "Sharon AI Signs US$920 Million GPU Contract for 10.6 MW Over 4.75 Years",
+     "publisher": "PR Newswire",
+     "time": 1798632000,
+     "link": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-signs-us-920-120000655.html",
+     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
+     "level": "medium"
+    }
+   ],
+   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   }
  ]
 }
