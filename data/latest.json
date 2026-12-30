@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T18:15:01+00:00",
+ "at": "2026-12-30T18:20:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "DFLI",
    "description": "Dragonfly Energy Holdings Corp",
-   "close": 4.2701,
-   "change": 192.47260273972606,
-   "volume": 108391442,
-   "relative_volume_10d_calc": 2676.1006332786055,
+   "close": 4.21,
+   "change": 188.35616438356166,
+   "volume": 109042461,
+   "relative_volume_10d_calc": 2692.1737874504674,
    "exchange": "NASDAQ",
    "price_52_week_high": 36.64,
-   "Value.Traded": 470527249.722,
+   "Value.Traded": 461249610.03000003,
    "high": 5.9,
    "premarket_change": 30.821917808219172,
    "premarket_close": 1.91,
    "premarket_volume": 11649168,
-   "average_volume_10d_calc": 10875988.9,
+   "average_volume_10d_calc": 10941090.8,
    "open": 1.85,
-   "VWAP": 4.030333333333334,
+   "VWAP": 3.9933333333333336,
    "premarket_gap": 5.479452054794526,
    "symbol": "NASDAQ:DFLI",
-   "volRatio": 9.966122896649885,
+   "volRatio": 9.96632447287614,
    "stage": "full",
    "bars": [
     [
@@ -519,14 +519,21 @@
      4.21,
      4.3157,
      4.12,
-     4.2587
+     4.2701
     ],
     [
-     1798654499,
-     4.2701,
-     4.2701,
-     4.2701,
-     4.2701
+     1798654500,
+     4.2899,
+     4.41,
+     4.19,
+     4.22
+    ],
+    [
+     1798654798,
+     4.21,
+     4.21,
+     4.21,
+     4.21
     ]
    ],
    "news": [
@@ -544,23 +551,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 19.915,
-   "change": 84.39814814814812,
-   "volume": 5963989,
-   "relative_volume_10d_calc": 70.81255298484248,
+   "close": 17.65,
+   "change": 63.42592592592591,
+   "volume": 6041762,
+   "relative_volume_10d_calc": 71.73597934986263,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
-   "Value.Traded": 118086982.2,
+   "Value.Traded": 115941412.78,
    "high": 19.95,
    "premarket_change": 53.20370370370369,
    "premarket_close": 16.546,
    "premarket_volume": 1104163,
-   "average_volume_10d_calc": 673893.5,
+   "average_volume_10d_calc": 681670.8,
    "open": 16.2,
-   "VWAP": 17,
+   "VWAP": 16.796666666666667,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 8.850046780388888,
+   "volRatio": 8.86316679546784,
    "stage": "full",
    "bars": [
     [
@@ -1119,16 +1126,23 @@
     [
      1798654200,
      19.22,
-     20.0,
+     20.5,
      18.99,
-     19.6001
+     19.915
     ],
     [
-     1798654499,
-     19.915,
-     19.915,
-     19.915,
-     19.915
+     1798654500,
+     19.905,
+     20.12,
+     19.2,
+     19.3024
+    ],
+    [
+     1798654726,
+     17.65,
+     17.65,
+     17.65,
+     17.65
     ]
    ],
    "news": [],
@@ -1137,23 +1151,23 @@
   {
    "name": "SMX",
    "description": "SMX (Security Matters) Public Limited Company",
-   "close": 10.7525,
-   "change": 30.01813784764209,
-   "volume": 1234338,
-   "relative_volume_10d_calc": 15.30812960378986,
+   "close": 11.1,
+   "change": 34.220072551390565,
+   "volume": 1239372,
+   "relative_volume_10d_calc": 15.370560740500775,
    "exchange": "NASDAQ",
    "price_52_week_high": 94712.67605648,
-   "Value.Traded": 13713495.18,
+   "Value.Traded": 13657879.44,
    "high": 13.0988,
    "premarket_change": 2.7811366384522422,
    "premarket_close": 8.5,
    "premarket_volume": 1511,
-   "average_volume_10d_calc": 199366.545792265,
+   "average_volume_10d_calc": 199869.945792265,
    "open": 8.67,
-   "VWAP": 10.9596,
+   "VWAP": 10.929599999999999,
    "premarket_gap": 0,
    "symbol": "NASDAQ:SMX",
-   "volRatio": 6.191299523673091,
+   "volRatio": 6.200892260651045,
    "stage": "full",
    "bars": [
     [
@@ -1490,14 +1504,21 @@
      10.7,
      10.985,
      10.7,
-     10.9475
+     10.7525
     ],
     [
-     1798654443,
-     10.7525,
-     10.7525,
-     10.7525,
-     10.7525
+     1798654500,
+     10.8,
+     10.84,
+     10.6566,
+     10.84
+    ],
+    [
+     1798654782,
+     11.1,
+     11.1,
+     11.1,
+     11.1
     ]
    ],
    "news": [
@@ -1539,23 +1560,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 7.84,
-   "change": 26.24798711755234,
-   "volume": 10007476,
-   "relative_volume_10d_calc": 1.9540212760868323,
+   "close": 7.8042,
+   "change": 25.671497584541058,
+   "volume": 10041232,
+   "relative_volume_10d_calc": 1.9606123428248976,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
-   "Value.Traded": 81438838.1928,
+   "Value.Traded": 80831917.60000001,
    "high": 9.45,
    "premarket_change": 32.36714975845412,
    "premarket_close": 8.22,
    "premarket_volume": 2242737,
-   "average_volume_10d_calc": 6118115.9,
+   "average_volume_10d_calc": 6121491.5,
    "open": 8.34,
-   "VWAP": 8.264066666666666,
+   "VWAP": 8.2348,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 1.63571206619345,
+   "volRatio": 1.6403244209356493,
    "stage": "full",
    "bars": [
     [
@@ -2333,14 +2354,21 @@
      7.9,
      7.9,
      7.84,
-     7.8431
+     7.84
     ],
     [
-     1798654498,
-     7.84,
-     7.84,
-     7.84,
-     7.84
+     1798654500,
+     7.8322,
+     7.9998,
+     7.8,
+     7.82
+    ],
+    [
+     1798654794,
+     7.8042,
+     7.8042,
+     7.8042,
+     7.8042
     ]
    ],
    "news": [
@@ -2358,23 +2386,23 @@
   {
    "name": "CYPH",
    "description": "Cypherpunk Technologies Inc.",
-   "close": 19.9,
-   "change": 23.987538940809962,
-   "volume": 2944835,
-   "relative_volume_10d_calc": 1.3248482210227988,
+   "close": 19.8831,
+   "change": 23.882242990654202,
+   "volume": 2960587,
+   "relative_volume_10d_calc": 1.3319348690616706,
    "exchange": "NASDAQ",
    "price_52_week_high": 41.9,
-   "Value.Traded": 59868495.55,
+   "Value.Traded": 60840062.85,
    "high": 21.15,
    "premarket_change": 7.78816199376947,
    "premarket_close": 17.3,
    "premarket_volume": 188417,
-   "average_volume_10d_calc": 2414474.1,
+   "average_volume_10d_calc": 2416049.3,
    "open": 17.3,
-   "VWAP": 19.5267,
+   "VWAP": 19.600033333333332,
    "premarket_gap": 8.598130841121488,
    "symbol": "NASDAQ:CYPH",
-   "volRatio": 1.219658972527392,
+   "volRatio": 1.225383521768368,
    "stage": "full",
    "bars": [
     [
@@ -3003,9 +3031,16 @@
     [
      1798654500,
      19.9,
-     19.9,
-     19.9,
-     19.9
+     20.0,
+     19.81,
+     19.92
+    ],
+    [
+     1798654784,
+     19.8831,
+     19.8831,
+     19.8831,
+     19.8831
     ]
    ],
    "news": [],
@@ -3016,21 +3051,21 @@
    "description": "EigenQ Holdings, Inc.",
    "close": 7.84,
    "change": 25.439999999999998,
-   "volume": 647931,
-   "relative_volume_10d_calc": 1.215849383753922,
+   "volume": 648292,
+   "relative_volume_10d_calc": 1.2165268040772823,
    "exchange": "NASDAQ",
    "price_52_week_high": 10.7,
-   "Value.Traded": 5079779.04,
+   "Value.Traded": 5082609.28,
    "high": 8.4954,
    "premarket_change": 7.200000000000002,
    "premarket_close": 6.7,
    "premarket_volume": 44366,
-   "average_volume_10d_calc": 574328.9,
+   "average_volume_10d_calc": 574365,
    "open": 6.69,
-   "VWAP": 7.675133333333335,
+   "VWAP": 7.675133333333334,
    "premarket_gap": 1.2800000000000011,
    "symbol": "NASDAQ:EIGQ",
-   "volRatio": 1.1281532237016108,
+   "volRatio": 1.1287108371854135,
    "stage": "full",
    "bars": [
     [
@@ -3482,29 +3517,38 @@
      7.84
     ]
    ],
-   "news": [],
-   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
+   "news": [
+    {
+     "title": "EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement",
+     "publisher": "PR Newswire",
+     "time": 1798491900,
+     "link": "https://finance.yahoo.com/technology/articles/eigenq-completes-business-combination-silicon-210500143.html",
+     "cat": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה",
+     "level": "strong"
+    }
+   ],
+   "catalyst": "🔥 מיזוג / רכישה: זרז חזק, המחיר נוטה להיצמד למחיר העסקה"
   },
   {
    "name": "HSCS",
    "description": "HeartSciences Inc.",
-   "close": 2.17,
-   "change": 26.16279069767442,
-   "volume": 1379716,
-   "relative_volume_10d_calc": 7.552630224841006,
+   "close": 2.16,
+   "change": 25.581395348837212,
+   "volume": 1384673,
+   "relative_volume_10d_calc": 7.579765075799128,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.25,
-   "Value.Traded": 2938795.08,
+   "Value.Traded": 2977046.9499999997,
    "high": 2.3738,
    "premarket_change": 9.883720930232553,
    "premarket_close": 1.89,
    "premarket_volume": 76811,
-   "average_volume_10d_calc": 310872.5,
+   "average_volume_10d_calc": 311368.2,
    "open": 1.88,
-   "VWAP": 2.1279333333333335,
+   "VWAP": 2.1346000000000003,
    "premarket_gap": -0.5813953488372098,
    "symbol": "NASDAQ:HSCS",
-   "volRatio": 4.438205373585634,
+   "volRatio": 4.447059783240549,
    "stage": "full",
    "bars": [
     [
@@ -4035,16 +4079,23 @@
     [
      1798654200,
      2.1442,
-     2.15,
+     2.1872,
      2.11,
-     2.1394
+     2.17
     ],
     [
-     1798654489,
-     2.17,
-     2.17,
-     2.17,
-     2.17
+     1798654500,
+     2.16,
+     2.16,
+     2.15,
+     2.15
+    ],
+    [
+     1798654767,
+     2.16,
+     2.16,
+     2.16,
+     2.16
     ]
    ],
    "news": [],
@@ -4053,23 +4104,23 @@
   {
    "name": "AUC",
    "description": "ATIF Holdings Limited",
-   "close": 3.07,
-   "change": 25.306122448979586,
-   "volume": 2803810,
-   "relative_volume_10d_calc": 4.528342903416854,
+   "close": 3.0899,
+   "change": 26.118367346938776,
+   "volume": 2809337,
+   "relative_volume_10d_calc": 4.537269382467568,
    "exchange": "NASDAQ",
    "price_52_week_high": 9.5,
-   "Value.Traded": 8411430,
+   "Value.Traded": 8596571.22,
    "high": 3.75,
    "premarket_change": 6.938775510204079,
    "premarket_close": 2.62,
    "premarket_volume": 38242,
-   "average_volume_10d_calc": 858787.7,
+   "average_volume_10d_calc": 859340.4,
    "open": 2.57,
-   "VWAP": 3.1066666666666665,
+   "VWAP": 3.126666666666667,
    "premarket_gap": 0.40816326530611374,
    "symbol": "NASDAQ:AUC",
-   "volRatio": 3.2648464806843416,
+   "volRatio": 3.269178313971972,
    "stage": "full",
    "bars": [
     [
@@ -4594,15 +4645,22 @@
      1798654200,
      3.0983,
      3.0995,
-     3.06,
-     3.06
+     3.05,
+     3.07
     ],
     [
-     1798654488,
-     3.07,
-     3.07,
-     3.07,
-     3.07
+     1798654500,
+     3.0401,
+     3.05,
+     3.0053,
+     3.05
+    ],
+    [
+     1798654779,
+     3.0899,
+     3.0899,
+     3.0899,
+     3.0899
     ]
    ],
    "news": [],
@@ -4611,24 +4669,24 @@
   {
    "name": "NWCL",
    "description": "newcleo plc",
-   "close": 4.4499,
-   "change": 20.921195652173918,
-   "volume": 657841,
-   "relative_volume_10d_calc": 0.668437471866511,
+   "close": 4.3801,
+   "change": 19.02445652173912,
+   "volume": 661962,
+   "relative_volume_10d_calc": 0.672624852740555,
    "exchange": "NASDAQ",
    "price_52_week_high": 11.6,
-   "Value.Traded": 2947127.68,
+   "Value.Traded": 2944804.1532,
    "high": 4.6199,
    "premarket_change": 3.5326086956521707,
    "premarket_close": 3.81,
    "premarket_volume": 7186,
-   "average_volume_10d_calc": 1004592,
+   "average_volume_10d_calc": 1005004.1,
    "open": 3.855,
-   "VWAP": 4.289966666666667,
+   "VWAP": 4.2795,
    "premarket_gap": 2.9891304347826053,
    "symbol": "NASDAQ:NWCL",
-   "volRatio": 0.6548340022616147,
-   "stage": "full",
+   "volRatio": 0.6586659696214174,
+   "stage": "early",
    "bars": [
     [
      1798632000,
@@ -4990,16 +5048,23 @@
     [
      1798654200,
      4.3872,
+     4.4499,
      4.3872,
-     4.3872,
-     4.3872
+     4.4499
     ],
     [
-     1798654422,
-     4.4499,
-     4.4499,
-     4.4499,
-     4.4499
+     1798654500,
+     4.4,
+     4.4,
+     4.3897,
+     4.3897
+    ],
+    [
+     1798654643,
+     4.3801,
+     4.3801,
+     4.3801,
+     4.3801
     ]
    ],
    "news": [],
@@ -5008,23 +5073,23 @@
   {
    "name": "AVPT",
    "description": "AvePoint, Inc.",
-   "close": 22.225,
-   "change": 14.443872296601445,
-   "volume": 3140352,
-   "relative_volume_10d_calc": 1.4898707027326146,
+   "close": 22.39,
+   "change": 15.293511843460351,
+   "volume": 3204907,
+   "relative_volume_10d_calc": 1.520497397833961,
    "exchange": "NASDAQ",
-   "price_52_week_high": 22.23,
-   "Value.Traded": 69711103.872,
-   "high": 22.23,
+   "price_52_week_high": 22.3,
+   "Value.Traded": 71373278.89,
+   "high": 22.3,
    "premarket_change": 3.0381050463439743,
    "premarket_close": 20.01,
    "premarket_volume": 53372,
-   "average_volume_10d_calc": 2162782.5,
+   "average_volume_10d_calc": 2169238,
    "open": 20.08,
-   "VWAP": 21.4695,
+   "VWAP": 21.516666666666666,
    "premarket_gap": 1.5962924819773363,
    "symbol": "NASDAQ:AVPT",
-   "volRatio": 1.4519962132114532,
+   "volRatio": 1.477434472381546,
    "stage": "early",
    "bars": [
     [
@@ -5487,14 +5552,21 @@
      22.19,
      22.28,
      22.15,
-     22.229
+     22.225
     ],
     [
-     1798654495,
+     1798654500,
+     22.23,
+     22.4,
      22.225,
-     22.225,
-     22.225,
-     22.225
+     22.39
+    ],
+    [
+     1798654798,
+     22.39,
+     22.39,
+     22.39,
+     22.39
     ]
    ],
    "news": [
@@ -5528,23 +5600,23 @@
   {
    "name": "ARQQ",
    "description": "Arqit Quantum Inc.",
-   "close": 21.86,
-   "change": 13.381742738589208,
-   "volume": 1435379,
-   "relative_volume_10d_calc": 1.0349808305103603,
+   "close": 22.0101,
+   "change": 14.16026970954356,
+   "volume": 1439653,
+   "relative_volume_10d_calc": 1.0380626006000726,
    "exchange": "NASDAQ",
    "price_52_week_high": 30.98,
-   "Value.Traded": 31406092.52,
+   "Value.Traded": 31618235.047199998,
    "high": 23.35,
    "premarket_change": 2.3340248962655563,
    "premarket_close": 19.73,
    "premarket_volume": 31263,
-   "average_volume_10d_calc": 1438042,
+   "average_volume_10d_calc": 1438469.4,
    "open": 19.75,
-   "VWAP": 21.593366666666668,
+   "VWAP": 21.620833333333334,
    "premarket_gap": 0.36307053941908857,
    "symbol": "NASDAQ:ARQQ",
-   "volRatio": 0.9981481764788511,
+   "volRatio": 1.000822819032508,
    "stage": "early",
    "bars": [
     [
@@ -6069,15 +6141,22 @@
      1798654200,
      21.9,
      22.02,
-     21.87,
-     21.87
-    ],
-    [
-     1798654458,
-     21.86,
-     21.86,
      21.86,
      21.86
+    ],
+    [
+     1798654500,
+     21.92,
+     21.995,
+     21.85,
+     21.995
+    ],
+    [
+     1798654797,
+     22.0101,
+     22.0101,
+     22.0101,
+     22.0101
     ]
    ],
    "news": [],
@@ -6086,23 +6165,23 @@
   {
    "name": "BB",
    "description": "BlackBerry Limited",
-   "close": 14.41,
-   "change": 11.274131274131282,
-   "volume": 28731955,
-   "relative_volume_10d_calc": 1.3051430858242397,
+   "close": 14.47,
+   "change": 11.737451737451753,
+   "volume": 28869325,
+   "relative_volume_10d_calc": 1.3113830895309027,
    "exchange": "NYSE",
    "price_52_week_high": 14.67,
-   "Value.Traded": 415607729.075,
+   "Value.Traded": 418172172.625,
    "high": 14.67,
    "premarket_change": 5.637065637065641,
    "premarket_close": 13.68,
    "premarket_volume": 1372760,
-   "average_volume_10d_calc": 22937319.8,
+   "average_volume_10d_calc": 22951056.8,
    "open": 13.67,
-   "VWAP": 14.221666666666666,
+   "VWAP": 14.228333333333333,
    "premarket_gap": 1.0038610038610098,
    "symbol": "NYSE:BB",
-   "volRatio": 1.252629132371429,
+   "volRatio": 1.257864735884406,
    "stage": "early",
    "bars": [
     [
@@ -6789,7 +6868,7 @@
      14.475,
      14.4799,
      14.4426,
-     14.4521
+     14.455
     ],
     [
      1798653600,
@@ -6813,11 +6892,18 @@
      14.418
     ],
     [
-     1798654498,
-     14.41,
-     14.41,
-     14.41,
-     14.41
+     1798654500,
+     14.4119,
+     14.4998,
+     14.335,
+     14.47
+    ],
+    [
+     1798654792,
+     14.47,
+     14.47,
+     14.47,
+     14.47
     ]
    ],
    "news": [
@@ -6859,23 +6945,23 @@
   {
    "name": "RBRK",
    "description": "Rubrik, Inc.",
-   "close": 165.44,
-   "change": 10.721456297684394,
-   "volume": 4700214,
-   "relative_volume_10d_calc": 1.2369662263328802,
+   "close": 165.56,
+   "change": 10.801766831749449,
+   "volume": 4745677,
+   "relative_volume_10d_calc": 1.2489308295504724,
    "exchange": "NYSE",
    "price_52_week_high": 167.15,
-   "Value.Traded": 780400031.49,
+   "Value.Traded": 789300998.64,
    "high": 167.15,
    "premarket_change": 2.2353098648106036,
    "premarket_close": 152.76,
    "premarket_volume": 78319,
-   "average_volume_10d_calc": 3861318.3,
+   "average_volume_10d_calc": 3865864.6,
    "open": 152.1,
-   "VWAP": 161.76166666666666,
+   "VWAP": 161.85666666666665,
    "premarket_gap": 3.2659617186454453,
    "symbol": "NYSE:RBRK",
-   "volRatio": 1.217256293012674,
+   "volRatio": 1.2275848978259611,
    "stage": "early",
    "bars": [
     [
@@ -7540,15 +7626,22 @@
      1798654200,
      165.85,
      165.93,
-     165.46,
-     165.48
+     165.4,
+     165.44
     ],
     [
-     1798654463,
-     165.44,
-     165.44,
-     165.44,
-     165.44
+     1798654500,
+     165.33,
+     165.6699,
+     165.2,
+     165.54
+    ],
+    [
+     1798654787,
+     165.56,
+     165.56,
+     165.56,
+     165.56
     ]
    ],
    "news": [
@@ -7590,23 +7683,23 @@
   {
    "name": "S",
    "description": "SentinelOne, Inc.",
-   "close": 40.47,
-   "change": 10.63422635319846,
-   "volume": 18132942,
-   "relative_volume_10d_calc": 1.9323578800475392,
+   "close": 40.5,
+   "change": 10.716238381629317,
+   "volume": 18386440,
+   "relative_volume_10d_calc": 1.959372186820058,
    "exchange": "NYSE",
    "price_52_week_high": 41.23,
-   "Value.Traded": 735290798.0999999,
+   "Value.Traded": 746605298.5719999,
    "high": 41.23,
    "premarket_change": 3.444505194095148,
    "premarket_close": 37.84,
    "premarket_volume": 376108,
-   "average_volume_10d_calc": 10105226,
+   "average_volume_10d_calc": 10130575.8,
    "open": 37.67,
-   "VWAP": 39.76,
+   "VWAP": 39.77876666666666,
    "premarket_gap": 2.843083652268997,
    "symbol": "NYSE:S",
-   "volRatio": 1.7944123169536237,
+   "volRatio": 1.8149452077541337,
    "stage": "early",
    "bars": [
     [
@@ -8367,10 +8460,17 @@
     ],
     [
      1798654500,
-     40.47,
-     40.47,
-     40.47,
-     40.47
+     40.4799,
+     40.515,
+     40.435,
+     40.51
+    ],
+    [
+     1798654798,
+     40.5,
+     40.5,
+     40.5,
+     40.5
     ]
    ],
    "news": [
