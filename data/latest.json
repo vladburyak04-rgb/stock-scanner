@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T14:55:00+00:00",
+ "at": "2026-12-30T15:00:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "DFLI",
    "description": "Dragonfly Energy Holdings Corp",
-   "close": 3.405,
-   "change": 133.21917808219177,
-   "volume": 21126077,
-   "relative_volume_10d_calc": 521.5864554915007,
+   "close": 3.2,
+   "change": 119.17808219178086,
+   "volume": 28147282,
+   "relative_volume_10d_calc": 694.9345612107595,
    "exchange": "NASDAQ",
    "price_52_week_high": 36.64,
-   "Value.Traded": 57251668.67,
-   "high": 2.71,
+   "Value.Traded": 94574867.52,
+   "high": 3.6899,
    "premarket_change": 30.821917808219172,
    "premarket_close": 1.91,
    "premarket_volume": 11649168,
-   "average_volume_10d_calc": 2149452.4,
+   "average_volume_10d_calc": 2851572.9,
    "open": 1.85,
-   "VWAP": 2.4233333333333333,
+   "VWAP": 2.9666333333333332,
    "premarket_gap": 5.479452054794526,
    "symbol": "NASDAQ:DFLI",
-   "volRatio": 9.828585643487616,
+   "volRatio": 9.87079166027984,
    "stage": "full",
    "bars": [
     [
@@ -243,10 +243,17 @@
     ],
     [
      1798642500,
-     3.405,
-     3.405,
-     3.405,
-     3.405
+     3.4001,
+     3.4761,
+     3.12,
+     3.195
+    ],
+    [
+     1798642800,
+     3.2,
+     3.2,
+     3.2,
+     3.2
     ]
    ],
    "news": [
@@ -264,23 +271,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.53,
-   "change": 37.359098228663434,
-   "volume": 4907013,
-   "relative_volume_10d_calc": 0.9581244865373323,
+   "close": 8.48,
+   "change": 36.55394524959743,
+   "volume": 5341525,
+   "relative_volume_10d_calc": 1.042965628571052,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
-   "Value.Traded": 45463475.445,
-   "high": 9.29,
+   "Value.Traded": 47165665.75,
+   "high": 9.38,
    "premarket_change": 32.36714975845412,
    "premarket_close": 8.22,
    "premarket_volume": 2242737,
-   "average_volume_10d_calc": 5608069.6,
+   "average_volume_10d_calc": 5651520.8,
    "open": 8.34,
-   "VWAP": 8.935,
+   "VWAP": 8.82,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.8749914587365322,
+   "volRatio": 0.9451482510689866,
    "stage": "full",
    "bars": [
     [
@@ -776,16 +783,23 @@
     [
      1798642200,
      8.1999,
-     8.38,
+     8.58,
      8.1627,
-     8.325
+     8.53
     ],
     [
-     1798642499,
-     8.53,
-     8.53,
-     8.53,
-     8.53
+     1798642500,
+     8.461,
+     8.6914,
+     8.32,
+     8.5
+    ],
+    [
+     1798642790,
+     8.48,
+     8.48,
+     8.48,
+     8.48
     ]
    ],
    "news": [
@@ -803,23 +817,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 12.28,
-   "change": 13.703703703703685,
-   "volume": 2666161,
-   "relative_volume_10d_calc": 31.656273524082724,
+   "close": 12.56,
+   "change": 16.296296296296298,
+   "volume": 2864787,
+   "relative_volume_10d_calc": 34.01463034686817,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
-   "Value.Traded": 40792529.9161,
+   "Value.Traded": 38158962.84,
    "high": 18.39,
    "premarket_change": 53.20370370370369,
    "premarket_close": 16.546,
    "premarket_volume": 1104163,
-   "average_volume_10d_calc": 344110.7,
+   "average_volume_10d_calc": 363973.3,
    "open": 16.2,
-   "VWAP": 16.57,
+   "VWAP": 15.01,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 7.747974706976563,
+   "volRatio": 7.870871297427586,
    "stage": "early",
    "bars": [
     [
@@ -1103,11 +1117,11 @@
      12.28
     ],
     [
-     1798642149,
-     12.28,
-     12.28,
-     12.28,
-     12.28
+     1798642773,
+     12.56,
+     12.56,
+     12.56,
+     12.56
     ]
    ],
    "news": [],
