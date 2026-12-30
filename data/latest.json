@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T14:20:00+00:00",
+ "at": "2026-12-30T14:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 16.01,
-   "change": 48.24074074074074,
-   "volume": 901487,
+   "close": 16.1581,
+   "change": 49.61203703703703,
+   "volume": 903998,
    "relative_volume_10d_calc": 0.3120012875024011,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 324529.2,
    "high": 11.986,
-   "premarket_change": 36.481481481481474,
-   "premarket_close": 14.74,
-   "premarket_volume": 901487,
+   "premarket_change": 34.62962962962961,
+   "premarket_close": 14.54,
+   "premarket_volume": 903998,
    "average_volume_10d_calc": 84222.2,
    "open": 10.51,
    "VWAP": 10.895333333333335,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 10.703674328146262,
+   "volRatio": 10.733488320181616,
    "stage": "full",
    "bars": [
     [
@@ -272,16 +272,23 @@
     [
      1798640100,
      14.9,
-     15.94,
+     16.2595,
      14.89,
-     15.8
+     16.01
     ],
     [
-     1798640398,
-     16.01,
-     16.01,
-     16.01,
-     16.01
+     1798640400,
+     15.99,
+     16.2235,
+     15.7516,
+     16.03
+    ],
+    [
+     1798640697,
+     16.1581,
+     16.1581,
+     16.1581,
+     16.1581
     ]
    ],
    "news": [],
@@ -290,23 +297,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.2509,
-   "change": 32.864734299516904,
-   "volume": 2146512,
+   "close": 8.2932,
+   "change": 33.54589371980676,
+   "volume": 2165291,
    "relative_volume_10d_calc": 4.344100039382056,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 96338946.78,
    "high": 7.87,
-   "premarket_change": 34.46054750402576,
-   "premarket_close": 8.35,
-   "premarket_volume": 2146512,
+   "premarket_change": 34.62157809983896,
+   "premarket_close": 8.36,
+   "premarket_volume": 2165291,
    "average_volume_10d_calc": 5121477.5,
    "open": 6.68,
    "VWAP": 6.659999999999999,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.419119677866397,
+   "volRatio": 0.4227863931843887,
    "stage": "full",
    "bars": [
     [
@@ -755,14 +762,21 @@
      8.21,
      8.29,
      8.21,
-     8.2506
+     8.2509
     ],
     [
-     1798640382,
-     8.2509,
-     8.2509,
-     8.2509,
-     8.2509
+     1798640400,
+     8.2003,
+     8.33,
+     8.19,
+     8.315
+    ],
+    [
+     1798640696,
+     8.2932,
+     8.2932,
+     8.2932,
+     8.2932
     ]
    ],
    "news": [
