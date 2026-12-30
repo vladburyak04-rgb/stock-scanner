@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:30:00+00:00",
+ "at": "2026-12-30T13:35:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.439,
-   "change": 35.89371980676328,
-   "volume": 1747686,
+   "close": 8.3625,
+   "change": 34.66183574879229,
+   "volume": 1882141,
    "relative_volume_10d_calc": 4.344100039382056,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 96338946.78,
    "high": 7.87,
-   "premarket_change": 38.16425120772947,
-   "premarket_close": 8.58,
-   "premarket_volume": 1747686,
+   "premarket_change": 37.19806763285023,
+   "premarket_close": 8.52,
+   "premarket_volume": 1882141,
    "average_volume_10d_calc": 5121477.5,
    "open": 6.68,
    "VWAP": 6.659999999999999,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.34124644694817075,
+   "volRatio": 0.3674996131487447,
    "stage": "full",
    "bars": [
     [
@@ -413,15 +413,22 @@
      1798637100,
      8.5193,
      8.539,
-     8.3834,
-     8.4
+     8.38,
+     8.439
     ],
     [
-     1798637389,
-     8.439,
-     8.439,
-     8.439,
-     8.439
+     1798637400,
+     8.4309,
+     8.49,
+     8.35,
+     8.38
+    ],
+    [
+     1798637692,
+     8.3625,
+     8.3625,
+     8.3625,
+     8.3625
     ]
    ],
    "news": [
@@ -439,23 +446,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 13.94,
-   "change": 29.07407407407405,
-   "volume": 787882,
+   "close": 13.88,
+   "change": 28.51851851851852,
+   "volume": 792762,
    "relative_volume_10d_calc": 0.3120012875024011,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 324529.2,
    "high": 11.986,
-   "premarket_change": 31.851851851851848,
-   "premarket_close": 14.24,
-   "premarket_volume": 787882,
+   "premarket_change": 31.018518518518512,
+   "premarket_close": 14.15,
+   "premarket_volume": 792762,
    "average_volume_10d_calc": 84222.2,
    "open": 10.51,
    "VWAP": 10.895333333333335,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 9.354801940580987,
+   "volRatio": 9.412743908375703,
    "stage": "full",
    "bars": [
     [
@@ -624,14 +631,21 @@
      13.97,
      14.0,
      13.85,
-     13.87
+     13.94
     ],
     [
-     1798637398,
+     1798637400,
      13.94,
      13.94,
-     13.94,
-     13.94
+     13.86,
+     13.86
+    ],
+    [
+     1798637667,
+     13.88,
+     13.88,
+     13.88,
+     13.88
     ]
    ],
    "news": [],
@@ -640,23 +654,23 @@
   {
    "name": "SHAZ",
    "description": "SharonAI Holdings, Inc.",
-   "close": 33.87,
-   "change": 11.01278269419861,
-   "volume": 240319,
+   "close": 33.84,
+   "change": 10.914454277286145,
+   "volume": 254991,
    "relative_volume_10d_calc": 0.6563781858349417,
    "exchange": "NASDAQ",
    "price_52_week_high": 97.48,
    "Value.Traded": 51633049.32,
    "high": 33.29,
-   "premarket_change": 11.438872500819398,
-   "premarket_close": 34,
-   "premarket_volume": 240319,
+   "premarket_change": 11.864962307440186,
+   "premarket_close": 34.13,
+   "premarket_volume": 254991,
    "average_volume_10d_calc": 2474037.2,
    "open": 31.3,
    "VWAP": 31.241466666666668,
    "premarket_gap": -0.36053752867913136,
    "symbol": "NASDAQ:SHAZ",
-   "volRatio": 0.09713637288881509,
+   "volRatio": 0.10306676067764865,
    "stage": "early",
    "bars": [
     [
@@ -809,16 +823,23 @@
     [
      1798637100,
      33.59,
-     33.59,
+     33.8966,
      33.2601,
-     33.52
+     33.87
     ],
     [
-     1798637374,
-     33.87,
-     33.87,
-     33.87,
-     33.87
+     1798637400,
+     33.85,
+     34.0,
+     33.79,
+     34.0
+    ],
+    [
+     1798637654,
+     33.84,
+     33.84,
+     33.84,
+     33.84
     ]
    ],
    "news": [
