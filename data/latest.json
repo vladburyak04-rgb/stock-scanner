@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T11:25:00+00:00",
+ "at": "2026-12-30T11:30:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.1284,
-   "change": 30.89210950080514,
-   "volume": 912244,
+   "close": 8.13,
+   "change": 30.917874396135268,
+   "volume": 919951,
    "relative_volume_10d_calc": 4.344100039382056,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 96338946.78,
    "high": 7.87,
-   "premarket_change": 36.152979066022546,
-   "premarket_close": 8.4551,
-   "premarket_volume": 912244,
+   "premarket_change": 35.34782608695651,
+   "premarket_close": 8.4051,
+   "premarket_volume": 919951,
    "average_volume_10d_calc": 5121477.5,
    "open": 6.68,
    "VWAP": 6.659999999999999,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.17812125504798176,
+   "volRatio": 0.17962609422769113,
    "stage": "full",
    "bars": [
     [
@@ -239,14 +239,21 @@
      7.94,
      8.16,
      7.93,
-     8.07
+     8.1284
     ],
     [
-     1798629870,
-     8.1284,
-     8.1284,
-     8.1284,
-     8.1284
+     1798629900,
+     8.1,
+     8.2045,
+     8.1,
+     8.1454
+    ],
+    [
+     1798630195,
+     8.13,
+     8.13,
+     8.13,
+     8.13
     ]
    ],
    "news": [],
