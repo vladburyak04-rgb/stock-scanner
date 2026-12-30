@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T14:35:00+00:00",
+ "at": "2026-12-30T14:40:00+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 15.83,
-   "change": 46.574074074074055,
-   "volume": 966890,
+   "close": 15.4393,
+   "change": 42.956481481481454,
+   "volume": 1027701,
    "relative_volume_10d_calc": 0.3120012875024011,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 324529.2,
    "high": 11.986,
-   "premarket_change": 47.129629629629626,
-   "premarket_close": 15.89,
-   "premarket_volume": 966890,
+   "premarket_change": 49.35185185185183,
+   "premarket_close": 16.13,
+   "premarket_volume": 1027701,
    "average_volume_10d_calc": 84222.2,
    "open": 16.2,
    "VWAP": null,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 11.480227303490054,
+   "volRatio": 12.202257837007345,
    "stage": "full",
    "bars": [
     [
@@ -295,14 +295,21 @@
      16.2,
      18.3792,
      15.83,
-     15.8401
+     15.83
     ],
     [
-     1798641194,
+     1798641300,
      15.83,
-     15.83,
-     15.83,
-     15.83
+     16.4,
+     15.32,
+     15.8199
+    ],
+    [
+     1798641599,
+     15.4393,
+     15.4393,
+     15.4393,
+     15.4393
     ]
    ],
    "news": [],
@@ -311,23 +318,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.96,
-   "change": 44.283413848631255,
-   "volume": 2210350,
+   "close": 9.175,
+   "change": 47.74557165861515,
+   "volume": 2222944,
    "relative_volume_10d_calc": 4.344100039382056,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 96338946.78,
    "high": 7.87,
-   "premarket_change": 32.850241545893724,
-   "premarket_close": 8.25,
-   "premarket_volume": 2210350,
+   "premarket_change": 33.42512077294686,
+   "premarket_close": 8.2857,
+   "premarket_volume": 2222944,
    "average_volume_10d_calc": 5121477.5,
    "open": 8.34,
    "VWAP": null,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.4315844402323353,
+   "volRatio": 0.4340434962371698,
    "stage": "full",
    "bars": [
     [
@@ -802,9 +809,16 @@
     [
      1798641300,
      8.96,
-     8.96,
-     8.96,
-     8.96
+     9.2,
+     8.65,
+     9.14
+    ],
+    [
+     1798641599,
+     9.175,
+     9.175,
+     9.175,
+     9.175
     ]
    ],
    "news": [
@@ -822,23 +836,23 @@
   {
    "name": "CYPH",
    "description": "Cypherpunk Technologies Inc.",
-   "close": 18.055,
-   "change": 12.492211838006217,
-   "volume": 165934,
+   "close": 18.1686,
+   "change": 13.200000000000012,
+   "volume": 167385,
    "relative_volume_10d_calc": 1.4441903165577465,
    "exchange": "NASDAQ",
    "price_52_week_high": 41.9,
    "Value.Traded": 47886780,
    "high": 16.9499,
-   "premarket_change": 10.77881619937695,
-   "premarket_close": 17.78,
-   "premarket_volume": 165934,
+   "premarket_change": 10.280373831775691,
+   "premarket_close": 17.7,
+   "premarket_volume": 167385,
    "average_volume_10d_calc": 2222771.6,
    "open": 17.3,
    "VWAP": null,
    "premarket_gap": 8.598130841121488,
    "symbol": "NASDAQ:CYPH",
-   "volRatio": 0.07465184457098516,
+   "volRatio": 0.07530463318858312,
    "stage": "early",
    "bars": [
     [
@@ -1159,9 +1173,16 @@
     [
      1798641300,
      18.055,
-     18.055,
-     18.055,
-     18.055
+     18.6,
+     18.01,
+     18.49
+    ],
+    [
+     1798641596,
+     18.1686,
+     18.1686,
+     18.1686,
+     18.1686
     ]
    ],
    "news": [],
