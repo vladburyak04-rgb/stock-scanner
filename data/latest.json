@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:35:00+00:00",
+ "at": "2026-12-30T13:40:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.3625,
-   "change": 34.66183574879229,
-   "volume": 1882141,
+   "close": 8.529,
+   "change": 37.34299516908213,
+   "volume": 1938111,
    "relative_volume_10d_calc": 4.344100039382056,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 96338946.78,
    "high": 7.87,
-   "premarket_change": 37.19806763285023,
-   "premarket_close": 8.52,
-   "premarket_volume": 1882141,
+   "premarket_change": 37.024154589371975,
+   "premarket_close": 8.5092,
+   "premarket_volume": 1938111,
    "average_volume_10d_calc": 5121477.5,
    "open": 6.68,
    "VWAP": 6.659999999999999,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.3674996131487447,
+   "volRatio": 0.3784281000941623,
    "stage": "full",
    "bars": [
     [
@@ -421,14 +421,21 @@
      8.4309,
      8.49,
      8.35,
-     8.38
+     8.3625
     ],
     [
-     1798637692,
-     8.3625,
-     8.3625,
-     8.3625,
-     8.3625
+     1798637700,
+     8.36,
+     8.47,
+     8.2916,
+     8.47
+    ],
+    [
+     1798637998,
+     8.529,
+     8.529,
+     8.529,
+     8.529
     ]
    ],
    "news": [
@@ -446,23 +453,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 13.88,
-   "change": 28.51851851851852,
-   "volume": 792762,
+   "close": 13.5416,
+   "change": 25.38518518518518,
+   "volume": 803909,
    "relative_volume_10d_calc": 0.3120012875024011,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 324529.2,
    "high": 11.986,
-   "premarket_change": 31.018518518518512,
-   "premarket_close": 14.15,
-   "premarket_volume": 792762,
+   "premarket_change": 30.555555555555543,
+   "premarket_close": 14.1,
+   "premarket_volume": 803909,
    "average_volume_10d_calc": 84222.2,
    "open": 10.51,
    "VWAP": 10.895333333333335,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 9.412743908375703,
+   "volRatio": 9.54509618604121,
    "stage": "full",
    "bars": [
     [
@@ -637,246 +644,26 @@
      1798637400,
      13.94,
      13.94,
-     13.86,
-     13.86
+     13.8,
+     13.88
     ],
     [
-     1798637667,
-     13.88,
-     13.88,
-     13.88,
-     13.88
+     1798637700,
+     13.8498,
+     13.85,
+     13.3996,
+     13.5998
+    ],
+    [
+     1798637987,
+     13.5416,
+     13.5416,
+     13.5416,
+     13.5416
     ]
    ],
    "news": [],
    "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
-  },
-  {
-   "name": "SHAZ",
-   "description": "SharonAI Holdings, Inc.",
-   "close": 33.84,
-   "change": 10.914454277286145,
-   "volume": 254991,
-   "relative_volume_10d_calc": 0.6563781858349417,
-   "exchange": "NASDAQ",
-   "price_52_week_high": 97.48,
-   "Value.Traded": 51633049.32,
-   "high": 33.29,
-   "premarket_change": 11.864962307440186,
-   "premarket_close": 34.13,
-   "premarket_volume": 254991,
-   "average_volume_10d_calc": 2474037.2,
-   "open": 31.3,
-   "VWAP": 31.241466666666668,
-   "premarket_gap": -0.36053752867913136,
-   "symbol": "NASDAQ:SHAZ",
-   "volRatio": 0.10306676067764865,
-   "stage": "early",
-   "bars": [
-    [
-     1798621200,
-     30.4,
-     30.5,
-     30.4,
-     30.5
-    ],
-    [
-     1798621800,
-     30.45,
-     30.45,
-     30.45,
-     30.45
-    ],
-    [
-     1798623000,
-     30.47,
-     30.47,
-     30.47,
-     30.47
-    ],
-    [
-     1798631400,
-     30.5,
-     30.5,
-     30.5,
-     30.5
-    ],
-    [
-     1798632000,
-     30.89,
-     32.94,
-     30.89,
-     32.85
-    ],
-    [
-     1798632300,
-     32.434,
-     32.45,
-     31.72,
-     31.94
-    ],
-    [
-     1798632600,
-     32.4468,
-     32.5,
-     31.66,
-     31.66
-    ],
-    [
-     1798632900,
-     31.63,
-     33.15,
-     31.5,
-     33.15
-    ],
-    [
-     1798633200,
-     33.25,
-     33.25,
-     32.69,
-     32.8
-    ],
-    [
-     1798633500,
-     32.8,
-     33.371,
-     32.76,
-     33.2
-    ],
-    [
-     1798633800,
-     33.1,
-     33.5,
-     32.97,
-     33.22
-    ],
-    [
-     1798634100,
-     33.27,
-     33.27,
-     33.05,
-     33.06
-    ],
-    [
-     1798634400,
-     33.4141,
-     33.5,
-     33.3,
-     33.4505
-    ],
-    [
-     1798634700,
-     33.2,
-     33.7,
-     33.09,
-     33.39
-    ],
-    [
-     1798635000,
-     33.51,
-     33.51,
-     33.3,
-     33.3
-    ],
-    [
-     1798635300,
-     33.35,
-     33.79,
-     33.35,
-     33.79
-    ],
-    [
-     1798635600,
-     33.51,
-     33.93,
-     33.51,
-     33.93
-    ],
-    [
-     1798635900,
-     33.7,
-     34.13,
-     33.3823,
-     33.9151
-    ],
-    [
-     1798636200,
-     33.8259,
-     34.15,
-     33.8259,
-     34.15
-    ],
-    [
-     1798636500,
-     34.02,
-     34.33,
-     34.01,
-     34.2752
-    ],
-    [
-     1798636800,
-     34.07,
-     34.0894,
-     33.711,
-     33.711
-    ],
-    [
-     1798637100,
-     33.59,
-     33.8966,
-     33.2601,
-     33.87
-    ],
-    [
-     1798637400,
-     33.85,
-     34.0,
-     33.79,
-     34.0
-    ],
-    [
-     1798637654,
-     33.84,
-     33.84,
-     33.84,
-     33.84
-    ]
-   ],
-   "news": [
-    {
-     "title": "Sharon AI stock soars on fresh funding, $920 million compute deal",
-     "publisher": "Investing.com",
-     "time": 1798636259,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sharon-ai-stock-soars-fresh-131059264.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    },
-    {
-     "title": "SharonAI Signs Roughly $920 Million GPU Compute Capacity Deal With US Client",
-     "publisher": "MT Newswires",
-     "time": 1798634398,
-     "link": "https://finance.yahoo.com/technology/ai/articles/sharonai-signs-roughly-920-million-123958187.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    },
-    {
-     "title": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
-     "publisher": "PR Newswire",
-     "time": 1798632000,
-     "link": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-announces-oversubscribed-us-120000968.html",
-     "cat": "💬 באזז (AI / קריפטו)",
-     "level": "weak"
-    },
-    {
-     "title": "Sharon AI Signs US$920 Million GPU Contract for 10.6 MW Over 4.75 Years",
-     "publisher": "PR Newswire",
-     "time": 1798632000,
-     "link": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-signs-us-920-120000655.html",
-     "cat": "🤝 עסקה / חוזה / שיתוף פעולה",
-     "level": "medium"
-    }
-   ],
-   "catalyst": "🤝 עסקה / חוזה / שיתוף פעולה"
   }
  ]
 }
