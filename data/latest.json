@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:45:00+00:00",
+ "at": "2026-12-30T13:50:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "SGLY",
    "description": "Compower Ltd.",
-   "close": 8.4418,
-   "change": 35.938808373591,
-   "volume": 1972032,
+   "close": 8.4,
+   "change": 35.26570048309179,
+   "volume": 1997507,
    "relative_volume_10d_calc": 4.344100039382056,
    "exchange": "NASDAQ",
    "price_52_week_high": 142.8,
    "Value.Traded": 96338946.78,
    "high": 7.87,
-   "premarket_change": 35.42673107890499,
-   "premarket_close": 8.41,
-   "premarket_volume": 1972032,
+   "premarket_change": 34.782608695652165,
+   "premarket_close": 8.37,
+   "premarket_volume": 1997507,
    "average_volume_10d_calc": 5121477.5,
    "open": 6.68,
    "VWAP": 6.659999999999999,
    "premarket_gap": 18.840579710144926,
    "symbol": "NASDAQ:SGLY",
-   "volRatio": 0.38505138409765544,
+   "volRatio": 0.39002553462355344,
    "stage": "full",
    "bars": [
     [
@@ -434,15 +434,22 @@
      1798638000,
      8.5245,
      8.54,
-     8.4316,
-     8.47
+     8.43,
+     8.4418
     ],
     [
-     1798638282,
-     8.4418,
-     8.4418,
-     8.4418,
-     8.4418
+     1798638300,
+     8.44,
+     8.49,
+     8.36,
+     8.41
+    ],
+    [
+     1798638588,
+     8.4,
+     8.4,
+     8.4,
+     8.4
     ]
    ],
    "news": [
@@ -460,23 +467,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 14.19,
-   "change": 31.388888888888864,
-   "volume": 812460,
+   "close": 14.31,
+   "change": 32.49999999999999,
+   "volume": 820990,
    "relative_volume_10d_calc": 0.3120012875024011,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 324529.2,
    "high": 11.986,
-   "premarket_change": 29.074074074074062,
-   "premarket_close": 13.94,
-   "premarket_volume": 812460,
+   "premarket_change": 28.518518518518515,
+   "premarket_close": 13.88,
+   "premarket_volume": 820990,
    "average_volume_10d_calc": 84222.2,
    "open": 10.51,
    "VWAP": 10.895333333333335,
    "premarket_gap": 19.44444444444444,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 9.64662523657658,
+   "volRatio": 9.747904946676767,
    "stage": "full",
    "bars": [
     [
@@ -664,16 +671,23 @@
     [
      1798638000,
      13.65,
-     14.3,
+     14.37,
      13.65,
-     14.2603
+     14.19
     ],
     [
-     1798638277,
-     14.19,
-     14.19,
-     14.19,
-     14.19
+     1798638300,
+     14.24,
+     14.6,
+     14.2196,
+     14.43
+    ],
+    [
+     1798638579,
+     14.31,
+     14.31,
+     14.31,
+     14.31
     ]
    ],
    "news": [],
