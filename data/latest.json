@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T09:40:00+00:00",
+ "at": "2026-12-31T09:45:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JEM",
    "description": "707 Cayman Holdings Limited",
-   "close": 5.0006,
-   "change": 48.82738095238097,
-   "volume": 859802,
+   "close": 5.01,
+   "change": 49.10714285714286,
+   "volume": 1053705,
    "relative_volume_10d_calc": 1.7008458432223883,
    "exchange": "NASDAQ",
    "price_52_week_high": 2704.8,
    "Value.Traded": 2361582.7199999997,
    "high": 5.8499,
-   "premarket_change": 55.35714285714286,
-   "premarket_close": 5.22,
-   "premarket_volume": 859802,
+   "premarket_change": 39.88095238095239,
+   "premarket_close": 4.7,
+   "premarket_volume": 1053705,
    "average_volume_10d_calc": 471318.16,
    "open": 5.66,
    "VWAP": 4.026633333333333,
    "premarket_gap": 8.928571428571438,
    "symbol": "NASDAQ:JEM",
-   "volRatio": 1.8242496745722678,
+   "volRatio": 2.235655422231132,
    "stage": "full",
    "bars": [
     [
@@ -92,14 +92,21 @@
      4.78,
      5.04,
      4.72,
-     5.04
+     5.0006
     ],
     [
-     1798709995,
-     5.0006,
-     5.0006,
-     5.0006,
-     5.0006
+     1798710000,
+     5.0,
+     5.04,
+     4.85,
+     5.0024
+    ],
+    [
+     1798710295,
+     5.01,
+     5.01,
+     5.01,
+     5.01
     ]
    ],
    "news": [],
@@ -108,23 +115,23 @@
   {
    "name": "VEEA",
    "description": "Veea Inc.",
-   "close": 3.0898,
-   "change": 36.114537444933916,
-   "volume": 802550,
+   "close": 3.11,
+   "change": 37.00440528634361,
+   "volume": 970981,
    "relative_volume_10d_calc": 58.0550780999594,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.8,
    "Value.Traded": 15418518.73,
    "high": 2.3,
-   "premarket_change": 38.78854625550661,
-   "premarket_close": 3.1505,
-   "premarket_volume": 802550,
+   "premarket_change": 37.88546255506608,
+   "premarket_close": 3.13,
+   "premarket_volume": 970981,
    "average_volume_10d_calc": 784157.6,
    "open": 2.12,
    "VWAP": 2.23,
    "premarket_gap": 29.51541850220264,
    "symbol": "NASDAQ:VEEA",
-   "volRatio": 1.0234549789481096,
+   "volRatio": 1.238247260499675,
    "stage": "full",
    "bars": [
     [
@@ -181,14 +188,21 @@
      3.1,
      3.11,
      3.06,
-     3.06
+     3.0898
     ],
     [
-     1798709994,
-     3.0898,
-     3.0898,
-     3.0898,
-     3.0898
+     1798710000,
+     3.0894,
+     3.13,
+     3.0703,
+     3.1105
+    ],
+    [
+     1798710295,
+     3.11,
+     3.11,
+     3.11,
+     3.11
     ]
    ],
    "news": [
@@ -197,6 +211,344 @@
      "publisher": "GlobeNewswire",
      "time": 1798668900,
      "link": "https://finance.yahoo.com/technology/ai/articles/veea-novagen-longevity-complete-combination-221500343.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "📰 ידיעה כללית"
+  },
+  {
+   "name": "JLHL",
+   "description": "Julong Holding Limited",
+   "close": 23.226,
+   "change": 21.474895397489526,
+   "volume": 68399,
+   "relative_volume_10d_calc": 93.00836359059726,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 57.95,
+   "Value.Traded": 149774015.28,
+   "high": 21.365,
+   "premarket_change": 21.861924686192467,
+   "premarket_close": 23.3,
+   "premarket_volume": 68399,
+   "average_volume_10d_calc": 860831.5,
+   "open": 16.59,
+   "VWAP": 17.245,
+   "premarket_gap": 7.9497907949790765,
+   "symbol": "NASDAQ:JLHL",
+   "volRatio": 0.07945689719765134,
+   "stage": "full",
+   "bars": [
+    [
+     1798707600,
+     20.1,
+     20.1,
+     20.04,
+     20.07
+    ],
+    [
+     1798707900,
+     20.46,
+     23.4297,
+     20.46,
+     22.77
+    ],
+    [
+     1798708200,
+     22.8037,
+     22.9855,
+     22.34,
+     22.7045
+    ],
+    [
+     1798708500,
+     23.1733,
+     23.1733,
+     22.8803,
+     22.98
+    ],
+    [
+     1798708800,
+     22.9719,
+     23.9746,
+     22.694,
+     23.71
+    ],
+    [
+     1798709100,
+     23.85,
+     24.2448,
+     23.16,
+     23.16
+    ],
+    [
+     1798709400,
+     23.4,
+     23.7953,
+     23.35,
+     23.77
+    ],
+    [
+     1798709700,
+     23.397,
+     23.397,
+     23.2763,
+     23.3
+    ],
+    [
+     1798710000,
+     23.36,
+     23.3997,
+     23.25,
+     23.34
+    ],
+    [
+     1798710262,
+     23.226,
+     23.226,
+     23.226,
+     23.226
+    ]
+   ],
+   "news": [],
+   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
+  },
+  {
+   "name": "DFLI",
+   "description": "Dragonfly Energy Holdings Corp",
+   "close": 4.74,
+   "change": 18.500000000000007,
+   "volume": 679008,
+   "relative_volume_10d_calc": 3300.866196748429,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 36.64,
+   "Value.Traded": 534786536,
+   "high": 5.9,
+   "premarket_change": 16.75,
+   "premarket_close": 4.67,
+   "premarket_volume": 679008,
+   "average_volume_10d_calc": 13406508.1,
+   "open": 1.91,
+   "VWAP": 3.9166666666666665,
+   "premarket_gap": -9.499999999999996,
+   "symbol": "NASDAQ:DFLI",
+   "volRatio": 0.05064764030538273,
+   "stage": "early",
+   "bars": [
+    [
+     1798707600,
+     3.52,
+     4.1,
+     3.52,
+     4.0612
+    ],
+    [
+     1798707900,
+     4.049,
+     4.29,
+     3.88,
+     4.15
+    ],
+    [
+     1798708200,
+     4.15,
+     4.4435,
+     4.1,
+     4.1337
+    ],
+    [
+     1798708500,
+     4.1671,
+     4.289,
+     4.13,
+     4.14
+    ],
+    [
+     1798708800,
+     4.2,
+     4.37,
+     4.1621,
+     4.2638
+    ],
+    [
+     1798709100,
+     4.2918,
+     4.7383,
+     4.21,
+     4.5
+    ],
+    [
+     1798709400,
+     4.5,
+     4.84,
+     4.5,
+     4.79
+    ],
+    [
+     1798709700,
+     4.7954,
+     4.99,
+     4.79,
+     4.81
+    ],
+    [
+     1798710000,
+     4.8,
+     4.8,
+     4.6591,
+     4.7
+    ],
+    [
+     1798710296,
+     4.74,
+     4.74,
+     4.74,
+     4.74
+    ]
+   ],
+   "news": [
+    {
+     "title": "Top Midday Gainers",
+     "publisher": "MT Newswires",
+     "time": 1798657957,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-191237918.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "Dragonfly Energy Prevails in Key Court Ruling as Will Prowse's Anti-SLAPP Motion Is Denied",
+     "publisher": "GlobeNewswire",
+     "time": 1798633800,
+     "link": "https://finance.yahoo.com/technology/articles/dragonfly-energy-prevails-key-court-123000245.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "📰 ידיעה כללית"
+  },
+  {
+   "name": "FCX",
+   "description": "Freeport-McMoRan, Inc.",
+   "close": 56.7,
+   "change": 13.332000799520284,
+   "volume": 100102,
+   "relative_volume_10d_calc": 0.6672630124167293,
+   "exchange": "NYSE",
+   "price_52_week_high": 80.24,
+   "Value.Traded": 381646200.41,
+   "high": 51.31,
+   "premarket_change": 14.391365180891455,
+   "premarket_close": 57.23,
+   "premarket_volume": 100102,
+   "average_volume_10d_calc": 10666851.9,
+   "open": 51.125,
+   "VWAP": 50.41166666666667,
+   "premarket_gap": 12.932240655606634,
+   "symbol": "NYSE:FCX",
+   "volRatio": 0.00938439953403684,
+   "stage": "early",
+   "bars": [
+    [
+     1798707600,
+     56.5,
+     57.25,
+     55.7,
+     56.01
+    ],
+    [
+     1798707900,
+     56.0,
+     56.4617,
+     55.9,
+     56.255
+    ],
+    [
+     1798708200,
+     56.41,
+     56.5,
+     56.01,
+     56.45
+    ],
+    [
+     1798708500,
+     56.6,
+     57.5,
+     56.58,
+     56.8
+    ],
+    [
+     1798708800,
+     56.8,
+     57.01,
+     56.8,
+     57.0
+    ],
+    [
+     1798709100,
+     57.1,
+     57.5,
+     57.1,
+     57.27
+    ],
+    [
+     1798709400,
+     57.0,
+     57.0,
+     56.88,
+     56.9
+    ],
+    [
+     1798709700,
+     56.94,
+     56.99,
+     56.78,
+     56.78
+    ],
+    [
+     1798710000,
+     56.77,
+     56.77,
+     56.7,
+     56.75
+    ],
+    [
+     1798710271,
+     56.7,
+     56.7,
+     56.7,
+     56.7
+    ]
+   ],
+   "news": [
+    {
+     "title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+     "publisher": "Investing.com",
+     "time": 1798696970,
+     "link": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+     "publisher": "Zacks",
+     "time": 1798580704,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-sees-more-214504029.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "PT Freeport Indonesia Completes Redemption of 4.763% Senior Notes Due 2027",
+     "publisher": "Business Wire",
+     "time": 1798556940,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/pt-freeport-indonesia-completes-redemption-150900482.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "These 3 Mining Stocks Pay Dividends and One Is Selling Copper for Nearly 40% More Than a Year Ago",
+     "publisher": "24/7 Wall St.",
+     "time": 1798546650,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-mining-stocks-pay-dividends-121730072.html",
      "cat": "📰 ידיעה כללית",
      "level": "weak"
     }
