@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T09:25:00+00:00",
+ "at": "2026-12-31T09:30:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -17,25 +17,100 @@
  },
  "rows": [
   {
+   "name": "JEM",
+   "description": "707 Cayman Holdings Limited",
+   "close": 4.73,
+   "change": 40.77380952380953,
+   "volume": 295113,
+   "relative_volume_10d_calc": 1.7008458432223883,
+   "exchange": "NASDAQ",
+   "price_52_week_high": 2704.8,
+   "Value.Traded": 2361582.7199999997,
+   "high": 5.8499,
+   "premarket_change": 40.18154761904761,
+   "premarket_close": 4.7101,
+   "premarket_volume": 295113,
+   "average_volume_10d_calc": 471318.16,
+   "open": 5.66,
+   "VWAP": 4.026633333333333,
+   "premarket_gap": 8.928571428571438,
+   "symbol": "NASDAQ:JEM",
+   "volRatio": 0.6261439194280144,
+   "stage": "full",
+   "bars": [
+    [
+     1798707600,
+     3.66,
+     3.66,
+     3.63,
+     3.63
+    ],
+    [
+     1798707900,
+     3.78,
+     4.62,
+     3.78,
+     4.49
+    ],
+    [
+     1798708200,
+     4.43,
+     4.9882,
+     4.3,
+     4.8973
+    ],
+    [
+     1798708500,
+     4.8062,
+     6.05,
+     4.75,
+     5.5205
+    ],
+    [
+     1798708800,
+     5.53,
+     5.53,
+     5.02,
+     5.2465
+    ],
+    [
+     1798709100,
+     5.2403,
+     5.2546,
+     4.82,
+     4.85
+    ],
+    [
+     1798709396,
+     4.73,
+     4.73,
+     4.73,
+     4.73
+    ]
+   ],
+   "news": [],
+   "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
+  },
+  {
    "name": "VEEA",
    "description": "Veea Inc.",
-   "close": 3.1598,
-   "change": 39.19823788546255,
-   "volume": 527255,
+   "close": 3.0832,
+   "change": 35.82378854625552,
+   "volume": 634182,
    "relative_volume_10d_calc": 58.0550780999594,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.8,
    "Value.Traded": 15418518.73,
    "high": 2.3,
-   "premarket_change": 34.3612334801762,
-   "premarket_close": 3.05,
-   "premarket_volume": 527255,
+   "premarket_change": 34.801762114537446,
+   "premarket_close": 3.06,
+   "premarket_volume": 634182,
    "average_volume_10d_calc": 784157.6,
    "open": 2.12,
    "VWAP": 2.23,
    "premarket_gap": 29.51541850220264,
    "symbol": "NASDAQ:VEEA",
-   "volRatio": 0.6723839697530191,
+   "volRatio": 0.8087430383892218,
    "stage": "full",
    "bars": [
     [
@@ -71,14 +146,21 @@
      3.04,
      3.18,
      3.03,
-     3.14
+     3.1598
     ],
     [
-     1798709096,
-     3.1598,
-     3.1598,
-     3.1598,
-     3.1598
+     1798709100,
+     3.16,
+     3.2295,
+     3.09,
+     3.12
+    ],
+    [
+     1798709399,
+     3.0832,
+     3.0832,
+     3.0832,
+     3.0832
     ]
    ],
    "news": [
