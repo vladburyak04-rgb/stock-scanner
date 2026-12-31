@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T10:25:00+00:00",
+ "at": "2026-12-31T10:30:01+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JEM",
    "description": "707 Cayman Holdings Limited",
-   "close": 5.36,
-   "change": 59.52380952380953,
-   "volume": 1808032,
+   "close": 5.33,
+   "change": 58.630952380952394,
+   "volume": 1824414,
    "relative_volume_10d_calc": 1.7008458432223883,
    "exchange": "NASDAQ",
    "price_52_week_high": 2704.8,
    "Value.Traded": 2361582.7199999997,
    "high": 5.8499,
-   "premarket_change": 51.76785714285715,
-   "premarket_close": 5.0994,
-   "premarket_volume": 1808032,
+   "premarket_change": 49.482142857142854,
+   "premarket_close": 5.0226,
+   "premarket_volume": 1824414,
    "average_volume_10d_calc": 471318.16,
    "open": 5.66,
    "VWAP": 4.026633333333333,
    "premarket_gap": 8.928571428571438,
    "symbol": "NASDAQ:JEM",
-   "volRatio": 3.836117835985781,
+   "volRatio": 3.8708756734516663,
    "stage": "full",
    "bars": [
     [
@@ -155,14 +155,21 @@
      5.44,
      5.46,
      5.3,
-     5.4498
+     5.36
     ],
     [
-     1798712697,
-     5.36,
-     5.36,
-     5.36,
-     5.36
+     1798712700,
+     5.361,
+     5.3953,
+     5.1559,
+     5.1906
+    ],
+    [
+     1798712997,
+     5.33,
+     5.33,
+     5.33,
+     5.33
     ]
    ],
    "news": [],
@@ -171,23 +178,23 @@
   {
    "name": "VEEA",
    "description": "Veea Inc.",
-   "close": 3.0695,
-   "change": 35.220264317180614,
-   "volume": 1233551,
+   "close": 3.04,
+   "change": 33.920704845814974,
+   "volume": 1248217,
    "relative_volume_10d_calc": 58.0550780999594,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.8,
    "Value.Traded": 15418518.73,
    "high": 2.3,
-   "premarket_change": 32.60792951541851,
-   "premarket_close": 3.0102,
-   "premarket_volume": 1233551,
+   "premarket_change": 35.24229074889867,
+   "premarket_close": 3.07,
+   "premarket_volume": 1248217,
    "average_volume_10d_calc": 784157.6,
    "open": 2.12,
    "VWAP": 2.23,
    "premarket_gap": 29.51541850220264,
    "symbol": "NASDAQ:VEEA",
-   "volRatio": 1.573090664427661,
+   "volRatio": 1.5917935374215593,
    "stage": "full",
    "bars": [
     [
@@ -307,14 +314,21 @@
      3.0406,
      3.08,
      3.03,
-     3.05
+     3.0695
     ],
     [
-     1798712699,
-     3.0695,
-     3.0695,
-     3.0695,
-     3.0695
+     1798712700,
+     3.07,
+     3.0794,
+     3.0506,
+     3.0605
+    ],
+    [
+     1798712993,
+     3.04,
+     3.04,
+     3.04,
+     3.04
     ]
    ],
    "news": [
@@ -332,23 +346,23 @@
   {
    "name": "FCX",
    "description": "Freeport-McMoRan, Inc.",
-   "close": 56.59,
-   "change": 13.112132720367775,
-   "volume": 161925,
+   "close": 56.01,
+   "change": 11.952828303018181,
+   "volume": 164687,
    "relative_volume_10d_calc": 0.6672630124167293,
    "exchange": "NYSE",
    "price_52_week_high": 80.24,
    "Value.Traded": 381646200.41,
    "high": 51.31,
-   "premarket_change": 13.931641015390763,
-   "premarket_close": 57,
-   "premarket_volume": 161925,
+   "premarket_change": 13.272036777933241,
+   "premarket_close": 56.67,
+   "premarket_volume": 164687,
    "average_volume_10d_calc": 10666851.9,
    "open": 51.125,
    "VWAP": 50.41166666666667,
    "premarket_gap": 12.932240655606634,
    "symbol": "NYSE:FCX",
-   "volRatio": 0.01518020513625018,
+   "volRatio": 0.015439138139716741,
    "stage": "early",
    "bars": [
     [
@@ -447,7 +461,7 @@
      56.9,
      57.21,
      56.89,
-     57.05
+     57.0
     ],
     [
      1798711800,
@@ -464,11 +478,25 @@
      56.58
     ],
     [
-     1798712527,
+     1798712400,
      56.59,
      56.59,
      56.59,
      56.59
+    ],
+    [
+     1798712700,
+     56.61,
+     56.61,
+     56.15,
+     56.15
+    ],
+    [
+     1798712988,
+     56.01,
+     56.01,
+     56.01,
+     56.01
     ]
    ],
    "news": [
