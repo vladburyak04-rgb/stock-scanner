@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T13:20:00+00:00",
+ "at": "2026-12-31T13:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JEM",
    "description": "707 Cayman Holdings Limited",
-   "close": 4.8694,
-   "change": 44.92261904761905,
-   "volume": 3228112,
+   "close": 4.88,
+   "change": 45.238095238095234,
+   "volume": 3241114,
    "relative_volume_10d_calc": 1.7008458432223883,
    "exchange": "NASDAQ",
    "price_52_week_high": 2704.8,
    "Value.Traded": 2361582.7199999997,
    "high": 5.8499,
-   "premarket_change": 47.61904761904762,
-   "premarket_close": 4.96,
-   "premarket_volume": 3228112,
+   "premarket_change": 48.67261904761905,
+   "premarket_close": 4.9954,
+   "premarket_volume": 3241114,
    "average_volume_10d_calc": 471318.16,
    "open": 5.66,
    "VWAP": 4.026633333333333,
    "premarket_gap": 8.928571428571438,
    "symbol": "NASDAQ:JEM",
-   "volRatio": 6.8491144071342385,
+   "volRatio": 6.876700868050576,
    "stage": "full",
    "bars": [
     [
@@ -399,15 +399,22 @@
      1798722900,
      4.99,
      4.99,
-     4.91,
-     4.9104
+     4.86,
+     4.8694
     ],
     [
-     1798723196,
-     4.8694,
-     4.8694,
-     4.8694,
-     4.8694
+     1798723200,
+     4.8526,
+     4.9071,
+     4.83,
+     4.88
+    ],
+    [
+     1798723458,
+     4.88,
+     4.88,
+     4.88,
+     4.88
     ]
    ],
    "news": [],
@@ -416,23 +423,23 @@
   {
    "name": "VEEA",
    "description": "Veea Inc.",
-   "close": 2.9497,
-   "change": 29.942731277533042,
-   "volume": 4234736,
+   "close": 2.9,
+   "change": 27.753303964757702,
+   "volume": 4493246,
    "relative_volume_10d_calc": 58.0550780999594,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.8,
    "Value.Traded": 15418518.73,
    "high": 2.3,
-   "premarket_change": 44.93392070484582,
-   "premarket_close": 3.29,
-   "premarket_volume": 4234736,
+   "premarket_change": 42.73568281938326,
+   "premarket_close": 3.2401,
+   "premarket_volume": 4493246,
    "average_volume_10d_calc": 784157.6,
    "open": 2.12,
    "VWAP": 2.23,
    "premarket_gap": 29.51541850220264,
    "symbol": "NASDAQ:VEEA",
-   "volRatio": 5.400363396337675,
+   "volRatio": 5.730029269626412,
    "stage": "full",
    "bars": [
     [
@@ -797,14 +804,21 @@
      3.07,
      3.07,
      2.85,
-     2.95
+     2.9497
     ],
     [
-     1798723198,
-     2.9497,
-     2.9497,
-     2.9497,
-     2.9497
+     1798723200,
+     2.9496,
+     2.969,
+     2.885,
+     2.9598
+    ],
+    [
+     1798723497,
+     2.9,
+     2.9,
+     2.9,
+     2.9
     ]
    ],
    "news": [
@@ -838,23 +852,23 @@
   {
    "name": "IE",
    "description": "Ivanhoe Electric Inc.",
-   "close": 6.1083,
-   "change": 15.687499999999988,
-   "volume": 158413,
+   "close": 6.1,
+   "change": 15.530303030303028,
+   "volume": 159217,
    "relative_volume_10d_calc": 0.5805422808586169,
    "exchange": "AMEX",
    "price_52_week_high": 21.55,
    "Value.Traded": 8924102.88,
    "high": 5.64,
-   "premarket_change": 17.424242424242422,
-   "premarket_close": 6.2,
-   "premarket_volume": 158413,
+   "premarket_change": 15.719696969696969,
+   "premarket_close": 6.11,
+   "premarket_volume": 159217,
    "average_volume_10d_calc": 2844749.6,
    "open": 5.57,
    "VWAP": 5.3933333333333335,
    "premarket_gap": 13.446969696969695,
    "symbol": "AMEX:IE",
-   "volRatio": 0.055686096238487914,
+   "volRatio": 0.05596872216802491,
    "stage": "early",
    "bars": [
     [
@@ -1132,8 +1146,8 @@
     ],
     [
      1798722300,
-     6.15,
-     6.15,
+     6.18,
+     6.18,
      6.11,
      6.11
     ],
@@ -1148,15 +1162,22 @@
      1798722900,
      6.14,
      6.14,
-     6.14,
-     6.14
-    ],
-    [
-     1798723054,
-     6.1083,
-     6.1083,
      6.1083,
      6.1083
+    ],
+    [
+     1798723200,
+     6.15,
+     6.15,
+     6.15,
+     6.15
+    ],
+    [
+     1798723350,
+     6.1,
+     6.1,
+     6.1,
+     6.1
     ]
    ],
    "news": [],
@@ -1167,21 +1188,21 @@
    "description": "Trekor Metals Limited",
    "close": 6.67,
    "change": 15.198618307426592,
-   "volume": 315090,
+   "volume": 318614,
    "relative_volume_10d_calc": 0.9582410957425727,
    "exchange": "AMEX",
    "price_52_week_high": 9.82,
    "Value.Traded": 14908763.64,
    "high": 5.98,
-   "premarket_change": 15.371329879101895,
-   "premarket_close": 6.68,
-   "premarket_volume": 315090,
+   "premarket_change": 15.716753022452506,
+   "premarket_close": 6.7,
+   "premarket_volume": 318614,
    "average_volume_10d_calc": 2637463.5,
    "open": 5.95,
    "VWAP": 5.8500000000000005,
    "premarket_gap": 14.507772020725387,
    "symbol": "AMEX:TGB",
-   "volRatio": 0.11946705613177205,
+   "volRatio": 0.12080318836639825,
    "stage": "early",
    "bars": [
     [
@@ -1515,9 +1536,9 @@
     ],
     [
      1798722300,
+     6.67,
      6.7,
-     6.7,
-     6.7,
+     6.65,
      6.7
     ],
     [
@@ -1548,23 +1569,23 @@
   {
    "name": "DFLI",
    "description": "Dragonfly Energy Holdings Corp",
-   "close": 4.5126,
-   "change": 12.814999999999998,
-   "volume": 3111143,
+   "close": 4.5233,
+   "change": 13.082499999999996,
+   "volume": 3142194,
    "relative_volume_10d_calc": 3300.866196748429,
    "exchange": "NASDAQ",
    "price_52_week_high": 36.64,
    "Value.Traded": 534786536,
    "high": 5.9,
-   "premarket_change": 14.999999999999991,
-   "premarket_close": 4.6,
-   "premarket_volume": 3111143,
+   "premarket_change": 13.5,
+   "premarket_close": 4.54,
+   "premarket_volume": 3142194,
    "average_volume_10d_calc": 13406508.1,
    "open": 1.91,
    "VWAP": 3.9166666666666665,
    "premarket_gap": -9.499999999999996,
    "symbol": "NASDAQ:DFLI",
-   "volRatio": 0.23206214301246722,
+   "volRatio": 0.23437825693030387,
    "stage": "early",
    "bars": [
     [
@@ -1929,14 +1950,21 @@
      4.5019,
      4.535,
      4.5,
-     4.5
+     4.5126
     ],
     [
-     1798723193,
-     4.5126,
-     4.5126,
-     4.5126,
-     4.5126
+     1798723200,
+     4.5118,
+     4.543,
+     4.501,
+     4.53
+    ],
+    [
+     1798723481,
+     4.5233,
+     4.5233,
+     4.5233,
+     4.5233
     ]
    ],
    "news": [
