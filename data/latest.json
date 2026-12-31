@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T20:40:01+00:00",
+ "at": "2026-12-31T20:45:01+00:00",
  "source": "scheduled",
  "session": "reg",
  "criteria": {
@@ -19,8 +19,8 @@
   {
    "name": "WNW",
    "description": "Meiwu Technology Company Limited",
-   "close": 4.91,
-   "change": 707.4329879953956,
+   "close": 5.33,
+   "change": 776.5005755632299,
    "volume": 65360148,
    "relative_volume_10d_calc": 4.597194401068798,
    "exchange": "NASDAQ",
@@ -742,15 +742,22 @@
      1798749300,
      5.2499,
      5.3199,
-     4.9,
-     5.2499
+     4.78,
+     4.91
     ],
     [
-     1798749599,
+     1798749600,
      4.91,
-     4.91,
-     4.91,
-     4.91
+     5.33,
+     4.73,
+     5.32
+    ],
+    [
+     1798749700,
+     5.33,
+     5.33,
+     5.33,
+     5.33
     ]
    ],
    "news": [
@@ -768,23 +775,23 @@
   {
    "name": "APVO",
    "description": "Aptevo Therapeutics Inc.",
-   "close": 2.6699,
-   "change": 91.39068100358423,
-   "volume": 35083585,
-   "relative_volume_10d_calc": 276.21880729093544,
+   "close": 2.6298,
+   "change": 88.51612903225805,
+   "volume": 35249700,
+   "relative_volume_10d_calc": 277.52665787613455,
    "exchange": "NASDAQ",
    "price_52_week_high": 96.3,
-   "Value.Traded": 93010092.1935,
+   "Value.Traded": 97641669,
    "high": 4.3999,
    "premarket_change": 3.9426523297490994,
    "premarket_close": 1.45,
    "premarket_volume": 19258,
-   "average_volume_10d_calc": 3633360.4111111113,
+   "average_volume_10d_calc": 3649971.9111111113,
    "open": 1.41,
-   "VWAP": 2.8203333333333336,
+   "VWAP": 2.8599666666666668,
    "premarket_gap": -3.225806451612898,
    "symbol": "NASDAQ:APVO",
-   "volRatio": 9.655960606801226,
+   "volRatio": 9.657526375119257,
    "stage": "full",
    "bars": [
     [
@@ -1352,14 +1359,21 @@
      2.7,
      2.738,
      2.62,
-     2.645
+     2.6699
     ],
     [
-     1798749597,
-     2.6699,
-     2.6699,
-     2.6699,
-     2.6699
+     1798749600,
+     2.62,
+     2.6644,
+     2.54,
+     2.615
+    ],
+    [
+     1798749886,
+     2.6298,
+     2.6298,
+     2.6298,
+     2.6298
     ]
    ],
    "news": [
@@ -1377,32 +1391,25 @@
   {
    "name": "JEM",
    "description": "707 Cayman Holdings Limited",
-   "close": 5.87,
-   "change": 74.70238095238095,
-   "volume": 17229909,
-   "relative_volume_10d_calc": 36.556853654864476,
+   "close": 5.795,
+   "change": 72.47023809523809,
+   "volume": 17327657,
+   "relative_volume_10d_calc": 36.76424646994294,
    "exchange": "NASDAQ",
    "price_52_week_high": 2704.8,
-   "Value.Traded": 109063600.9791,
+   "Value.Traded": 105698707.69999999,
    "high": 7.49,
    "premarket_change": 41.666666666666664,
    "premarket_close": 4.76,
    "premarket_volume": 3535467,
-   "average_volume_10d_calc": 2184222.54,
+   "average_volume_10d_calc": 2193997.34,
    "open": 4.76,
-   "VWAP": 5.946633333333334,
+   "VWAP": 5.87,
    "premarket_gap": 8.928571428571438,
    "symbol": "NASDAQ:JEM",
-   "volRatio": 7.888348684470585,
+   "volRatio": 7.897756612594617,
    "stage": "full",
    "bars": [
-    [
-     1798713900,
-     5.0597,
-     5.0624,
-     4.8,
-     5.02
-    ],
     [
      1798714200,
      5.08,
@@ -2226,15 +2233,22 @@
      1798749300,
      5.93,
      6.0,
-     5.82,
-     5.85
+     5.79,
+     5.87
     ],
     [
-     1798749587,
-     5.87,
-     5.87,
-     5.87,
-     5.87
+     1798749600,
+     5.83,
+     5.85,
+     5.79,
+     5.811
+    ],
+    [
+     1798749892,
+     5.795,
+     5.795,
+     5.795,
+     5.795
     ]
    ],
    "news": [],
@@ -2243,23 +2257,23 @@
   {
    "name": "CPOP",
    "description": "Pop Culture Group Co., Ltd",
-   "close": 3.27,
-   "change": 90.10522644032324,
-   "volume": 22629497,
-   "relative_volume_10d_calc": 1557.5720470516976,
+   "close": 3.18,
+   "change": 84.87297250159875,
+   "volume": 22669579,
+   "relative_volume_10d_calc": 1560.3308623620833,
    "exchange": "NASDAQ",
    "price_52_week_high": 382.5,
-   "Value.Traded": 66078131.24,
+   "Value.Traded": 65902733.11089999,
    "high": 4.93,
    "premarket_change": null,
    "premarket_close": null,
    "premarket_volume": null,
-   "average_volume_10d_calc": 2276904,
+   "average_volume_10d_calc": 2280912.2,
    "open": 1.67,
-   "VWAP": 3.173333333333333,
+   "VWAP": 3.1690333333333336,
    "premarket_gap": null,
    "symbol": "NASDAQ:CPOP",
-   "volRatio": 9.938713709493241,
+   "volRatio": 9.938821406628453,
    "stage": "full",
    "bars": [
     [
@@ -2755,16 +2769,23 @@
     [
      1798749300,
      3.0223,
-     3.235,
+     3.2887,
      3.0001,
-     3.23
+     3.27
     ],
     [
-     1798749598,
-     3.27,
-     3.27,
-     3.27,
-     3.27
+     1798749600,
+     3.26,
+     3.2695,
+     3.15,
+     3.15
+    ],
+    [
+     1798749897,
+     3.18,
+     3.18,
+     3.18,
+     3.18
     ]
    ],
    "news": [
@@ -2782,23 +2803,23 @@
   {
    "name": "WTF",
    "description": "Waton Financial Limited",
-   "close": 3.0012,
-   "change": 35.80090497737556,
-   "volume": 5290748,
-   "relative_volume_10d_calc": 1.094274172935654,
+   "close": 3.05,
+   "change": 38.009049773755656,
+   "volume": 5293987,
+   "relative_volume_10d_calc": 1.0949440884270247,
    "exchange": "NASDAQ",
    "price_52_week_high": 5.1,
-   "Value.Traded": 16083873.92,
+   "Value.Traded": 16305479.96,
    "high": 3.4,
    "premarket_change": -2.714932126696835,
    "premarket_close": 2.15,
    "premarket_volume": 42819,
-   "average_volume_10d_calc": 5339556.6,
+   "average_volume_10d_calc": 5339880.5,
    "open": 2.16,
-   "VWAP": 2.846833333333333,
+   "VWAP": 2.8601666666666667,
    "premarket_gap": 2.714932126696835,
    "symbol": "NASDAQ:WTF",
-   "volRatio": 0.99085905372742,
+   "volRatio": 0.9914055192808153,
    "stage": "full",
    "bars": [
     [
@@ -3526,15 +3547,22 @@
      1798749300,
      3.02,
      3.14,
-     3.0047,
-     3.058
+     2.99,
+     3.0012
     ],
     [
-     1798749576,
-     3.0012,
-     3.0012,
-     3.0012,
-     3.0012
+     1798749600,
+     3.0118,
+     3.06,
+     3.01,
+     3.06
+    ],
+    [
+     1798749873,
+     3.05,
+     3.05,
+     3.05,
+     3.05
     ]
    ],
    "news": [],
@@ -3543,32 +3571,25 @@
   {
    "name": "DFLI",
    "description": "Dragonfly Energy Holdings Corp",
-   "close": 5.16,
-   "change": 29.000000000000004,
-   "volume": 33374435,
-   "relative_volume_10d_calc": 2.4894204181325934,
+   "close": 5.147,
+   "change": 28.675000000000004,
+   "volume": 33458185,
+   "relative_volume_10d_calc": 2.495667384111751,
    "exchange": "NASDAQ",
    "price_52_week_high": 36.64,
-   "Value.Traded": 172228771.8175,
+   "Value.Traded": 170302161.65,
    "high": 5.68,
    "premarket_change": 31.499999999999993,
    "premarket_close": 5.26,
    "premarket_volume": 8386958,
-   "average_volume_10d_calc": 16740774.3,
+   "average_volume_10d_calc": 16749149.3,
    "open": 5.21,
-   "VWAP": 5.146833333333333,
+   "VWAP": 5.123333333333333,
    "premarket_gap": -9.499999999999996,
    "symbol": "NASDAQ:DFLI",
-   "volRatio": 1.9936016340653968,
+   "volRatio": 1.9976050365734097,
    "stage": "full",
    "bars": [
-    [
-     1798713900,
-     4.451,
-     4.628,
-     4.4327,
-     4.5895
-    ],
     [
      1798714200,
      4.5894,
@@ -4391,16 +4412,23 @@
     [
      1798749300,
      5.13,
-     5.1791,
+     5.18,
      5.1202,
-     5.17
+     5.16
     ],
     [
-     1798749595,
-     5.16,
-     5.16,
-     5.16,
-     5.16
+     1798749600,
+     5.17,
+     5.172,
+     5.07,
+     5.1312
+    ],
+    [
+     1798749898,
+     5.147,
+     5.147,
+     5.147,
+     5.147
     ]
    ],
    "news": [
@@ -4434,32 +4462,25 @@
   {
    "name": "TGB",
    "description": "Trekor Metals Limited",
-   "close": 7.18,
-   "change": 24.006908462867017,
-   "volume": 20380103,
-   "relative_volume_10d_calc": 7.727160205250234,
+   "close": 7.175,
+   "change": 23.92055267702935,
+   "volume": 20468552,
+   "relative_volume_10d_calc": 7.760695835221985,
    "exchange": "AMEX",
    "price_52_week_high": 9.82,
-   "Value.Traded": 146634841.085,
+   "Value.Traded": 147066546.12,
    "high": 7.33,
    "premarket_change": 18.82556131260794,
    "premarket_close": 6.88,
    "premarket_volume": 524202,
-   "average_volume_10d_calc": 4439435.8,
+   "average_volume_10d_calc": 4448280.7,
    "open": 6.86,
-   "VWAP": 7.121666666666668,
+   "VWAP": 7.118333333333332,
    "premarket_gap": 14.507772020725387,
    "symbol": "AMEX:TGB",
-   "volRatio": 4.590696637622285,
+   "volRatio": 4.601452421831203,
    "stage": "full",
    "bars": [
-    [
-     1798712700,
-     6.66,
-     6.75,
-     6.66,
-     6.74
-    ],
     [
      1798713000,
      6.7,
@@ -5263,7 +5284,7 @@
      7.2,
      7.22,
      7.1901,
-     7.1998
+     7.195
     ],
     [
      1798748700,
@@ -5287,11 +5308,18 @@
      7.18
     ],
     [
-     1798749599,
+     1798749600,
      7.18,
-     7.18,
-     7.18,
-     7.18
+     7.19,
+     7.1725,
+     7.185
+    ],
+    [
+     1798749896,
+     7.175,
+     7.175,
+     7.175,
+     7.175
     ]
    ],
    "news": [
@@ -5317,32 +5345,25 @@
   {
    "name": "IE",
    "description": "Ivanhoe Electric Inc.",
-   "close": 6.16,
-   "change": 16.666666666666675,
-   "volume": 6725686,
-   "relative_volume_10d_calc": 2.3642453451790626,
+   "close": 6.1223,
+   "change": 15.952651515151505,
+   "volume": 6757262,
+   "relative_volume_10d_calc": 2.3753450918843613,
    "exchange": "AMEX",
    "price_52_week_high": 21.55,
-   "Value.Traded": 41732881.63,
+   "Value.Traded": 41895024.4,
    "high": 6.4,
    "premarket_change": 15.719696969696969,
    "premarket_close": 6.11,
    "premarket_volume": 246825,
-   "average_volume_10d_calc": 3256497.1,
+   "average_volume_10d_calc": 3259654.7,
    "open": 6.1,
-   "VWAP": 6.18,
+   "VWAP": 6.178333333333335,
    "premarket_gap": 13.446969696969695,
    "symbol": "AMEX:IE",
-   "volRatio": 2.065313062922734,
+   "volRatio": 2.072999327198675,
    "stage": "early",
    "bars": [
-    [
-     1798711200,
-     6.1812,
-     6.1863,
-     6.18,
-     6.18
-    ],
     [
      1798711800,
      6.1627,
@@ -6150,7 +6171,7 @@
     ],
     [
      1798748700,
-     6.2001,
+     6.2,
      6.21,
      6.195,
      6.2
@@ -6167,14 +6188,21 @@
      6.175,
      6.18,
      6.15,
-     6.165
+     6.16
     ],
     [
-     1798749599,
-     6.16,
-     6.16,
-     6.16,
-     6.16
+     1798749600,
+     6.155,
+     6.1599,
+     6.14,
+     6.14
+    ],
+    [
+     1798749899,
+     6.1223,
+     6.1223,
+     6.1223,
+     6.1223
     ]
    ],
    "news": [
@@ -6192,32 +6220,25 @@
   {
    "name": "FCX",
    "description": "Freeport-McMoRan, Inc.",
-   "close": 56.685,
-   "change": 13.302018788726766,
-   "volume": 33062920,
-   "relative_volume_10d_calc": 3.099594923596905,
+   "close": 56.68,
+   "change": 13.29202478512892,
+   "volume": 33403135,
+   "relative_volume_10d_calc": 3.1314895259772,
    "exchange": "NYSE",
    "price_52_week_high": 80.24,
-   "Value.Traded": 1875328822.3999999,
+   "Value.Traded": 1895293879.9,
    "high": 57.5,
    "premarket_change": 11.732960223865675,
    "premarket_close": 55.9,
    "premarket_volume": 1673983,
-   "average_volume_10d_calc": 12298256.7,
+   "average_volume_10d_calc": 12332278.2,
    "open": 55.8,
-   "VWAP": 56.57333333333333,
+   "VWAP": 56.580000000000005,
    "premarket_gap": 12.932240655606634,
    "symbol": "NYSE:FCX",
-   "volRatio": 2.6884233112486586,
+   "volRatio": 2.7085940211760713,
    "stage": "early",
    "bars": [
-    [
-     1798713000,
-     56.01,
-     56.2,
-     56.01,
-     56.2
-    ],
     [
      1798713300,
      56.2,
@@ -7025,9 +7046,9 @@
     ],
     [
      1798748700,
-     56.705,
-     56.81,
-     56.64,
+     56.6895,
+     56.815,
+     56.635,
      56.795
     ],
     [
@@ -7047,9 +7068,16 @@
     [
      1798749600,
      56.685,
-     56.685,
-     56.685,
-     56.685
+     56.73,
+     56.62,
+     56.67
+    ],
+    [
+     1798749900,
+     56.68,
+     56.68,
+     56.68,
+     56.68
     ]
    ],
    "news": [
@@ -7091,32 +7119,25 @@
   {
    "name": "HBM",
    "description": "Hudbay Minerals Inc.",
-   "close": 20.405,
-   "change": 12.859513274336297,
-   "volume": 8557084,
-   "relative_volume_10d_calc": 2.562757901749313,
+   "close": 20.425,
+   "change": 12.97013274336285,
+   "volume": 8635680,
+   "relative_volume_10d_calc": 2.58629658853162,
    "exchange": "NYSE",
    "price_52_week_high": 32.15,
-   "Value.Traded": 174821226.12,
+   "Value.Traded": 176426942.4,
    "high": 20.53,
    "premarket_change": 10.896017699115058,
    "premarket_close": 20.05,
    "premarket_volume": 275003,
-   "average_volume_10d_calc": 3793659.1,
+   "average_volume_10d_calc": 3801518.7,
    "open": 19.95,
    "VWAP": 20.293333333333333,
    "premarket_gap": 11.725663716814166,
    "symbol": "NYSE:HBM",
-   "volRatio": 2.2556280821331574,
+   "volRatio": 2.271639489764972,
    "stage": "early",
    "bars": [
-    [
-     1798709400,
-     20.3,
-     20.33,
-     20.22,
-     20.28
-    ],
     [
      1798709700,
      20.25,
@@ -7925,7 +7946,7 @@
     [
      1798748700,
      20.43,
-     20.475,
+     20.48,
      20.425,
      20.43
     ],
@@ -7941,14 +7962,21 @@
      20.39,
      20.435,
      20.39,
-     20.4299
+     20.405
     ],
     [
-     1798749597,
-     20.405,
-     20.405,
-     20.405,
-     20.405
+     1798749600,
+     20.41,
+     20.43,
+     20.4001,
+     20.43
+    ],
+    [
+     1798749900,
+     20.425,
+     20.425,
+     20.425,
+     20.425
     ]
    ],
    "news": [
