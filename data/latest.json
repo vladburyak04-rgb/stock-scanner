@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T11:35:00+00:00",
+ "at": "2026-12-31T11:40:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JEM",
    "description": "707 Cayman Holdings Limited",
-   "close": 5.0,
-   "change": 48.80952380952381,
-   "volume": 2414126,
+   "close": 4.99,
+   "change": 48.511904761904766,
+   "volume": 2465830,
    "relative_volume_10d_calc": 1.7008458432223883,
    "exchange": "NASDAQ",
    "price_52_week_high": 2704.8,
    "Value.Traded": 2361582.7199999997,
    "high": 5.8499,
-   "premarket_change": 48.80952380952381,
-   "premarket_close": 5,
-   "premarket_volume": 2414126,
+   "premarket_change": 54.95833333333333,
+   "premarket_close": 5.2066,
+   "premarket_volume": 2465830,
    "average_volume_10d_calc": 471318.16,
    "open": 5.66,
    "VWAP": 4.026633333333333,
    "premarket_gap": 8.928571428571438,
    "symbol": "NASDAQ:JEM",
-   "volRatio": 5.122072953861995,
+   "volRatio": 5.231773797979692,
    "stage": "full",
    "bars": [
     [
@@ -252,15 +252,22 @@
      1798716600,
      5.07,
      5.08,
-     4.97,
-     4.98
+     4.96,
+     5.0
     ],
     [
-     1798716897,
-     5.0,
-     5.0,
-     5.0,
-     5.0
+     1798716900,
+     4.99,
+     5.04,
+     4.99,
+     5.0137
+    ],
+    [
+     1798717190,
+     4.99,
+     4.99,
+     4.99,
+     4.99
     ]
    ],
    "news": [],
@@ -269,23 +276,23 @@
   {
    "name": "VEEA",
    "description": "Veea Inc.",
-   "close": 3.12,
-   "change": 37.44493392070485,
-   "volume": 1401827,
+   "close": 3.09,
+   "change": 36.12334801762114,
+   "volume": 1409203,
    "relative_volume_10d_calc": 58.0550780999594,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.8,
    "Value.Traded": 15418518.73,
    "high": 2.3,
-   "premarket_change": 32.599118942731266,
-   "premarket_close": 3.01,
-   "premarket_volume": 1401827,
+   "premarket_change": 33.03964757709251,
+   "premarket_close": 3.02,
+   "premarket_volume": 1409203,
    "average_volume_10d_calc": 784157.6,
    "open": 2.12,
    "VWAP": 2.23,
    "premarket_gap": 29.51541850220264,
    "symbol": "NASDAQ:VEEA",
-   "volRatio": 1.7876852816321618,
+   "volRatio": 1.7970915540447483,
    "stage": "full",
    "bars": [
     [
@@ -503,14 +510,21 @@
      3.0196,
      3.139,
      3.0,
-     3.1
+     3.12
     ],
     [
-     1798716898,
+     1798716900,
      3.12,
      3.12,
-     3.12,
-     3.12
+     3.07,
+     3.09
+    ],
+    [
+     1798717146,
+     3.09,
+     3.09,
+     3.09,
+     3.09
     ]
    ],
    "news": [
@@ -536,23 +550,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 22.71,
-   "change": 18.776150627615063,
-   "volume": 107408,
+   "close": 22.85,
+   "change": 19.508368200836813,
+   "volume": 107558,
    "relative_volume_10d_calc": 93.00836359059726,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 149774015.28,
    "high": 21.365,
-   "premarket_change": 19.61297071129707,
-   "premarket_close": 22.87,
-   "premarket_volume": 107408,
+   "premarket_change": 19.81171548117155,
+   "premarket_close": 22.908,
+   "premarket_volume": 107558,
    "average_volume_10d_calc": 860831.5,
    "open": 16.59,
    "VWAP": 17.245,
    "premarket_gap": 7.9497907949790765,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 0.1247723857688758,
+   "volRatio": 0.12494663589796609,
    "stage": "early",
    "bars": [
     [
@@ -759,36 +773,333 @@
      22.8555
     ],
     [
-     1798716886,
+     1798716600,
      22.71,
      22.71,
      22.71,
      22.71
+    ],
+    [
+     1798716901,
+     22.85,
+     22.85,
+     22.85,
+     22.85
     ]
    ],
    "news": [],
    "catalyst": "⚠️ אין חדשות מ-3 הימים האחרונים: זינוק בלי סיבה ידועה"
   },
   {
+   "name": "FCX",
+   "description": "Freeport-McMoRan, Inc.",
+   "close": 55.4737,
+   "change": 10.88087147711374,
+   "volume": 235147,
+   "relative_volume_10d_calc": 0.6672630124167293,
+   "exchange": "NYSE",
+   "price_52_week_high": 80.24,
+   "Value.Traded": 381646200.41,
+   "high": 51.31,
+   "premarket_change": 10.793523885668597,
+   "premarket_close": 55.43,
+   "premarket_volume": 235147,
+   "average_volume_10d_calc": 10666851.9,
+   "open": 51.125,
+   "VWAP": 50.41166666666667,
+   "premarket_gap": 12.932240655606634,
+   "symbol": "NYSE:FCX",
+   "volRatio": 0.022044648430902092,
+   "stage": "early",
+   "bars": [
+    [
+     1798707600,
+     56.5,
+     57.25,
+     55.7,
+     56.01
+    ],
+    [
+     1798707900,
+     56.0,
+     56.4617,
+     55.9,
+     56.255
+    ],
+    [
+     1798708200,
+     56.41,
+     56.5,
+     56.01,
+     56.45
+    ],
+    [
+     1798708500,
+     56.6,
+     57.5,
+     56.58,
+     56.8
+    ],
+    [
+     1798708800,
+     56.8,
+     57.01,
+     56.8,
+     57.0
+    ],
+    [
+     1798709100,
+     57.1,
+     57.5,
+     57.1,
+     57.26
+    ],
+    [
+     1798709400,
+     57.0,
+     57.0,
+     56.88,
+     56.9
+    ],
+    [
+     1798709700,
+     56.94,
+     57.0,
+     56.78,
+     56.78
+    ],
+    [
+     1798710000,
+     56.77,
+     56.8,
+     56.7,
+     56.7
+    ],
+    [
+     1798710300,
+     56.83,
+     56.87,
+     56.83,
+     56.87
+    ],
+    [
+     1798710600,
+     56.76,
+     56.76,
+     56.41,
+     56.43
+    ],
+    [
+     1798710900,
+     56.49,
+     56.58,
+     56.4,
+     56.58
+    ],
+    [
+     1798711200,
+     56.6,
+     56.89,
+     56.6,
+     56.89
+    ],
+    [
+     1798711500,
+     56.9,
+     57.21,
+     56.89,
+     57.0
+    ],
+    [
+     1798711800,
+     57.08,
+     57.08,
+     56.4,
+     56.4
+    ],
+    [
+     1798712100,
+     56.8,
+     56.8,
+     56.58,
+     56.58
+    ],
+    [
+     1798712400,
+     56.59,
+     56.59,
+     56.51,
+     56.52
+    ],
+    [
+     1798712700,
+     56.59,
+     56.61,
+     56.01,
+     56.01
+    ],
+    [
+     1798713000,
+     56.01,
+     56.2,
+     56.01,
+     56.2
+    ],
+    [
+     1798713300,
+     56.2,
+     56.4,
+     56.0,
+     56.0
+    ],
+    [
+     1798713600,
+     56.34,
+     56.34,
+     56.06,
+     56.12
+    ],
+    [
+     1798713900,
+     56.16,
+     56.2,
+     56.06,
+     56.06
+    ],
+    [
+     1798714200,
+     56.13,
+     56.3,
+     56.03,
+     56.2556
+    ],
+    [
+     1798714500,
+     56.03,
+     56.04,
+     55.8,
+     55.8
+    ],
+    [
+     1798714800,
+     55.6491,
+     55.83,
+     55.6,
+     55.71
+    ],
+    [
+     1798715100,
+     55.79,
+     55.8797,
+     55.78,
+     55.87
+    ],
+    [
+     1798715400,
+     55.8,
+     55.8,
+     55.69,
+     55.69
+    ],
+    [
+     1798715700,
+     55.74,
+     55.79,
+     55.49,
+     55.6208
+    ],
+    [
+     1798716000,
+     55.44,
+     55.79,
+     55.38,
+     55.43
+    ],
+    [
+     1798716300,
+     55.48,
+     55.48,
+     55.1,
+     55.1
+    ],
+    [
+     1798716600,
+     55.2,
+     55.3534,
+     55.2,
+     55.3
+    ],
+    [
+     1798716900,
+     55.27,
+     55.27,
+     55.27,
+     55.27
+    ],
+    [
+     1798717122,
+     55.4737,
+     55.4737,
+     55.4737,
+     55.4737
+    ]
+   ],
+   "news": [
+    {
+     "title": "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
+     "publisher": "MT Newswires",
+     "time": 1798715724,
+     "link": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-treasury-yields-pressure-111524330.html",
+     "cat": "💬 באזז (AI / קריפטו)",
+     "level": "weak"
+    },
+    {
+     "title": "Copper Stocks Rise Pre-Bell After Trump Imposes 15% Tariff on Refined Copper Imports",
+     "publisher": "MT Newswires",
+     "time": 1798714865,
+     "link": "https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rise-pre-bell-110105937.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+     "publisher": "Investing.com",
+     "time": 1798696970,
+     "link": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    },
+    {
+     "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+     "publisher": "Zacks",
+     "time": 1798580704,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-sees-more-214504029.html",
+     "cat": "📰 ידיעה כללית",
+     "level": "weak"
+    }
+   ],
+   "catalyst": "💬 באזז (AI / קריפטו)"
+  },
+  {
    "name": "DFLI",
    "description": "Dragonfly Energy Holdings Corp",
-   "close": 4.4108,
-   "change": 10.270000000000001,
-   "volume": 1776812,
+   "close": 4.45,
+   "change": 11.250000000000004,
+   "volume": 1788714,
    "relative_volume_10d_calc": 3300.866196748429,
    "exchange": "NASDAQ",
    "price_52_week_high": 36.64,
    "Value.Traded": 534786536,
    "high": 5.9,
-   "premarket_change": 12.250000000000005,
-   "premarket_close": 4.49,
-   "premarket_volume": 1776812,
+   "premarket_change": 10.749999999999993,
+   "premarket_close": 4.43,
+   "premarket_volume": 1788714,
    "average_volume_10d_calc": 13406508.1,
    "open": 1.91,
    "VWAP": 3.9166666666666665,
    "premarket_gap": -9.499999999999996,
    "symbol": "NASDAQ:DFLI",
-   "volRatio": 0.1325335416759268,
+   "volRatio": 0.13342131945603344,
    "stage": "early",
    "bars": [
     [
@@ -1005,15 +1316,22 @@
      1798716600,
      4.4837,
      4.4899,
-     4.4249,
-     4.4383
-    ],
-    [
-     1798716888,
-     4.4108,
-     4.4108,
      4.4108,
      4.4108
+    ],
+    [
+     1798716900,
+     4.48,
+     4.4997,
+     4.426,
+     4.4496
+    ],
+    [
+     1798717142,
+     4.45,
+     4.45,
+     4.45,
+     4.45
     ]
    ],
    "news": [
@@ -1035,289 +1353,6 @@
     }
    ],
    "catalyst": "📰 ידיעה כללית"
-  },
-  {
-   "name": "FCX",
-   "description": "Freeport-McMoRan, Inc.",
-   "close": 55.3,
-   "change": 10.533679792124717,
-   "volume": 227812,
-   "relative_volume_10d_calc": 0.6672630124167293,
-   "exchange": "NYSE",
-   "price_52_week_high": 80.24,
-   "Value.Traded": 381646200.41,
-   "high": 51.31,
-   "premarket_change": 11.033379972016782,
-   "premarket_close": 55.55,
-   "premarket_volume": 227812,
-   "average_volume_10d_calc": 10666851.9,
-   "open": 51.125,
-   "VWAP": 50.41166666666667,
-   "premarket_gap": 12.932240655606634,
-   "symbol": "NYSE:FCX",
-   "volRatio": 0.02135700412227529,
-   "stage": "early",
-   "bars": [
-    [
-     1798707600,
-     56.5,
-     57.25,
-     55.7,
-     56.01
-    ],
-    [
-     1798707900,
-     56.0,
-     56.4617,
-     55.9,
-     56.255
-    ],
-    [
-     1798708200,
-     56.41,
-     56.5,
-     56.01,
-     56.45
-    ],
-    [
-     1798708500,
-     56.6,
-     57.5,
-     56.58,
-     56.8
-    ],
-    [
-     1798708800,
-     56.8,
-     57.01,
-     56.8,
-     57.0
-    ],
-    [
-     1798709100,
-     57.1,
-     57.5,
-     57.1,
-     57.26
-    ],
-    [
-     1798709400,
-     57.0,
-     57.0,
-     56.88,
-     56.9
-    ],
-    [
-     1798709700,
-     56.94,
-     57.0,
-     56.78,
-     56.78
-    ],
-    [
-     1798710000,
-     56.77,
-     56.8,
-     56.7,
-     56.7
-    ],
-    [
-     1798710300,
-     56.83,
-     56.87,
-     56.83,
-     56.87
-    ],
-    [
-     1798710600,
-     56.76,
-     56.76,
-     56.41,
-     56.43
-    ],
-    [
-     1798710900,
-     56.49,
-     56.58,
-     56.4,
-     56.58
-    ],
-    [
-     1798711200,
-     56.6,
-     56.89,
-     56.6,
-     56.89
-    ],
-    [
-     1798711500,
-     56.9,
-     57.21,
-     56.89,
-     57.0
-    ],
-    [
-     1798711800,
-     57.08,
-     57.08,
-     56.4,
-     56.4
-    ],
-    [
-     1798712100,
-     56.8,
-     56.8,
-     56.58,
-     56.58
-    ],
-    [
-     1798712400,
-     56.59,
-     56.59,
-     56.51,
-     56.52
-    ],
-    [
-     1798712700,
-     56.59,
-     56.61,
-     56.01,
-     56.01
-    ],
-    [
-     1798713000,
-     56.01,
-     56.2,
-     56.01,
-     56.2
-    ],
-    [
-     1798713300,
-     56.2,
-     56.4,
-     56.0,
-     56.0
-    ],
-    [
-     1798713600,
-     56.34,
-     56.34,
-     56.06,
-     56.12
-    ],
-    [
-     1798713900,
-     56.16,
-     56.2,
-     56.06,
-     56.06
-    ],
-    [
-     1798714200,
-     56.13,
-     56.3,
-     56.03,
-     56.2556
-    ],
-    [
-     1798714500,
-     56.03,
-     56.04,
-     55.8,
-     55.8
-    ],
-    [
-     1798714800,
-     55.6491,
-     55.83,
-     55.6,
-     55.71
-    ],
-    [
-     1798715100,
-     55.79,
-     55.8797,
-     55.78,
-     55.87
-    ],
-    [
-     1798715400,
-     55.8,
-     55.8,
-     55.69,
-     55.69
-    ],
-    [
-     1798715700,
-     55.74,
-     55.79,
-     55.49,
-     55.6208
-    ],
-    [
-     1798716000,
-     55.44,
-     55.79,
-     55.38,
-     55.43
-    ],
-    [
-     1798716300,
-     55.48,
-     55.48,
-     55.1,
-     55.1
-    ],
-    [
-     1798716600,
-     55.2,
-     55.31,
-     55.2,
-     55.2
-    ],
-    [
-     1798716770,
-     55.3,
-     55.3,
-     55.3,
-     55.3
-    ]
-   ],
-   "news": [
-    {
-     "title": "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
-     "publisher": "MT Newswires",
-     "time": 1798715724,
-     "link": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-treasury-yields-pressure-111524330.html",
-     "cat": "💬 באזז (AI / קריפטו)",
-     "level": "weak"
-    },
-    {
-     "title": "Copper Stocks Rise Pre-Bell After Trump Imposes 15% Tariff on Refined Copper Imports",
-     "publisher": "MT Newswires",
-     "time": 1798714865,
-     "link": "https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rise-pre-bell-110105937.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
-     "publisher": "Investing.com",
-     "time": 1798696970,
-     "link": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    },
-    {
-     "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-     "publisher": "Zacks",
-     "time": 1798580704,
-     "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-sees-more-214504029.html",
-     "cat": "📰 ידיעה כללית",
-     "level": "weak"
-    }
-   ],
-   "catalyst": "💬 באזז (AI / קריפטו)"
   }
  ]
 }
