@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T11:30:11+00:00",
+ "at": "2026-12-31T11:35:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JEM",
    "description": "707 Cayman Holdings Limited",
-   "close": 5.1,
-   "change": 51.78571428571428,
-   "volume": 2398633,
+   "close": 5.0,
+   "change": 48.80952380952381,
+   "volume": 2414126,
    "relative_volume_10d_calc": 1.7008458432223883,
    "exchange": "NASDAQ",
    "price_52_week_high": 2704.8,
    "Value.Traded": 2361582.7199999997,
    "high": 5.8499,
-   "premarket_change": 47.916666666666664,
-   "premarket_close": 4.97,
-   "premarket_volume": 2398633,
+   "premarket_change": 48.80952380952381,
+   "premarket_close": 5,
+   "premarket_volume": 2414126,
    "average_volume_10d_calc": 471318.16,
    "open": 5.66,
    "VWAP": 4.026633333333333,
    "premarket_gap": 8.928571428571438,
    "symbol": "NASDAQ:JEM",
-   "volRatio": 5.089201315731183,
+   "volRatio": 5.122072953861995,
    "stage": "full",
    "bars": [
     [
@@ -246,14 +246,21 @@
      5.16,
      5.16,
      5.0,
-     5.05
+     5.1
     ],
     [
-     1798716590,
-     5.1,
-     5.1,
-     5.1,
-     5.1
+     1798716600,
+     5.07,
+     5.08,
+     4.97,
+     4.98
+    ],
+    [
+     1798716897,
+     5.0,
+     5.0,
+     5.0,
+     5.0
     ]
    ],
    "news": [],
@@ -262,23 +269,23 @@
   {
    "name": "VEEA",
    "description": "Veea Inc.",
-   "close": 3.02,
-   "change": 33.0396475770925,
-   "volume": 1392318,
+   "close": 3.12,
+   "change": 37.44493392070485,
+   "volume": 1401827,
    "relative_volume_10d_calc": 58.0550780999594,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.8,
    "Value.Traded": 15418518.73,
    "high": 2.3,
-   "premarket_change": 33.03964757709251,
-   "premarket_close": 3.02,
-   "premarket_volume": 1392318,
+   "premarket_change": 32.599118942731266,
+   "premarket_close": 3.01,
+   "premarket_volume": 1401827,
    "average_volume_10d_calc": 784157.6,
    "open": 2.12,
    "VWAP": 2.23,
    "premarket_gap": 29.51541850220264,
    "symbol": "NASDAQ:VEEA",
-   "volRatio": 1.7755588927531916,
+   "volRatio": 1.7876852816321618,
    "stage": "full",
    "bars": [
     [
@@ -492,11 +499,18 @@
      3.02
     ],
     [
-     1798716609,
-     3.02,
-     3.02,
-     3.02,
-     3.02
+     1798716600,
+     3.0196,
+     3.139,
+     3.0,
+     3.1
+    ],
+    [
+     1798716898,
+     3.12,
+     3.12,
+     3.12,
+     3.12
     ]
    ],
    "news": [
@@ -522,23 +536,23 @@
   {
    "name": "JLHL",
    "description": "Julong Holding Limited",
-   "close": 22.8555,
-   "change": 19.537133891213387,
-   "volume": 107005,
+   "close": 22.71,
+   "change": 18.776150627615063,
+   "volume": 107408,
    "relative_volume_10d_calc": 93.00836359059726,
    "exchange": "NASDAQ",
    "price_52_week_high": 57.95,
    "Value.Traded": 149774015.28,
    "high": 21.365,
-   "premarket_change": 20.034518828451883,
-   "premarket_close": 22.9506,
-   "premarket_volume": 107005,
+   "premarket_change": 19.61297071129707,
+   "premarket_close": 22.87,
+   "premarket_volume": 107408,
    "average_volume_10d_calc": 860831.5,
    "open": 16.59,
    "VWAP": 17.245,
    "premarket_gap": 7.9497907949790765,
    "symbol": "NASDAQ:JLHL",
-   "volRatio": 0.1243042337553865,
+   "volRatio": 0.1247723857688758,
    "stage": "early",
    "bars": [
     [
@@ -740,16 +754,16 @@
     [
      1798716300,
      22.7845,
+     22.8555,
      22.7845,
-     22.7845,
-     22.7845
+     22.8555
     ],
     [
-     1798716533,
-     22.8555,
-     22.8555,
-     22.8555,
-     22.8555
+     1798716886,
+     22.71,
+     22.71,
+     22.71,
+     22.71
     ]
    ],
    "news": [],
@@ -758,23 +772,23 @@
   {
    "name": "DFLI",
    "description": "Dragonfly Energy Holdings Corp",
-   "close": 4.4102,
-   "change": 10.254999999999992,
-   "volume": 1766559,
+   "close": 4.4108,
+   "change": 10.270000000000001,
+   "volume": 1776812,
    "relative_volume_10d_calc": 3300.866196748429,
    "exchange": "NASDAQ",
    "price_52_week_high": 36.64,
    "Value.Traded": 534786536,
    "high": 5.9,
-   "premarket_change": 13.749999999999996,
-   "premarket_close": 4.55,
-   "premarket_volume": 1766559,
+   "premarket_change": 12.250000000000005,
+   "premarket_close": 4.49,
+   "premarket_volume": 1776812,
    "average_volume_10d_calc": 13406508.1,
    "open": 1.91,
    "VWAP": 3.9166666666666665,
    "premarket_gap": -9.499999999999996,
    "symbol": "NASDAQ:DFLI",
-   "volRatio": 0.1317687638588008,
+   "volRatio": 0.1325335416759268,
    "stage": "early",
    "bars": [
     [
@@ -983,16 +997,23 @@
     [
      1798716300,
      4.4197,
-     4.4197,
+     4.5,
      4.4,
-     4.4008
+     4.4102
     ],
     [
-     1798716596,
-     4.4102,
-     4.4102,
-     4.4102,
-     4.4102
+     1798716600,
+     4.4837,
+     4.4899,
+     4.4249,
+     4.4383
+    ],
+    [
+     1798716888,
+     4.4108,
+     4.4108,
+     4.4108,
+     4.4108
     ]
    ],
    "news": [
@@ -1018,23 +1039,23 @@
   {
    "name": "FCX",
    "description": "Freeport-McMoRan, Inc.",
-   "close": 55.1,
-   "change": 10.133919648211066,
-   "volume": 223542,
+   "close": 55.3,
+   "change": 10.533679792124717,
+   "volume": 227812,
    "relative_volume_10d_calc": 0.6672630124167293,
    "exchange": "NYSE",
    "price_52_week_high": 80.24,
    "Value.Traded": 381646200.41,
    "high": 51.31,
-   "premarket_change": 11.313212072756338,
-   "premarket_close": 55.69,
-   "premarket_volume": 223542,
+   "premarket_change": 11.033379972016782,
+   "premarket_close": 55.55,
+   "premarket_volume": 227812,
    "average_volume_10d_calc": 10666851.9,
    "open": 51.125,
    "VWAP": 50.41166666666667,
    "premarket_gap": 12.932240655606634,
    "symbol": "NYSE:FCX",
-   "volRatio": 0.02095669857383133,
+   "volRatio": 0.02135700412227529,
    "stage": "early",
    "bars": [
     [
@@ -1221,16 +1242,16 @@
     ],
     [
      1798715400,
-     55.69,
-     55.69,
+     55.8,
+     55.8,
      55.69,
      55.69
     ],
     [
      1798715700,
-     55.68,
-     55.68,
-     55.5,
+     55.74,
+     55.79,
+     55.49,
      55.6208
     ],
     [
@@ -1244,15 +1265,22 @@
      1798716300,
      55.48,
      55.48,
-     55.13,
-     55.24
-    ],
-    [
-     1798716568,
-     55.1,
-     55.1,
      55.1,
      55.1
+    ],
+    [
+     1798716600,
+     55.2,
+     55.31,
+     55.2,
+     55.2
+    ],
+    [
+     1798716770,
+     55.3,
+     55.3,
+     55.3,
+     55.3
     ]
    ],
    "news": [
