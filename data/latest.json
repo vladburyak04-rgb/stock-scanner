@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T10:20:00+00:00",
+ "at": "2026-12-31T10:25:00+00:00",
  "source": "scheduled",
  "session": "pre",
  "criteria": {
@@ -19,23 +19,23 @@
   {
    "name": "JEM",
    "description": "707 Cayman Holdings Limited",
-   "close": 5.4305,
-   "change": 61.62202380952382,
-   "volume": 1748558,
+   "close": 5.36,
+   "change": 59.52380952380953,
+   "volume": 1808032,
    "relative_volume_10d_calc": 1.7008458432223883,
    "exchange": "NASDAQ",
    "price_52_week_high": 2704.8,
    "Value.Traded": 2361582.7199999997,
    "high": 5.8499,
-   "premarket_change": 45.53869047619049,
-   "premarket_close": 4.8901,
-   "premarket_volume": 1748558,
+   "premarket_change": 51.76785714285715,
+   "premarket_close": 5.0994,
+   "premarket_volume": 1808032,
    "average_volume_10d_calc": 471318.16,
    "open": 5.66,
    "VWAP": 4.026633333333333,
    "premarket_gap": 8.928571428571438,
    "symbol": "NASDAQ:JEM",
-   "volRatio": 3.709931312640277,
+   "volRatio": 3.836117835985781,
    "stage": "full",
    "bars": [
     [
@@ -146,16 +146,23 @@
     [
      1798712100,
      5.0105,
-     5.3315,
+     5.4697,
      5.0105,
-     5.3194
+     5.4305
     ],
     [
-     1798712398,
-     5.4305,
-     5.4305,
-     5.4305,
-     5.4305
+     1798712400,
+     5.44,
+     5.46,
+     5.3,
+     5.4498
+    ],
+    [
+     1798712697,
+     5.36,
+     5.36,
+     5.36,
+     5.36
     ]
    ],
    "news": [],
@@ -164,23 +171,23 @@
   {
    "name": "VEEA",
    "description": "Veea Inc.",
-   "close": 3.0406,
-   "change": 33.94713656387665,
-   "volume": 1199806,
+   "close": 3.0695,
+   "change": 35.220264317180614,
+   "volume": 1233551,
    "relative_volume_10d_calc": 58.0550780999594,
    "exchange": "NASDAQ",
    "price_52_week_high": 14.8,
    "Value.Traded": 15418518.73,
    "high": 2.3,
-   "premarket_change": 34.3612334801762,
-   "premarket_close": 3.05,
-   "premarket_volume": 1199806,
+   "premarket_change": 32.60792951541851,
+   "premarket_close": 3.0102,
+   "premarket_volume": 1233551,
    "average_volume_10d_calc": 784157.6,
    "open": 2.12,
    "VWAP": 2.23,
    "premarket_gap": 29.51541850220264,
    "symbol": "NASDAQ:VEEA",
-   "volRatio": 1.5300572231908485,
+   "volRatio": 1.573090664427661,
    "stage": "full",
    "bars": [
     [
@@ -292,15 +299,22 @@
      1798712100,
      3.0754,
      3.0794,
-     3.05,
-     3.0506
-    ],
-    [
-     1798712380,
-     3.0406,
-     3.0406,
      3.0406,
      3.0406
+    ],
+    [
+     1798712400,
+     3.0406,
+     3.08,
+     3.03,
+     3.05
+    ],
+    [
+     1798712699,
+     3.0695,
+     3.0695,
+     3.0695,
+     3.0695
     ]
    ],
    "news": [
@@ -318,23 +332,23 @@
   {
    "name": "FCX",
    "description": "Freeport-McMoRan, Inc.",
-   "close": 56.58,
-   "change": 13.092144713172083,
-   "volume": 146874,
+   "close": 56.59,
+   "change": 13.112132720367775,
+   "volume": 161925,
    "relative_volume_10d_calc": 0.6672630124167293,
    "exchange": "NYSE",
    "price_52_week_high": 80.24,
    "Value.Traded": 381646200.41,
    "high": 51.31,
-   "premarket_change": 13.711772936238257,
-   "premarket_close": 56.89,
-   "premarket_volume": 146874,
+   "premarket_change": 13.931641015390763,
+   "premarket_close": 57,
+   "premarket_volume": 161925,
    "average_volume_10d_calc": 10666851.9,
    "open": 51.125,
    "VWAP": 50.41166666666667,
    "premarket_gap": 12.932240655606634,
    "symbol": "NYSE:FCX",
-   "volRatio": 0.013769198389264221,
+   "volRatio": 0.01518020513625018,
    "stage": "early",
    "bars": [
     [
@@ -424,15 +438,15 @@
     [
      1798711200,
      56.6,
-     56.75,
+     56.89,
      56.6,
-     56.75
+     56.89
     ],
     [
      1798711500,
-     57.02,
-     57.18,
-     56.99,
+     56.9,
+     57.21,
+     56.89,
      57.05
     ],
     [
@@ -446,15 +460,15 @@
      1798712100,
      56.8,
      56.8,
-     56.8,
-     56.8
-    ],
-    [
-     1798712269,
-     56.58,
-     56.58,
      56.58,
      56.58
+    ],
+    [
+     1798712527,
+     56.59,
+     56.59,
+     56.59,
+     56.59
     ]
    ],
    "news": [
