@@ -86,7 +86,8 @@ def early_min(crit):
 def screen(crit, sess):
     chg = "premarket_change" if sess == "pre" else "change"
     flt = [
-        {"left": "type", "operation": "equal", "right": "stock"},
+        # "dr" = foreign companies traded as depositary shares (ADR), such as NWGL and EH
+        {"left": "type", "operation": "in_range", "right": ["stock", "dr"]},
         {"left": "exchange", "operation": "in_range", "right": ["NYSE", "NASDAQ", "AMEX"]},
         {"left": chg, "operation": "egreater", "right": early_min(crit)},
     ]
