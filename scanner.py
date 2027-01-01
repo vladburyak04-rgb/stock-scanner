@@ -178,6 +178,7 @@ def apply_live(r, live, crit, same_session):
         r["open"] = live["open"] or r.get("open")
         r["stage"] = "full" if live["change"] >= crit["minChange"] else "early"
         return live["change"] >= early_min(crit)
+    r["delayed"] = True  # Yahoo has no price for today, so this is still TradingView's delayed one
     return True
 
 
@@ -271,6 +272,8 @@ def tier_early(r, now, sess):
         tags.append("➖ קרובה לשיא השנתי: 52% נסגרו בירוק")
     return tags
 
+
+DELAYED = "⏳ <b>מחיר מעוכב, בדוק לפני קנייה.</b> הוא יכול להיות מלפני כרבע שעה."
 
 # Telegram gets two kinds of stocks, half of the daily limit each. Rules and numbers are from the study
 # (57 trading days, Sep 30 to Dec 18 2026). The site's log keeps the kind, to compare them on live alerts.
@@ -446,7 +449,7 @@ def run_once(cfg, now):
             return
         a["sent"] = kind
         quota[kind] -= 1
-        telegram("\n".join(l for l in [lines[0], KINDS[kind], *lines[1:]] if l))
+        telegram("\n".join(l for l in [lines[0], r.get("delayed") and DELAYED, KINDS[kind], *lines[1:]] if l))
 
     link = lambda r: f'https://www.tradingview.com/symbols/{r["symbol"].replace(":", "-")}/'
     for r in rows if sess else []:  # market closed (a manual test run): show results, but no alerts
@@ -463,7 +466,7 @@ def run_once(cfg, now):
             continue
         a = {"id": aid, "symbol": r["name"], "tv": r["symbol"], "name": r.get("description"), "at": stamp,
              "stage": r["stage"], "session": sess, "change": r.get("change"), "alertPrice": r["close"],
-             "relVol": r.get("volRatio"),
+             "relVol": r.get("volRatio"), "delayed": bool(r.get("delayed")),
              "tags": [r.get("catalyst") or news_tag(None)] + (tier_early(r, now, sess) if r["stage"] == "early" else tier(r, now)),
              "news": (r.get("news") or [])[:2],
              "peakPrice": r["close"], "peakAt": stamp, "lastPrice": r["close"], "lastAt": stamp}
