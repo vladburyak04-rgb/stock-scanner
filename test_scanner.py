@@ -175,6 +175,16 @@ class Calendar(unittest.TestCase):
         self.assertEqual(self.loop(at(12, 0, 27), 6)[1], True)  # Sunday: waits for Monday
 
 
+class Relaunch(unittest.TestCase):
+    def test_tries_again_after_a_server_error(self):
+        ok = mock.MagicMock()
+        with mock.patch.dict(scanner.os.environ, {"GITHUB_REPOSITORY": "o/r", "GITHUB_TOKEN": "t"}), \
+                mock.patch.object(scanner.time, "sleep"), \
+                mock.patch.object(scanner.urllib.request, "urlopen", side_effect=[OSError("500"), ok]) as call:
+            scanner.relaunch()
+        self.assertEqual(call.call_count, 2)
+
+
 class ResultsLog(unittest.TestCase):
     def hist(self, day=21):
         start = int(at(9, 30, day).timestamp()) // 300 * 300
